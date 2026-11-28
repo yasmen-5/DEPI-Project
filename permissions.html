@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صلاحيات ArSL Chat</title>
+  <style>
+    body {
+      max-width: 520px;
+      margin: 40px auto;
+      padding: 0 16px;
+      font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+      color: #16302b;
+      background: #f4f7f6;
+      line-height: 1.7;
+    }
+    h1 { font-size: 22px; color: #0f766e; }
+    .card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 12px 0;
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px solid #dbe5e2;
+      border-radius: 12px;
+    }
+    .card strong { display: block; }
+    .status { font-size: 13px; color: #6b7f79; }
+    .status.granted { color: #067647; }
+    .status.denied { color: #b42318; }
+    button {
+      padding: 9px 16px;
+      font: inherit;
+      font-weight: 700;
+      color: #fff;
+      background: #0f766e;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button.secondary { color: #0b5a54; background: #e6f4f1; }
+    .note { font-size: 13px; color: #6b7f79; }
+  </style>
+</head>
+<body>
+  <h1>🔐 صلاحيات الإضافة</h1>
+  <p>
+    نافذة طلب الصلاحية بتقفل الـ Popup في Chrome، علشان كده بنطلبها من هنا مرة واحدة.
+    بعد الموافقة تقدر تقفل الصفحة دي وتستخدم المايكروفون والكاميرا من الـ Popup عادي.
+  </p>
+
+  <div class="card">
+    <div>
+      <strong>🎤 المايكروفون</strong>
+      <span class="status" id="status-microphone">جارٍ الفحص…</span>
+    </div>
+    <button id="btn-microphone">السماح</button>
+  </div>
+
+  <div class="card">
+    <div>
+      <strong>📷 الكاميرا</strong>
+      <span class="status" id="status-camera">جارٍ الفحص…</span>
+    </div>
+    <button id="btn-camera">السماح</button>
+  </div>
+
+  <p class="note" id="note"></p>
+  <button class="secondary" id="btn-close">إغلاق الصفحة</button>
+
+  <script src="permissions.js"></script>
+</body>
+</html>

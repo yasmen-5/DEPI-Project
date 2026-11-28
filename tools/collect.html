@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أداة جمع عينات الإشارات</title>
+  <style>
+    body {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+      font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+      color: #16302b;
+      background: #f4f7f6;
+      line-height: 1.6;
+    }
+    h1 { font-size: 22px; color: #0f766e; }
+    .layout { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 720px) { .layout { grid-template-columns: 1fr; } }
+    video {
+      width: 100%;
+      background: #0f1f1c;
+      border-radius: 12px;
+      transform: scaleX(-1);
+    }
+    .box { padding: 14px; background: #fff; border: 1px solid #dbe5e2; border-radius: 12px; }
+    label { display: block; margin: 10px 0 4px; font-size: 13px; color: #6b7f79; }
+    input[type="text"], input[type="number"] {
+      width: 100%;
+      padding: 8px 10px;
+      font: inherit;
+      border: 1px solid #dbe5e2;
+      border-radius: 8px;
+    }
+    button, .file-btn {
+      display: inline-block;
+      margin: 8px 6px 0 0;
+      padding: 9px 14px;
+      font: inherit;
+      font-weight: 700;
+      color: #fff;
+      background: #0f766e;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.secondary, .file-btn { color: #0b5a54; background: #e6f4f1; }
+    button.danger { background: #b42318; }
+    .status { margin: 8px 0; font-size: 13px; color: #6b7f79; }
+    .status.error { color: #b42318; }
+    .status.ok { color: #067647; }
+    table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid #eef2f1; }
+    .tip { font-size: 13px; color: #6b7f79; }
+  </style>
+</head>
+<body>
+  <h1>🖐️ أداة جمع عينات الإشارات (KNN)</h1>
+  <p class="tip">
+    1) شغّل الكاميرا. 2) اكتب اسم الإشارة. 3) اعمل الإشارة قدام الكاميرا واضغط «سجّل» وحرّك إيدك حركة خفيفة (زاوية وبُعد مختلفين).
+    4) كرر لكل إشارة (10–30 إشارة)، ثم صدّر الملف وحطه في <code>assets/model/knn-samples.json</code>.
+  </p>
+
+  <div class="layout">
+    <div class="box">
+      <video id="video" autoplay muted playsinline></video>
+      <div id="status" class="status">لم تبدأ الكاميرا بعد</div>
+      <div id="handState" class="status">— لا توجد يد</div>
+      <button id="btnStart">📷 تشغيل الكاميرا والتتبع</button>
+    </div>
+
+    <div class="box">
+      <label for="labelInput">اسم الإشارة (الكلمة أو الحرف كما في القاموس)</label>
+      <input id="labelInput" type="text" placeholder="مثال: مرحبا">
+
+      <label for="countInput">عدد العينات</label>
+      <input id="countInput" type="number" value="40" min="5" max="300">
+
+      <button id="btnRecord" disabled>⏺ سجّل العينات</button>
+
+      <div class="status">التنبؤ الحالي: <b id="prediction">—</b></div>
+
+      <table>
+        <thead><tr><th>الإشارة</th><th>العينات</th><th></th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+
+      <button id="btnExport" class="secondary">⬇ تصدير knn-samples.json</button>
+      <label class="file-btn">⬆ استيراد ملف موجود<input id="fileInput" type="file" accept=".json" hidden></label>
+      <button id="btnClear" class="danger">🗑 مسح الكل</button>
+    </div>
+  </div>
+
+  <script type="module" src="collect.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/**
+ * ====== CONTRACT ======
+ *
+ * startListening(options?) -> Promise<string>
+ *   options.lang      : الافتراضي 'ar-SA' (جرّب 'ar-EG' لو عايز لهجة مصرية)
+ *   options.onInterim : (partialText: string) => void
+ *   - يرجّع النص النهائي عند انتهاء الكلام أو عند stopListening().
+ *   - لو مفيش كلام يرجّع ''.
+ *   - لو الصلاحية مرفوضة يرمي Error وعليه code = 'not-allowed'.
+ *
+ * stopListening() -> void
+ *
+ * تنفيذ حقيقي على Web Speech API (SpeechRecognition في Chrome).
+ * ملحوظة: Chrome بيبعت الصوت لخدمة Google للتحويل، فمحتاج إنترنت.
+ */
+
+const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+let session = null;
+
+export function startListening(options = {}) {
+  const { lang = 'ar-SA', onInterim = () => {} } = options;
+
+  if (!SpeechRecognitionCtor) {
+    const error = new Error('التعرف على الصوت غير مدعوم في هذا المتصفح');
+    error.code = 'unsupported';
+    return Promise.reject(error);
+  }
+
+  if (session) stopListening();
+
+  return new Promise((resolve, reject) => {
+    const recognition = new SpeechRecognitionCtor();
+    recognition.lang = lang;
+    recognition.continuous = false;
+    recognition.interimResults = true;
+    recognition.maxAlternatives = 1;
+
+    let finalText = '';
+    let interimText = '';
+    let settled = false;
+
+    const finish = (error) => {
+      if (settled) return;
+      settled = true;
+      session = null;
+      if (error) reject(error);
+      else resolve(`${finalText} ${interimText}`.trim());
+    };
+
+    recognition.onresult = (event) => {
+      let interim = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        const result = event.results[i];
+        const transcript = result[0].transcript;
+        if (result.isFinal) finalText += ` ${transcript}`;
+        else interim += transcript;
+      }
+      interimText = interim;
+      onInterim(`${finalText} ${interim}`.trim());
+    };
+
+    recognition.onerror = (event) => {
+      if (event.error === 'no-speech' || event.error === 'aborted') {
+        finish();
+        return;
+      }
+      const error = new Error(event.error);
+      error.code = event.error;
+      finish(error);
+    };
+
+    recognition.onend = () => finish();
+
+    session = { recognition };
+
+    try {
+      recognition.start();
+    } catch (err) {
+      finish(err);
+    }
+  });
+}
+
+export function stopListening() {
+  if (!session) return;
+  try {
+    session.recognition.stop();
+  } catch (err) {
+    /* الجلسة انتهت بالفعل */
+  }
+}

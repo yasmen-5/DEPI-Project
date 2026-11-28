@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArSL Chat</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-icon">🤟</span>
+      <h1>تواصل بلغة الإشارة</h1>
+    </div>
+    <div class="status" id="statusBadge">
+      <span class="dot"></span>
+      <span id="statusText">جارٍ الفحص…</span>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="send">إرسال</button>
+    <button class="tab" data-tab="receive">استقبال</button>
+  </nav>
+
+  <main>
+    <!-- ================= وضع الإرسال ================= -->
+    <section id="panel-send" class="panel active">
+      <div class="segmented" id="inputModes">
+        <button class="seg active" data-mode="text">✍️ نص</button>
+        <button class="seg" data-mode="voice">🎤 صوت</button>
+        <button class="seg" data-mode="camera">📷 كاميرا</button>
+      </div>
+
+      <div class="mode-pane active" id="mode-text">
+        <p class="hint">اكتب رسالتك في المربع أدناه.</p>
+      </div>
+
+      <div class="mode-pane" id="mode-voice">
+        <button id="btnMic" class="btn btn-secondary wide">🎤 ابدأ التسجيل</button>
+        <p class="hint" id="micHint">اضغط وتكلم بالعربية الفصحى، والنص هيظهر تحت.</p>
+      </div>
+
+      <div class="mode-pane" id="mode-camera">
+        <video id="cameraPreview" autoplay muted playsinline></video>
+        <button id="btnCamera" class="btn btn-secondary wide">📷 ابدأ التعرف على الإشارة</button>
+        <label class="check">
+          <input type="checkbox" id="speakDetected">
+          نطق الكلمة عند اكتشافها
+        </label>
+        <p class="hint" id="cameraHint">الكلمات المكتشفة بتتضاف تلقائياً في مربع النص.</p>
+      </div>
+
+      <label class="field-label" for="textInput">النص (تقدر تعدله قبل الإرسال)</label>
+      <textarea id="textInput" rows="3" placeholder="اكتب رسالتك بالعربية الفصحى…"></textarea>
+
+      <div class="card">
+        <div class="card-title">معاينة النتيجة</div>
+        <div id="previewText" class="preview-text empty">لا يوجد نص بعد</div>
+        <div id="previewSigns" class="sign-strip"></div>
+        <code id="previewPayload" class="payload"></code>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="autoSend" checked>
+        إرسال تلقائي بعد الإدراج في واتساب
+      </label>
+      <button id="btnSend" class="btn btn-primary wide" disabled>إرسال إلى WhatsApp</button>
+      <p id="sendFeedback" class="feedback"></p>
+    </section>
+
+    <!-- ================= وضع الاستقبال ================= -->
+    <section id="panel-receive" class="panel">
+      <div class="card">
+        <div class="card-title">
+          <span>آخر رسالة واردة</span>
+          <button id="btnRefresh" class="link-btn">↻ تحديث</button>
+        </div>
+
+        <div id="incomingEmpty" class="empty-note">
+          لا توجد رسالة بصيغة [ARSL|v1|…] بعد. افتح محادثة على WhatsApp Web وانتظر وصول رسالة.
+        </div>
+
+        <div id="incomingBox" hidden>
+          <div class="meta" id="incomingMeta"></div>
+          <div class="incoming-text" id="incomingText"></div>
+          <div class="gloss-row">الإشارة: <span id="incomingGloss"></span></div>
+        </div>
+      </div>
+
+      <div class="card stage-card">
+        <div id="signStage" class="sign-stage">
+          <span class="stage-hint">اضغط «تشغيل بلغة الإشارة» لعرض الإشارات هنا</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="speedSelect">سرعة العرض</label>
+        <select id="speedSelect">
+          <option value="0.5">بطيء</option>
+          <option value="1" selected>عادي</option>
+          <option value="1.5">سريع</option>
+        </select>
+      </div>
+
+      <div class="row buttons">
+        <button id="btnPlaySign" class="btn btn-primary" disabled>▶ تشغيل بلغة الإشارة</button>
+        <button id="btnSpeak" class="btn btn-secondary" disabled>🔊 نطق بالصوت</button>
+      </div>
+      <p id="receiveFeedback" class="feedback"></p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <button id="btnPermissions" class="link-btn">🔐 تفعيل صلاحيات المايكروفون والكاميرا</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

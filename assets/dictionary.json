@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "defaults": {
+    "wordDuration": 1600,
+    "letterDuration": 900
+  },
+  "words": {
+    "مرحبا": { "label": "مرحبا", "file": "signs/marhaba.gif", "emoji": "👋" },
+    "شكرا": { "label": "شكرا", "file": "signs/shukran.gif", "emoji": "🙏" },
+    "نعم": { "label": "نعم", "file": "signs/naam.gif", "emoji": "👍" },
+    "لا": { "label": "لا", "file": "signs/la.gif", "emoji": "👎" },
+    "كيف حالك": { "label": "كيف حالك", "file": "signs/kayfa-haluk.gif", "emoji": "🙂" }
+  },
+  "letters": {}
+}
