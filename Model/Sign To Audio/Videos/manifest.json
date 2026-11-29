@@ -1,0 +1,60 @@
+{
+ "videos": [
+  {
+   "file": "ana.mp4",
+   "label": "أنا"
+  },
+  {
+   "file": "anta.mp4",
+   "label": "أنت"
+  },
+  {
+   "file": "la.mp4",
+   "label": "لا"
+  },
+  {
+   "file": "yusaid.mp4",
+   "label": "يساعد"
+  },
+  {
+   "file": "kayfa.mp4",
+   "label": "كيف"
+  },
+  {
+   "file": "madha.mp4",
+   "label": "ماذا"
+  },
+  {
+   "file": "ayna.mp4",
+   "label": "أين"
+  },
+  {
+   "file": "mata.mp4",
+   "label": "متى"
+  },
+  {
+   "file": "yuhibb.mp4",
+   "label": "يحب"
+  },
+  {
+   "file": "yakul.mp4",
+   "label": "يأكل"
+  },
+  {
+   "file": "yashrab.mp4",
+   "label": "يشرب"
+  },
+  {
+   "file": "hatif.mp4",
+   "label": "هاتف"
+  },
+  {
+   "file": "yatasil.mp4",
+   "label": "يتصل"
+  },
+  {
+   "file": "bayt.mp4",
+   "label": "بيت"
+  }
+ ]
+}
