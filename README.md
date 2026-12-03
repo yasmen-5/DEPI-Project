@@ -396,7 +396,7 @@ The `docs/` directory contains supporting project documentation and research mat
 
 For detailed recognition-platform instructions, consult:
 
-[`sign/language/recognition/README.md`](sign/language/recognition/README.md)
+[`sign/language/recognition/README.md`](Sign-language-recognition/README.md)
 
 ---
 
