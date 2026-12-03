@@ -247,7 +247,7 @@ Required packages:
 cd Sign-language-recognition\frontend
 npm install
 npm run build
-cd ..
+cd ..\..
 ```
 
 ---
