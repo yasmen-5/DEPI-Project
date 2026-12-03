@@ -1,4 +1,3 @@
 AQ.Ab8RN6KLgk_hWrpqzPlMyA78qIM2IO3-Kual6jf0OTSge-t-WA
 
-
 open file (config.js) and put this key in its place
