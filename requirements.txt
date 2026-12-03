@@ -1,0 +1,31 @@
+# Web Backend & API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+python-dotenv>=1.0.1
+
+# Deep Learning & Specialized Sign Models (I3D, S3D, TGCN, SignVLM, PhonSSM, BiLSTM, ST-GCN)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Classical ML & Evaluation
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Vision, Media & Landmarks
+pillow>=10.0.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+imageio-ffmpeg>=0.5.1
+mediapipe>=0.10.0
+onnxruntime>=1.17.0
+
+# Legacy Model Support & Model Hub
+tensorflow
+ai-edge-litert>=2.1.2
+huggingface-hub
+
+# Testing & HTTP Client
+pytest>=8.0.0
+httpx>=0.27.0
