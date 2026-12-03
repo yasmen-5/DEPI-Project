@@ -2,6 +2,8 @@
 
 A modular, model-agnostic Egyptian Sign Language (ESL) recognition platform. It provides the full infrastructure for real-time camera streaming, temporal sliding-window inference, MediaPipe landmark extraction, multi-model session management, and a React frontend — without requiring any changes to the core pipeline when adding or swapping models.
 
+The application folders (`backend`, `frontend`, and `training`) are under `Sign-language-recognition/`.
+
 ---
 
 ## Architecture Overview
@@ -47,7 +49,7 @@ For **video file upload** (`POST /api/recognition/predict-video`), the same grap
 
 ### Sliding Window
 
-The sliding window is configured independently for each model in `backend/config/models.py`. The frontend starts with KArSL selected when it is ready; users can explicitly activate additional models. Window controls target only the model chosen in the window-settings selector, so one model's duration and stride do not silently change other models.
+The sliding window is configured independently for each model in `Sign-language-recognition/backend/config/models.py`. The frontend starts with KArSL selected when it is ready; users can explicitly activate additional models. Window controls target only the model chosen in the window-settings selector, so one model's duration and stride do not silently change other models.
 
 | Parameter | Default | Meaning |
 |---|---|---|
@@ -87,7 +89,7 @@ Each browser tab establishes its own session via `POST /api/sessions`, receiving
 
 ### Model Registration & Discovery
 
-Models are declared entirely in **`backend/config/models.py`**. At startup, `ModelLoader` reads this file and registers each enabled model; only the configured startup model is imported and instantiated. Other model entry points and weights are loaded on first explicit selection, and a failed load is reported without replacing the current active model. **No model name, ID, or input type is hardcoded in the frontend** — the UI is built dynamically from the `GET /api/models` response. Each model's input modality and fixed tensor contract remain model-defined; the selected model's window controls do not rewrite another model's profile.
+Models are declared entirely in **`Sign-language-recognition/backend/config/models.py`**. At startup, `ModelLoader` reads this file and registers each enabled model; only the configured startup model is imported and instantiated. Other model entry points and weights are loaded on first explicit selection, and a failed load is reported without replacing the current active model. **No model name, ID, or input type is hardcoded in the frontend** — the UI is built dynamically from the `GET /api/models` response. Each model's input modality and fixed tensor contract remain model-defined; the selected model's window controls do not rewrite another model's profile.
 
 ---
 
@@ -113,7 +115,7 @@ The KArSL text-to-sign page can combine matched clips into one continuous video.
 
 The Video Learning page has a separate **Collect a labeled training video** workflow for webcam recordings and uploaded clips. Both enter `POST /api/learning/samples`: the source file is retained, a decoder-validated H.264 MP4 is placed directly at `data/training_samples/<label>/<sample-id>.mp4`, and the existing 30-frame/75-landmark prototype feature extraction is saved under a hidden per-class sidecar directory for diagnostics. Per-sample metadata records the label, original name, measured FPS/duration/dimensions, detected-landmark rates, and feature shape.
 
-Collection does not update the prototype recognizer or modify/retrain production model weights. To train explicitly, use `python training/launch.py --model <model-id> --data-dir "data/training_samples"` with a model that supports a custom data root. The training launcher consumes the class-folder MP4s and applies the selected model's own training-time preprocessing; the saved prototype feature artifact is not substituted for that model-specific input pipeline. The launcher requires at least two classes and two videos per class for a held-out split. Existing **Add Example** remains a separate few-shot prototype update.
+Collection does not update the prototype recognizer or modify/retrain production model weights. To train explicitly, use `python Sign-language-recognition/training/launch.py --model <model-id> --data-dir "data/training_samples"` with a model that supports a custom data root. The training launcher consumes the class-folder MP4s and applies the selected model's own training-time preprocessing; the saved prototype feature artifact is not substituted for that model-specific input pipeline. The launcher requires at least two classes and two videos per class for a held-out split. Existing **Add Example** remains a separate few-shot prototype update.
 
 ---
 
@@ -131,7 +133,7 @@ Rendered landmark overlays are separate from geometric framing. They are disable
 
 ### Training Launcher
 
-`training/launch.py` is the single entry point for all training and fine-tuning. It never trains silently. It classifies each model as one of three states before doing anything:
+`Sign-language-recognition/training/launch.py` is the single entry point for all training and fine-tuning. It never trains silently. It classifies each model as one of three states before doing anything:
 
 | State | Condition | Action |
 |---|---|---|
@@ -191,7 +193,7 @@ sign-to-text, select `karsl502` in the Recognition Platform model selector.
 
 #### KArSL adapter fine-tuning
 
-Run `python training/launch.py --model karsl502` and follow all three model-specific warnings. To
+Run `python Sign-language-recognition/training/launch.py --model karsl502` and follow all three model-specific warnings. To
 use a custom dataset, add `--data-dir "PATH"`; the default is `data/karsl502/training`. Arrange
 videos as `<data-dir>/<model-id-or-label>/*.mp4`, with at least two distinct videos per class.
 The exported KArSL bundle has one clip per class and is intentionally not accepted as a training
@@ -242,10 +244,10 @@ Required packages:
 ### Frontend Dependencies (Node.js 18+)
 
 ```powershell
-cd frontend
+cd Sign-language-recognition\frontend
 npm install
 npm run build
-cd ..
+cd ..\..
 ```
 
 ---
@@ -255,22 +257,22 @@ cd ..
 ### Start the Backend
 
 ```powershell
-python backend\main.py
+python Sign-language-recognition\backend\main.py
 ```
 
-Run this from the project root. The launcher rebuilds the production frontend if any frontend
-build input is newer than `frontend/dist`, then serves that bundle on `http://127.0.0.1:8000`.
+Run this from the repository root. The launcher rebuilds the production frontend if any frontend
+build input is newer than `Sign-language-recognition/frontend/dist`, then serves that bundle on `http://127.0.0.1:8000`.
 It also clears a stale process holding port 8000 so an older UI is not left serving. Backend Python
 changes require restarting the launcher.
 
 ### Start the Frontend (Development)
 
 ```powershell
-cd frontend
+cd Sign-language-recognition\frontend
 npm run dev
 ```
 
-Alternatively, `npm run build` compiles the production frontend into `frontend/dist`, which the FastAPI backend serves automatically at `http://localhost:8000`.
+Alternatively, `npm run build` compiles the production frontend into `Sign-language-recognition/frontend/dist`, which the FastAPI backend serves automatically at `http://localhost:8000`.
 
 ### Open the Application
 
@@ -325,7 +327,7 @@ The key is sent to Google in the server-side `x-goog-api-key` header and is neve
 
 Adding a new model requires **only two steps**:
 1. Create a model class inheriting from `RecognitionModel`.
-2. Register it in `backend/config/models.py`.
+2. Register it in `Sign-language-recognition/backend/config/models.py`.
 
 You **do not need to modify** any core backend or frontend files.
 
@@ -377,7 +379,7 @@ class MySignClassifier(RecognitionModel):
         return "hello", 0.94
 ```
 
-### Step 2: Register in `backend/config/models.py`
+### Step 2: Register in `Sign-language-recognition/backend/config/models.py`
 
 ```python
 {
