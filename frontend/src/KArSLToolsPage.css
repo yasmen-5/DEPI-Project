@@ -1,0 +1,273 @@
+.karsl-tools {
+  width: min(1400px, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 2rem 2rem;
+  box-sizing: border-box;
+  color: #eef4f1;
+}
+
+.karsl-tools-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.karsl-tools-header h2,
+.karsl-tools-header p,
+.karsl-tool-card h3,
+.karsl-results h3 {
+  margin: 0;
+}
+
+.karsl-tools-header h2 {
+  font-size: 1.45rem;
+}
+
+.karsl-tools-header p,
+.karsl-helper {
+  color: #9ba9a5;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.karsl-tools-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  color: #3bd18a;
+  background: #10251c;
+  border: 1px solid #28543d;
+  border-radius: 12px;
+}
+
+.karsl-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.karsl-tool-card,
+.karsl-results {
+  background: #11181a;
+  border: 1px solid #273537;
+  border-radius: 12px;
+  padding: 1.1rem;
+}
+
+.karsl-tool-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.02rem;
+}
+
+.karsl-tool-card h3 svg {
+  color: #61aaf7;
+}
+
+.karsl-field-label {
+  display: block;
+  margin: 0.7rem 0 0.35rem;
+  color: #aab9b5;
+  font-size: 0.82rem;
+}
+
+.karsl-tool-card textarea,
+.karsl-tool-card select {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0.45rem 0;
+  padding: 0.72rem;
+  color: #ecf2ef;
+  background: #0a1012;
+  border: 1px solid #354447;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.karsl-tool-card textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.karsl-tool-card textarea:focus,
+.karsl-tool-card select:focus {
+  outline: 2px solid #3689ce;
+  outline-offset: 1px;
+}
+
+.karsl-action-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0.6rem 0;
+}
+
+.karsl-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #08110e;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.karsl-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.karsl-button-green {
+  background: #43d28f;
+  border-color: #43d28f;
+}
+
+.karsl-button-yellow {
+  background: #e8c85b;
+  border-color: #e8c85b;
+}
+
+.karsl-button-blue {
+  background: #67b2ff;
+  border-color: #67b2ff;
+}
+
+.karsl-button-muted {
+  color: #d3ddda;
+  background: #202b2d;
+  border-color: #39484a;
+}
+
+.karsl-error-text {
+  margin: 0.5rem 0;
+  color: #ff9a91;
+  font-size: 0.84rem;
+}
+
+.karsl-alert {
+  padding: 0.7rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.karsl-alert-error {
+  margin-bottom: 1rem;
+  color: #ffd1cd;
+  background: #381b1d;
+  border: 1px solid #823d42;
+}
+
+.karsl-alert-warning {
+  margin: 0.55rem 0 0;
+  color: #f2df9e;
+  background: #302813;
+  border: 1px solid #6c5724;
+}
+
+.karsl-results {
+  margin-top: 1rem;
+}
+
+.karsl-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.karsl-results-heading span {
+  color: #93a29e;
+  font-size: 0.82rem;
+}
+
+.karsl-composed-video {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  background: #0b1113;
+  border: 1px solid #2a393a;
+  border-radius: 10px;
+}
+
+.karsl-composed-video h4 {
+  margin: 0;
+  color: #f1d36d;
+}
+
+.karsl-composed-video video {
+  display: block;
+  width: min(100%, 720px);
+  max-height: 65vh;
+  margin: 0 auto;
+  background: #030607;
+}
+
+.karsl-sign-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.85rem;
+}
+
+.karsl-sign-card {
+  overflow: hidden;
+  background: #0b1113;
+  border: 1px solid #2a393a;
+  border-radius: 10px;
+}
+
+.karsl-sign-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #030607;
+}
+
+.karsl-sign-card-content {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.7rem;
+}
+
+.karsl-sign-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.karsl-sign-title strong {
+  color: #f1d36d;
+  font-size: 1.2rem;
+}
+
+.karsl-sign-title span,
+.karsl-sign-card small {
+  color: #a8b7b3;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 800px) {
+  .karsl-tools {
+    padding: 1rem;
+  }
+
+  .karsl-tools-grid {
+    grid-template-columns: 1fr;
+  }
+}
