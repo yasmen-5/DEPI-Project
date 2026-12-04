@@ -1,0 +1,7782 @@
+{
+  "a-circumference": {
+    "word": "محيط",
+    "aliases": [
+      "دائرة",
+      "اطار"
+    ],
+    "confident": true
+  },
+  "abo-dabi": {
+    "word": "أبو ظبي",
+    "aliases": [
+      "عاصمة الإمارات"
+    ],
+    "confident": true
+  },
+  "about": {
+    "word": "حول",
+    "aliases": [
+      "بخصوص",
+      "تقريباً"
+    ],
+    "confident": true
+  },
+  "accepted": {
+    "word": "مقبول",
+    "aliases": [
+      "وافق",
+      "موافق"
+    ],
+    "confident": true
+  },
+  "accordion": {
+    "word": "أكورديون",
+    "aliases": [
+      "آلة موسيقية"
+    ],
+    "confident": true
+  },
+  "acting": {
+    "word": "تمثيل",
+    "aliases": [
+      "مسرحية",
+      "دور"
+    ],
+    "confident": true
+  },
+  "acts-that-invalidate-prayer": {
+    "word": "مبطلات الصلاة",
+    "aliases": [
+      "مفسدات الصلاة"
+    ],
+    "confident": true
+  },
+  "acupuncture": {
+    "word": "وخز بالإبر",
+    "aliases": [
+      "علاج صيني"
+    ],
+    "confident": true
+  },
+  "adam": {
+    "word": "آدم",
+    "aliases": [
+      "النبي آدم"
+    ],
+    "confident": true
+  },
+  "addiction": {
+    "word": "إدمان",
+    "aliases": [
+      "تعاطي"
+    ],
+    "confident": true
+  },
+  "adding-up": {
+    "word": "جمع",
+    "aliases": [
+      "حساب",
+      "إضافة"
+    ],
+    "confident": true
+  },
+  "admirable": {
+    "word": "رائع",
+    "aliases": [
+      "ممتاز",
+      "معجب"
+    ],
+    "confident": true
+  },
+  "adultery": {
+    "word": "زنا",
+    "aliases": [
+      "فاحشة"
+    ],
+    "confident": true
+  },
+  "affectionate": {
+    "word": "حنون",
+    "aliases": [
+      "عطوف",
+      "طيب القلب"
+    ],
+    "confident": true
+  },
+  "afraid": {
+    "word": "خائف",
+    "aliases": [
+      "مرعب",
+      "فزع"
+    ],
+    "confident": true
+  },
+  "africa": {
+    "word": "إفريقيا",
+    "aliases": [
+      "قارة إفريقيا"
+    ],
+    "confident": true
+  },
+  "afternoon": {
+    "word": "بعد الظهر",
+    "aliases": [
+      "عصر"
+    ],
+    "confident": true
+  },
+  "agenda": {
+    "word": "جدول أعمال",
+    "aliases": [
+      "مفكرة",
+      "برنامج"
+    ],
+    "confident": true
+  },
+  "agent": {
+    "word": "وكيل",
+    "aliases": [
+      "ممثل",
+      "وسيط"
+    ],
+    "confident": true
+  },
+  "agricultural-soil": {
+    "word": "تربة زراعية",
+    "aliases": [
+      "أرض زراعية"
+    ],
+    "confident": true
+  },
+  "aid-agency": {
+    "word": "وكالة إغاثة",
+    "aliases": [
+      "منظمة إنسانية"
+    ],
+    "confident": true
+  },
+  "aids": {
+    "word": "إيدز",
+    "aliases": [
+      "مرض نقص المناعة"
+    ],
+    "confident": true
+  },
+  "aim": {
+    "word": "هدف",
+    "aliases": [
+      "غاية",
+      "قصد"
+    ],
+    "confident": true
+  },
+  "air-conditioner": {
+    "word": "مكيف هواء",
+    "aliases": [
+      "تكييف"
+    ],
+    "confident": true
+  },
+  "airplane": {
+    "word": "طائرة",
+    "aliases": [
+      "طير"
+    ],
+    "confident": true
+  },
+  "airport": {
+    "word": "مطار",
+    "aliases": [
+      "مهبط طائرات"
+    ],
+    "confident": true
+  },
+  "al-aqsa-mosque": {
+    "word": "المسجد الأقصى",
+    "aliases": [
+      "الأقصى"
+    ],
+    "confident": true
+  },
+  "algeria": {
+    "word": "الجزائر",
+    "aliases": [
+      "دولة الجزائر"
+    ],
+    "confident": true
+  },
+  "allergy": {
+    "word": "حساسية",
+    "aliases": [
+      "حكة"
+    ],
+    "confident": true
+  },
+  "alt-key": {
+    "word": "مفتاح البديل",
+    "aliases": [
+      "زر آلت"
+    ],
+    "confident": true
+  },
+  "ambassador": {
+    "word": "سفير",
+    "aliases": [
+      "دبلوماسي"
+    ],
+    "confident": true
+  },
+  "ambitious": {
+    "word": "طموح",
+    "aliases": [
+      "مجتهد"
+    ],
+    "confident": true
+  },
+  "ambulance": {
+    "word": "إسعاف",
+    "aliases": [
+      "سيارة إسعاف"
+    ],
+    "confident": true
+  },
+  "amman": {
+    "word": "عمان",
+    "aliases": [
+      "عاصمة الأردن"
+    ],
+    "confident": true
+  },
+  "analysis-laboratory": {
+    "word": "مختبر تحاليل",
+    "aliases": [
+      "معمل تحليل"
+    ],
+    "confident": true
+  },
+  "analysis": {
+    "word": "تحليل",
+    "aliases": [
+      "فحص"
+    ],
+    "confident": true
+  },
+  "anesthetist": {
+    "word": "طبيب تخدير",
+    "aliases": [
+      "مخدر"
+    ],
+    "confident": true
+  },
+  "angels": {
+    "word": "ملائكة",
+    "aliases": [
+      "ملك"
+    ],
+    "confident": true
+  },
+  "announcer": {
+    "word": "مذيع",
+    "aliases": [
+      "مقدم برامج",
+      "إعلامي"
+    ],
+    "confident": true
+  },
+  "answer": {
+    "word": "يجيب",
+    "aliases": [
+      "رد",
+      "إجابة"
+    ],
+    "confident": true
+  },
+  "appointment": {
+    "word": "موعد",
+    "aliases": [
+      "لقاء",
+      "ميعاد"
+    ],
+    "confident": true
+  },
+  "april": {
+    "word": "أبريل",
+    "aliases": [
+      "نيسان"
+    ],
+    "confident": true
+  },
+  "arabian-gulf": {
+    "word": "الخليج العربي",
+    "aliases": [
+      "الخليج"
+    ],
+    "confident": true
+  },
+  "arabian-sea": {
+    "word": "البحر العربي",
+    "aliases": [],
+    "confident": true
+  },
+  "arabian-sport-tournament": {
+    "word": "دورة الألعاب العربية",
+    "aliases": [
+      "البطولة العربية الرياضية"
+    ],
+    "confident": true
+  },
+  "arabic-language": {
+    "word": "اللغة العربية",
+    "aliases": [
+      "عربي"
+    ],
+    "confident": true
+  },
+  "arbitrator": {
+    "word": "حكم",
+    "aliases": [
+      "محكم"
+    ],
+    "confident": true
+  },
+  "argentina": {
+    "word": "الأرجنتين",
+    "aliases": [],
+    "confident": true
+  },
+  "arithmetic-process": {
+    "word": "عملية حسابية",
+    "aliases": [
+      "حساب"
+    ],
+    "confident": true
+  },
+  "around": {
+    "word": "حوال",
+    "aliases": [
+      "حول",
+      "حوالي"
+    ],
+    "confident": true
+  },
+  "arrest": {
+    "word": "يقبض",
+    "aliases": [
+      "اعتقال",
+      "قبض"
+    ],
+    "confident": true
+  },
+  "arrows-keys": {
+    "word": "مفاتيح الأسهم",
+    "aliases": [
+      "أسهم لوحة المفاتيح"
+    ],
+    "confident": true
+  },
+  "as-safa-and-al-marwah": {
+    "word": "الصفا والمروة",
+    "aliases": [],
+    "confident": true
+  },
+  "asia": {
+    "word": "آسيا",
+    "aliases": [],
+    "confident": true
+  },
+  "asr-prayer": {
+    "word": "صلاة العصر",
+    "aliases": [
+      "عصر"
+    ],
+    "confident": true
+  },
+  "associating-partners-with-god": {
+    "word": "إشراك",
+    "aliases": [
+      "شرك",
+      "إشراك بالله"
+    ],
+    "confident": true
+  },
+  "astronaut": {
+    "word": "رائد فضاء",
+    "aliases": [],
+    "confident": true
+  },
+  "atlantic-ocean": {
+    "word": "المحيط الأطلسي",
+    "aliases": [
+      "المحيط الأطلنطي"
+    ],
+    "confident": true
+  },
+  "audit": {
+    "word": "يدقق",
+    "aliases": [
+      "تدقيق",
+      "مراجعة حسابات"
+    ],
+    "confident": true
+  },
+  "august": {
+    "word": "أغسطس",
+    "aliases": [
+      "آب",
+      "شهر 8"
+    ],
+    "confident": true
+  },
+  "aunt": {
+    "word": "خالة",
+    "aliases": [
+      "عمة"
+    ],
+    "confident": true
+  },
+  "austria": {
+    "word": "النمسا",
+    "aliases": [],
+    "confident": true
+  },
+  "austrilia": {
+    "word": "أستراليا",
+    "aliases": [],
+    "confident": true
+  },
+  "autumn": {
+    "word": "خريف",
+    "aliases": [],
+    "confident": true
+  },
+  "baby": {
+    "word": "رضيع",
+    "aliases": [
+      "طفل رضيع",
+      "بيبي"
+    ],
+    "confident": true
+  },
+  "back-space-key": {
+    "word": "مفتاح التراجع",
+    "aliases": [
+      "باكسبايس"
+    ],
+    "confident": true
+  },
+  "back": {
+    "word": "ظهر",
+    "aliases": [
+      "خلف"
+    ],
+    "confident": true
+  },
+  "background": {
+    "word": "خلفية",
+    "aliases": [],
+    "confident": true
+  },
+  "bacterium": {
+    "word": "بكتيريا",
+    "aliases": [
+      "جرثومة"
+    ],
+    "confident": true
+  },
+  "bad-deeds": {
+    "word": "سيئات",
+    "aliases": [
+      "أعمال سيئة",
+      "معاصي"
+    ],
+    "confident": true
+  },
+  "bag": {
+    "word": "حقيبة",
+    "aliases": [
+      "شنطة"
+    ],
+    "confident": true
+  },
+  "baghdad": {
+    "word": "بغداد",
+    "aliases": [],
+    "confident": true
+  },
+  "bahrain": {
+    "word": "البحرين",
+    "aliases": [],
+    "confident": true
+  },
+  "bakery": {
+    "word": "مخبز",
+    "aliases": [
+      "فرن"
+    ],
+    "confident": true
+  },
+  "bananas": {
+    "word": "موز",
+    "aliases": [],
+    "confident": true
+  },
+  "bank": {
+    "word": "بنك",
+    "aliases": [
+      "مصرف"
+    ],
+    "confident": true
+  },
+  "barber": {
+    "word": "حلاق",
+    "aliases": [],
+    "confident": true
+  },
+  "basis-of-believe": {
+    "word": "أركان الإيمان",
+    "aliases": [
+      "أصل الإيمان"
+    ],
+    "confident": true
+  },
+  "basis-of-islam": {
+    "word": "أركان الإسلام",
+    "aliases": [
+      "أساس الإسلام"
+    ],
+    "confident": true
+  },
+  "basketball": {
+    "word": "كرة السلة",
+    "aliases": [],
+    "confident": true
+  },
+  "bathe": {
+    "word": "يستحم",
+    "aliases": [
+      "استحمام",
+      "يغتسل"
+    ],
+    "confident": true
+  },
+  "bathroom": {
+    "word": "حمام",
+    "aliases": [
+      "دورة مياه",
+      "مرحاض"
+    ],
+    "confident": true
+  },
+  "bear": {
+    "word": "دب",
+    "aliases": [],
+    "confident": true
+  },
+  "beautiful": {
+    "word": "جميل",
+    "aliases": [
+      "حسن",
+      "رائع"
+    ],
+    "confident": true
+  },
+  "bed": {
+    "word": "سرير",
+    "aliases": [
+      "فراش",
+      "تخت"
+    ],
+    "confident": true
+  },
+  "bedroom": {
+    "word": "غرفة نوم",
+    "aliases": [
+      "أوضة نوم"
+    ],
+    "confident": true
+  },
+  "bedsheet": {
+    "word": "شرشف",
+    "aliases": [
+      "ملاية",
+      "غطاء السرير"
+    ],
+    "confident": true
+  },
+  "bee": {
+    "word": "نحلة",
+    "aliases": [
+      "نحل"
+    ],
+    "confident": true
+  },
+  "beirut": {
+    "word": "بيروت",
+    "aliases": [],
+    "confident": true
+  },
+  "belgium": {
+    "word": "بلجيكا",
+    "aliases": [],
+    "confident": true
+  },
+  "believe": {
+    "word": "يؤمن",
+    "aliases": [
+      "يصدق",
+      "يثق"
+    ],
+    "confident": true
+  },
+  "bell-ball": {
+    "word": "جرس",
+    "aliases": [],
+    "confident": true
+  },
+  "bell": {
+    "word": "جرس",
+    "aliases": [],
+    "confident": true
+  },
+  "belt": {
+    "word": "حزام",
+    "aliases": [
+      "قايش"
+    ],
+    "confident": true
+  },
+  "betrayal": {
+    "word": "خيانة",
+    "aliases": [
+      "غدر"
+    ],
+    "confident": true
+  },
+  "between": {
+    "word": "بين",
+    "aliases": [
+      "وسط"
+    ],
+    "confident": true
+  },
+  "bicycle": {
+    "word": "درااجة",
+    "aliases": [
+      "سيكل",
+      "بسكليت"
+    ],
+    "confident": true
+  },
+  "bigger-than": {
+    "word": "أكبر من",
+    "aliases": [],
+    "confident": true
+  },
+  "billion": {
+    "word": "مليار",
+    "aliases": [
+      "بليون"
+    ],
+    "confident": true
+  },
+  "bird": {
+    "word": "طائر",
+    "aliases": [
+      "عصفور",
+      "طير"
+    ],
+    "confident": true
+  },
+  "black-sea": {
+    "word": "البحر الأسود",
+    "aliases": [],
+    "confident": true
+  },
+  "black": {
+    "word": "أسود",
+    "aliases": [],
+    "confident": true
+  },
+  "blacksmith": {
+    "word": "حداد",
+    "aliases": [],
+    "confident": true
+  },
+  "blame": {
+    "word": "يلوم",
+    "aliases": [
+      "يعاتب",
+      "لوم"
+    ],
+    "confident": true
+  },
+  "blockade": {
+    "word": "حصار",
+    "aliases": [
+      "طوق"
+    ],
+    "confident": true
+  },
+  "blood-analysis": {
+    "word": "تحليل دم",
+    "aliases": [],
+    "confident": true
+  },
+  "blood-pressure": {
+    "word": "ضغط الدم",
+    "aliases": [],
+    "confident": true
+  },
+  "blue": {
+    "word": "أزرق",
+    "aliases": [],
+    "confident": true
+  },
+  "board-eraser": {
+    "word": "ممحاة",
+    "aliases": [
+      "مسّاحة سبورة"
+    ],
+    "confident": true
+  },
+  "bolivia": {
+    "word": "بوليفيا",
+    "aliases": [],
+    "confident": true
+  },
+  "book": {
+    "word": "كتاب",
+    "aliases": [
+      "كتب"
+    ],
+    "confident": true
+  },
+  "both of you": {
+    "word": "كلاكما",
+    "aliases": [
+      "أنتما الاثنين"
+    ],
+    "confident": true
+  },
+  "bottom": {
+    "word": "أسفل",
+    "aliases": [
+      "تحت",
+      "قاع"
+    ],
+    "confident": true
+  },
+  "boxing": {
+    "word": "ملاكمة",
+    "aliases": [],
+    "confident": true
+  },
+  "branch": {
+    "word": "فرع",
+    "aliases": [
+      "غصن"
+    ],
+    "confident": true
+  },
+  "brazil": {
+    "word": "البرازيل",
+    "aliases": [],
+    "confident": true
+  },
+  "bread": {
+    "word": "خبز",
+    "aliases": [
+      "عيش"
+    ],
+    "confident": true
+  },
+  "break": {
+    "word": "يكسر",
+    "aliases": [
+      "كسر",
+      "يحطم"
+    ],
+    "confident": true
+  },
+  "breakfast": {
+    "word": "فطور",
+    "aliases": [
+      "إفطار"
+    ],
+    "confident": true
+  },
+  "bridge": {
+    "word": "جسر",
+    "aliases": [
+      "كبّري"
+    ],
+    "confident": true
+  },
+  "britain": {
+    "word": "بريطانيا",
+    "aliases": [
+      "المملكة المتحدة"
+    ],
+    "confident": true
+  },
+  "broad-bean": {
+    "word": "فول",
+    "aliases": [
+      "باقلاء"
+    ],
+    "confident": true
+  },
+  "brother": {
+    "word": "أخ",
+    "aliases": [
+      "شقيق"
+    ],
+    "confident": true
+  },
+  "brown": {
+    "word": "بني",
+    "aliases": [
+      "أسمر"
+    ],
+    "confident": true
+  },
+  "budget": {
+    "word": "ميزانية",
+    "aliases": [
+      "موانة",
+      "موازنة"
+    ],
+    "confident": true
+  },
+  "build": {
+    "word": "يبني",
+    "aliases": [
+      "يشيد",
+      "يعمر"
+    ],
+    "confident": true
+  },
+  "bulgaria": {
+    "word": "بلغاريا",
+    "aliases": [],
+    "confident": true
+  },
+  "bulldozer": {
+    "word": "جرافة",
+    "aliases": [
+      "بلدوزر",
+      "آفة"
+    ],
+    "confident": true
+  },
+  "burning": {
+    "word": "حريق",
+    "aliases": [
+      "احتراق",
+      "اشتعال"
+    ],
+    "confident": true
+  },
+  "bus-station": {
+    "word": "محطة حافلات",
+    "aliases": [
+      "موقف أتوبيس",
+      "محطة أتوبيس"
+    ],
+    "confident": true
+  },
+  "bus": {
+    "word": "حافلة",
+    "aliases": [
+      "أتوبيس",
+      "باص"
+    ],
+    "confident": true
+  },
+  "butter": {
+    "word": "زبدة",
+    "aliases": [
+      "سمنة"
+    ],
+    "confident": true
+  },
+  "button": {
+    "word": "زر",
+    "aliases": [
+      "زرار"
+    ],
+    "confident": true
+  },
+  "buy": {
+    "word": "يشتري",
+    "aliases": [
+      "يقتني"
+    ],
+    "confident": true
+  },
+  "cabbage": {
+    "word": "ملفوف",
+    "aliases": [
+      "كرنب"
+    ],
+    "confident": true
+  },
+  "cafe": {
+    "word": "مقهى",
+    "aliases": [
+      "كافيه"
+    ],
+    "confident": true
+  },
+  "cairo": {
+    "word": "القاهرة",
+    "aliases": [],
+    "confident": true
+  },
+  "cakes": {
+    "word": "كعك",
+    "aliases": [
+      "كيك",
+      "جاتوه"
+    ],
+    "confident": true
+  },
+  "call": {
+    "word": "يتصل",
+    "aliases": [
+      "ينادي",
+      "يهاتف"
+    ],
+    "confident": true
+  },
+  "calls-to-prayer": {
+    "word": "أذان",
+    "aliases": [
+      "نداء الصلاة"
+    ],
+    "confident": true
+  },
+  "camel": {
+    "word": "جمل",
+    "aliases": [
+      "ناقة",
+      "بعير"
+    ],
+    "confident": true
+  },
+  "camels-race": {
+    "word": "سباق الهجن",
+    "aliases": [
+      "سباق الإبل"
+    ],
+    "confident": true
+  },
+  "camp": {
+    "word": "معسكر",
+    "aliases": [
+      "خيمة"
+    ],
+    "confident": true
+  },
+  "canada": {
+    "word": "كندا",
+    "aliases": [],
+    "confident": true
+  },
+  "cancer": {
+    "word": "سرطان",
+    "aliases": [
+      "ورم خبيث"
+    ],
+    "confident": true
+  },
+  "capital": {
+    "word": "عاصمة",
+    "aliases": [
+      "رأس مال"
+    ],
+    "confident": true
+  },
+  "caps-lock": {
+    "word": "قفل الحروف الكبيرة",
+    "aliases": [],
+    "confident": true
+  },
+  "capsule": {
+    "word": "كبسولة",
+    "aliases": [
+      "حبة دواء"
+    ],
+    "confident": true
+  },
+  "car": {
+    "word": "سيارة",
+    "aliases": [
+      "عربية"
+    ],
+    "confident": true
+  },
+  "carpenter": {
+    "word": "نجار",
+    "aliases": [],
+    "confident": true
+  },
+  "carpet": {
+    "word": "سجاد",
+    "aliases": [
+      "موكيت"
+    ],
+    "confident": true
+  },
+  "carrot": {
+    "word": "جزر",
+    "aliases": [],
+    "confident": true
+  },
+  "cars-race": {
+    "word": "سباق السيارات",
+    "aliases": [],
+    "confident": true
+  },
+  "carve": {
+    "word": "ينحت",
+    "aliases": [
+      "يحفر"
+    ],
+    "confident": true
+  },
+  "cassette-tape": {
+    "word": "شريط كاسيت",
+    "aliases": [
+      "شريط تسجيل"
+    ],
+    "confident": true
+  },
+  "cat": {
+    "word": "قطة",
+    "aliases": [
+      "ههرة"
+    ],
+    "confident": true
+  },
+  "cauliflower": {
+    "word": "قرنبيط",
+    "aliases": [
+      "زهرة"
+    ],
+    "confident": true
+  },
+  "cave": {
+    "word": "كهف",
+    "aliases": [
+      "غار"
+    ],
+    "confident": true
+  },
+  "censer": {
+    "word": "مبخرة",
+    "aliases": [
+      "مجمرة"
+    ],
+    "confident": true
+  },
+  "center": {
+    "word": "مركز",
+    "aliases": [
+      "وسط"
+    ],
+    "confident": true
+  },
+  "centiliter": {
+    "word": "سنتيلتر",
+    "aliases": [],
+    "confident": true
+  },
+  "centimeter": {
+    "word": "سنتيمتر",
+    "aliases": [],
+    "confident": true
+  },
+  "central-heater": {
+    "word": "تدفئة مركزية",
+    "aliases": [
+      "مدفأة مركزية"
+    ],
+    "confident": true
+  },
+  "century": {
+    "word": "قرن",
+    "aliases": [
+      "قرون",
+      "مائة سنة"
+    ],
+    "confident": true
+  },
+  "cerebral-paralysis": {
+    "word": "شلل دماغي",
+    "aliases": [
+      "شلل الأطفال المخي"
+    ],
+    "confident": true
+  },
+  "chair": {
+    "word": "كرسي",
+    "aliases": [
+      "كراسي"
+    ],
+    "confident": true
+  },
+  "chairman": {
+    "word": "رئيس مجلس الإدارة",
+    "aliases": [
+      "رئيس",
+      "رئيس اللجنة"
+    ],
+    "confident": true
+  },
+  "chalk": {
+    "word": "طباشير",
+    "aliases": [
+      "قلم سبورة"
+    ],
+    "confident": true
+  },
+  "championship trophy": {
+    "word": "كأس البطولة",
+    "aliases": [
+      "كأس",
+      "درع البطولة"
+    ],
+    "confident": true
+  },
+  "chandelier": {
+    "word": "نجفة",
+    "aliases": [
+      "ثريا"
+    ],
+    "confident": true
+  },
+  "charity": {
+    "word": "صدقة",
+    "aliases": [
+      "عمل خير",
+      "جمعية خيرية",
+      "تبرع"
+    ],
+    "confident": true
+  },
+  "cheap": {
+    "word": "رخيص",
+    "aliases": [
+      "زهيد الثمن"
+    ],
+    "confident": true
+  },
+  "check": {
+    "word": "شيك",
+    "aliases": [
+      "صك مصرفي",
+      "يفحص"
+    ],
+    "confident": true
+  },
+  "cheese": {
+    "word": "جبن",
+    "aliases": [
+      "جبنة"
+    ],
+    "confident": true
+  },
+  "chef": {
+    "word": "طاهٍ",
+    "aliases": [
+      "طباخ"
+    ],
+    "confident": true
+  },
+  "chess": {
+    "word": "شطرنج",
+    "aliases": [
+      "لعبة الشطرنج"
+    ],
+    "confident": true
+  },
+  "chicken": {
+    "word": "دجاجة",
+    "aliases": [
+      "دجاج",
+      "فراخ"
+    ],
+    "confident": true
+  },
+  "chickling-vetch": {
+    "word": "جلبان",
+    "aliases": [
+      "بيسارة"
+    ],
+    "confident": false
+  },
+  "child": {
+    "word": "طفل",
+    "aliases": [
+      "أطفال",
+      "صبي"
+    ],
+    "confident": true
+  },
+  "childbirth": {
+    "word": "ولادة",
+    "aliases": [
+      "إنجاب"
+    ],
+    "confident": true
+  },
+  "chile": {
+    "word": "تشيلي",
+    "aliases": [
+      "دولة تشيلي"
+    ],
+    "confident": true
+  },
+  "china": {
+    "word": "الصين",
+    "aliases": [
+      "جمهورية الصين"
+    ],
+    "confident": true
+  },
+  "chip": {
+    "word": "رقاقة",
+    "aliases": [
+      "شريحة إلكترونية",
+      "رقائق بطاطس"
+    ],
+    "confident": true
+  },
+  "chocolate": {
+    "word": "شوكولاتة",
+    "aliases": [
+      "شوكلاته"
+    ],
+    "confident": true
+  },
+  "choose": {
+    "word": "يختار",
+    "aliases": [
+      "ينتقي"
+    ],
+    "confident": true
+  },
+  "christian": {
+    "word": "مسيحي",
+    "aliases": [
+      "نصراني"
+    ],
+    "confident": true
+  },
+  "church": {
+    "word": "كنيسة",
+    "aliases": [
+      "كنائس"
+    ],
+    "confident": true
+  },
+  "circle": {
+    "word": "دائرة",
+    "aliases": [
+      "دوائر"
+    ],
+    "confident": true
+  },
+  "city": {
+    "word": "مدينة",
+    "aliases": [
+      "بلدة",
+      "مدن"
+    ],
+    "confident": true
+  },
+  "classroom": {
+    "word": "فصل دراسي",
+    "aliases": [
+      "حجرة الدراسية",
+      "صف دراسي"
+    ],
+    "confident": true
+  },
+  "cloak": {
+    "word": "عباءة",
+    "aliases": [
+      "بشت",
+      "معطف"
+    ],
+    "confident": true
+  },
+  "close": {
+    "word": "يغلق",
+    "aliases": [
+      "يقفل",
+      "قريب"
+    ],
+    "confident": true
+  },
+  "clothes-rail": {
+    "word": "حامل ملابس",
+    "aliases": [
+      "شماعة ملابس"
+    ],
+    "confident": true
+  },
+  "clothes": {
+    "word": "ملابس",
+    "aliases": [
+      "ثياب",
+      "لبس"
+    ],
+    "confident": true
+  },
+  "club": {
+    "word": "نادي",
+    "aliases": [
+      "نادي رياضي"
+    ],
+    "confident": true
+  },
+  "coat": {
+    "word": "معطف",
+    "aliases": [
+      "جاكيت",
+      "بالتو"
+    ],
+    "confident": true
+  },
+  "coconut": {
+    "word": "جوز الهند",
+    "aliases": [
+      "نارجيل"
+    ],
+    "confident": true
+  },
+  "cold": {
+    "word": "بارد",
+    "aliases": [
+      "برد",
+      "رشح"
+    ],
+    "confident": true
+  },
+  "colic": {
+    "word": "مغص",
+    "aliases": [
+      "ألم بطن"
+    ],
+    "confident": true
+  },
+  "college": {
+    "word": "كلية",
+    "aliases": [
+      "جامعة"
+    ],
+    "confident": true
+  },
+  "colombia": {
+    "word": "كولومبيا",
+    "aliases": [],
+    "confident": true
+  },
+  "color": {
+    "word": "لون",
+    "aliases": [
+      "ألوان"
+    ],
+    "confident": true
+  },
+  "commerce": {
+    "word": "تجارة",
+    "aliases": [
+      "تجاري"
+    ],
+    "confident": true
+  },
+  "compact-disc": {
+    "word": "قرص مدمج",
+    "aliases": [
+      "سي دي"
+    ],
+    "confident": true
+  },
+  "compass": {
+    "word": "بوصلة",
+    "aliases": [
+      "وجهة"
+    ],
+    "confident": true
+  },
+  "confused": {
+    "word": "محتار",
+    "aliases": [
+      "حائر",
+      "ارتباك"
+    ],
+    "confident": true
+  },
+  "constipation": {
+    "word": "إمساك",
+    "aliases": [],
+    "confident": true
+  },
+  "contempt": {
+    "word": "احتقار",
+    "aliases": [
+      "ازدراء"
+    ],
+    "confident": true
+  },
+  "control-key": {
+    "word": "مفتاح التحكم",
+    "aliases": [
+      "كنترول"
+    ],
+    "confident": true
+  },
+  "cooker": {
+    "word": "موقد",
+    "aliases": [
+      "بوتاجاز",
+      "طباخ"
+    ],
+    "confident": true
+  },
+  "cooperation-council-for-the-ar": {
+    "word": "مجلس التعاون الخليجي",
+    "aliases": [
+      "مجلس التعاون لدول الخليج العربية"
+    ],
+    "confident": true
+  },
+  "coordination": {
+    "word": "تنسيق",
+    "aliases": [
+      "تنظيم"
+    ],
+    "confident": true
+  },
+  "copy": {
+    "word": "نسخ",
+    "aliases": [
+      "يخلق نسخة"
+    ],
+    "confident": true
+  },
+  "coup": {
+    "word": "انقلاب",
+    "aliases": [
+      "انقلاب عسكري"
+    ],
+    "confident": true
+  },
+  "courageous": {
+    "word": "شجاع",
+    "aliases": [
+      "جريء",
+      "بجاح"
+    ],
+    "confident": true
+  },
+  "cousin": {
+    "word": "ابن العم",
+    "aliases": [
+      "ابن الخال",
+      "ابن الخالة",
+      "ابن العمة"
+    ],
+    "confident": true
+  },
+  "cow": {
+    "word": "بقرة",
+    "aliases": [
+      "أبقار"
+    ],
+    "confident": true
+  },
+  "coward": {
+    "word": "جبان",
+    "aliases": [
+      "خائف"
+    ],
+    "confident": true
+  },
+  "cpu": {
+    "word": "وحدة المعالجة المركزية",
+    "aliases": [
+      "معالج الحاسوب"
+    ],
+    "confident": true
+  },
+  "crab": {
+    "word": "سرطان البحر",
+    "aliases": [
+      "قبقب",
+      "كابوريا"
+    ],
+    "confident": true
+  },
+  "creation": {
+    "word": "خلق",
+    "aliases": [
+      "إبداع",
+      "تكوين"
+    ],
+    "confident": true
+  },
+  "credit": {
+    "word": "ائتمان",
+    "aliases": [
+      "رصيد",
+      "دين"
+    ],
+    "confident": true
+  },
+  "crocodile": {
+    "word": "تمساح",
+    "aliases": [],
+    "confident": true
+  },
+  "crying": {
+    "word": "بكاء",
+    "aliases": [
+      "يبكي"
+    ],
+    "confident": true
+  },
+  "cubic-meter": {
+    "word": "متر مكعب",
+    "aliases": [],
+    "confident": true
+  },
+  "cucumber": {
+    "word": "خيار",
+    "aliases": [],
+    "confident": true
+  },
+  "culture": {
+    "word": "ثقافة",
+    "aliases": [
+      "حضارة"
+    ],
+    "confident": true
+  },
+  "cup": {
+    "word": "كوب",
+    "aliases": [
+      "فنجان",
+      "كاس"
+    ],
+    "confident": true
+  },
+  "cupful": {
+    "word": "ملء الكوب",
+    "aliases": [
+      "كوب كامل"
+    ],
+    "confident": true
+  },
+  "czech": {
+    "word": "تشيكيا",
+    "aliases": [
+      "الجمهورية التشيكية"
+    ],
+    "confident": true
+  },
+  "dalah": {
+    "word": "دلة",
+    "aliases": [
+      "دلة القهوة"
+    ],
+    "confident": true
+  },
+  "damascus": {
+    "word": "دمشق",
+    "aliases": [],
+    "confident": true
+  },
+  "dark": {
+    "word": "مظلم",
+    "aliases": [
+      "ظلام",
+      "عتمة"
+    ],
+    "confident": true
+  },
+  "dates": {
+    "word": "تمر",
+    "aliases": [
+      "بلح",
+      "رطب"
+    ],
+    "confident": true
+  },
+  "daughter": {
+    "word": "ابنة",
+    "aliases": [
+      "بنت"
+    ],
+    "confident": true
+  },
+  "dawn": {
+    "word": "فجر",
+    "aliases": [
+      "صباح باكر"
+    ],
+    "confident": true
+  },
+  "day-of-judgment": {
+    "word": "يوم القيامة",
+    "aliases": [
+      "يوم الحساب"
+    ],
+    "confident": true
+  },
+  "day": {
+    "word": "يوم",
+    "aliases": [
+      "نهار"
+    ],
+    "confident": true
+  },
+  "dead-sea": {
+    "word": "البحر الميت",
+    "aliases": [],
+    "confident": true
+  },
+  "dean": {
+    "word": "عميد",
+    "aliases": [
+      "عميد الكلية"
+    ],
+    "confident": true
+  },
+  "death": {
+    "word": "موت",
+    "aliases": [
+      "وفاة",
+      "ممات"
+    ],
+    "confident": true
+  },
+  "debtor": {
+    "word": "مدين",
+    "aliases": [
+      "مستدين"
+    ],
+    "confident": true
+  },
+  "december": {
+    "word": "ديسمبر",
+    "aliases": [
+      "كانون الأول"
+    ],
+    "confident": true
+  },
+  "deciliter": {
+    "word": "ديسيلتر",
+    "aliases": [],
+    "confident": true
+  },
+  "decimeter": {
+    "word": "ديسيمتر",
+    "aliases": [],
+    "confident": true
+  },
+  "degree": {
+    "word": "درجة",
+    "aliases": [
+      "شهادة",
+      "مرتبة"
+    ],
+    "confident": true
+  },
+  "delete-key": {
+    "word": "حذف",
+    "aliases": [
+      "زر الحذف"
+    ],
+    "confident": true
+  },
+  "demonstration": {
+    "word": "مظاهرة",
+    "aliases": [
+      "احتجاج",
+      "مسيرة"
+    ],
+    "confident": true
+  },
+  "denmark": {
+    "word": "الدانمارك",
+    "aliases": [
+      "الدنمارك"
+    ],
+    "confident": true
+  },
+  "depression": {
+    "word": "اكتئاب",
+    "aliases": [
+      "حزن"
+    ],
+    "confident": true
+  },
+  "deranged": {
+    "word": "مختل",
+    "aliases": [
+      "مجنون",
+      "مهووس"
+    ],
+    "confident": true
+  },
+  "descend": {
+    "word": "ينزل",
+    "aliases": [
+      "يهبط"
+    ],
+    "confident": true
+  },
+  "desert": {
+    "word": "صحر",
+    "aliases": [
+      "بادية"
+    ],
+    "confident": true
+  },
+  "devil": {
+    "word": "شيطان",
+    "aliases": [
+      "إبليس"
+    ],
+    "confident": true
+  },
+  "dhuhr-prayer": {
+    "word": "صلاة الظهر",
+    "aliases": [
+      "ظهر"
+    ],
+    "confident": true
+  },
+  "diabetes": {
+    "word": "سكري",
+    "aliases": [
+      "مرض السكري"
+    ],
+    "confident": true
+  },
+  "diameter": {
+    "word": "قطر",
+    "aliases": [
+      "قطر الدائرة"
+    ],
+    "confident": true
+  },
+  "diarrhea": {
+    "word": "إسهال",
+    "aliases": [],
+    "confident": true
+  },
+  "different": {
+    "word": "مختلف",
+    "aliases": [
+      "متنوع",
+      "غير متشابه"
+    ],
+    "confident": true
+  },
+  "digestive-system": {
+    "word": "جهاز هضمي",
+    "aliases": [],
+    "confident": true
+  },
+  "dinar": {
+    "word": "دينار",
+    "aliases": [],
+    "confident": true
+  },
+  "directory": {
+    "word": "دليل",
+    "aliases": [
+      "فهرس"
+    ],
+    "confident": true
+  },
+  "dirham": {
+    "word": "درهم",
+    "aliases": [],
+    "confident": true
+  },
+  "disgusted": {
+    "word": "مشمئز",
+    "aliases": [
+      "متقزز",
+      "قرفان"
+    ],
+    "confident": true
+  },
+  "dish": {
+    "word": "طبق",
+    "aliases": [
+      "صحن",
+      "ماعون"
+    ],
+    "confident": true
+  },
+  "disobedience-to-parents": {
+    "word": "عقوق الوالدين",
+    "aliases": [
+      "عقوق"
+    ],
+    "confident": true
+  },
+  "divine-decree-and-destiny": {
+    "word": "القضاء والقدر",
+    "aliases": [
+      "قدر",
+      "قضاء"
+    ],
+    "confident": true
+  },
+  "division": {
+    "word": "قسمة",
+    "aliases": [
+      "تقسيم"
+    ],
+    "confident": true
+  },
+  "divorce": {
+    "word": "طلاق",
+    "aliases": [
+      "انفصال"
+    ],
+    "confident": true
+  },
+  "doctor": {
+    "word": "طبيب",
+    "aliases": [
+      "دكتور"
+    ],
+    "confident": true
+  },
+  "dog": {
+    "word": "كلب",
+    "aliases": [],
+    "confident": true
+  },
+  "doha": {
+    "word": "الدوحة",
+    "aliases": [],
+    "confident": true
+  },
+  "dollar": {
+    "word": "دولار",
+    "aliases": [],
+    "confident": true
+  },
+  "dolphin": {
+    "word": "دلفين",
+    "aliases": [
+      "درفيل"
+    ],
+    "confident": true
+  },
+  "dome-of-the-rock": {
+    "word": "قبة الصخرة",
+    "aliases": [],
+    "confident": true
+  },
+  "donkey": {
+    "word": "حمار",
+    "aliases": [],
+    "confident": true
+  },
+  "door": {
+    "word": "باب",
+    "aliases": [],
+    "confident": true
+  },
+  "draftsman": {
+    "word": "رسام هندسي",
+    "aliases": [
+      "خطاط",
+      "مصمم"
+    ],
+    "confident": true
+  },
+  "dress": {
+    "word": "فستان",
+    "aliases": [
+      "ثوب",
+      "لباس"
+    ],
+    "confident": true
+  },
+  "dressing": {
+    "word": "ضمادة",
+    "aliases": [
+      "تضميد الجراح"
+    ],
+    "confident": true
+  },
+  "drink": {
+    "word": "يشرب",
+    "aliases": [
+      "شراب",
+      "مشروب"
+    ],
+    "confident": true
+  },
+  "driver": {
+    "word": "سائق",
+    "aliases": [
+      "سواق",
+      "چوفير"
+    ],
+    "confident": true
+  },
+  "dropper": {
+    "word": "قطارة",
+    "aliases": [
+      "قطارة دواء"
+    ],
+    "confident": true
+  },
+  "drugs": {
+    "word": "مخدرات",
+    "aliases": [
+      "مسكرات",
+      "حبوب منعزلة"
+    ],
+    "confident": true
+  },
+  "drum": {
+    "word": "طبلة",
+    "aliases": [
+      "طبل"
+    ],
+    "confident": true
+  },
+  "drums": {
+    "word": "طبول",
+    "aliases": [
+      "درمز"
+    ],
+    "confident": true
+  },
+  "duck": {
+    "word": "بطة",
+    "aliases": [
+      "بط"
+    ],
+    "confident": true
+  },
+  "duties": {
+    "word": "واجبات",
+    "aliases": [
+      "مهام",
+      "فروض"
+    ],
+    "confident": true
+  },
+  "dye": {
+    "word": "صبغة",
+    "aliases": [
+      "يصبغ",
+      "لون"
+    ],
+    "confident": true
+  },
+  "dyer": {
+    "word": "صباغ",
+    "aliases": [
+      "الصباع"
+    ],
+    "confident": true
+  },
+  "eagle": {
+    "word": "نسر",
+    "aliases": [
+      "عقاب"
+    ],
+    "confident": true
+  },
+  "early": {
+    "word": "مبكر",
+    "aliases": [
+      "بكرا",
+      "بدري"
+    ],
+    "confident": true
+  },
+  "earth": {
+    "word": "أرض",
+    "aliases": [
+      "اليابسة"
+    ],
+    "confident": true
+  },
+  "earthquake": {
+    "word": "زلزال",
+    "aliases": [
+      "هزة أرضية",
+      "زلزال مدمر"
+    ],
+    "confident": true
+  },
+  "east": {
+    "word": "شرق",
+    "aliases": [
+      "الجهة الشرقية"
+    ],
+    "confident": true
+  },
+  "educated": {
+    "word": "متعلم",
+    "aliases": [
+      "مثقف"
+    ],
+    "confident": true
+  },
+  "educating": {
+    "word": "تعليم",
+    "aliases": [
+      "تربية",
+      "تثقيف"
+    ],
+    "confident": true
+  },
+  "eggplant": {
+    "word": "باذنجان",
+    "aliases": [
+      "باذنجانه"
+    ],
+    "confident": true
+  },
+  "egypt": {
+    "word": "مصر",
+    "aliases": [
+      "جمهورية مصر العربية"
+    ],
+    "confident": true
+  },
+  "eid-al-adha": {
+    "word": "عيد الأضحى",
+    "aliases": [
+      "العيد الكبير"
+    ],
+    "confident": true
+  },
+  "eid-al-fitr": {
+    "word": "عيد الفطر",
+    "aliases": [
+      "العيد الصغير"
+    ],
+    "confident": true
+  },
+  "eid-sermon": {
+    "word": "خطبة العيد",
+    "aliases": [
+      "موعد العيد"
+    ],
+    "confident": true
+  },
+  "eid": {
+    "word": "عيد",
+    "aliases": [
+      "أعياد"
+    ],
+    "confident": true
+  },
+  "eight-hundred": {
+    "word": "ثمانمائة",
+    "aliases": [
+      "800"
+    ],
+    "confident": true
+  },
+  "eight": {
+    "word": "ثمانية",
+    "aliases": [
+      "8"
+    ],
+    "confident": true
+  },
+  "eighteen": {
+    "word": "ثمانية عشر",
+    "aliases": [
+      "18"
+    ],
+    "confident": true
+  },
+  "eighty": {
+    "word": "ثمانون",
+    "aliases": [
+      "80"
+    ],
+    "confident": true
+  },
+  "electing": {
+    "word": "ينتخب",
+    "aliases": [
+      "انتخاب"
+    ],
+    "confident": true
+  },
+  "elections": {
+    "word": "انتخابات",
+    "aliases": [
+      "عملية انتخابية"
+    ],
+    "confident": true
+  },
+  "electrics": {
+    "word": "كهرباء",
+    "aliases": [
+      "أجهزة كهربائية"
+    ],
+    "confident": true
+  },
+  "elementary-school": {
+    "word": "مدرسة ابتدائية",
+    "aliases": [
+      "التعليم الابتدائي"
+    ],
+    "confident": true
+  },
+  "elephant": {
+    "word": "فيل",
+    "aliases": [
+      "أفيال"
+    ],
+    "confident": true
+  },
+  "eleven": {
+    "word": "أحد عشر",
+    "aliases": [
+      "11"
+    ],
+    "confident": true
+  },
+  "embassy": {
+    "word": "سفارة",
+    "aliases": [
+      "قنصلية"
+    ],
+    "confident": true
+  },
+  "emirates": {
+    "word": "الإمارات",
+    "aliases": [
+      "دولة الإمارات العربية المتحدة"
+    ],
+    "confident": true
+  },
+  "end-key": {
+    "word": "مفتاح النهاية",
+    "aliases": [
+      "زر الإنهاء"
+    ],
+    "confident": true
+  },
+  "enemy": {
+    "word": "عدو",
+    "aliases": [
+      "خصم"
+    ],
+    "confident": true
+  },
+  "engagement": {
+    "word": "خطوبة",
+    "aliases": [
+      "خطبة",
+      "ارتباط"
+    ],
+    "confident": true
+  },
+  "engineer": {
+    "word": "مهندس",
+    "aliases": [
+      "مهندسة"
+    ],
+    "confident": true
+  },
+  "english-language": {
+    "word": "اللغة الإنجليزية",
+    "aliases": [
+      "إنجليزي"
+    ],
+    "confident": true
+  },
+  "enter-key": {
+    "word": "مفتاح الإدخال",
+    "aliases": [
+      "إدخال"
+    ],
+    "confident": true
+  },
+  "enter": {
+    "word": "يدخل",
+    "aliases": [
+      "دخول"
+    ],
+    "confident": true
+  },
+  "entertainment-park": {
+    "word": "مدينة ملاهي",
+    "aliases": [
+      "ملاهي"
+    ],
+    "confident": true
+  },
+  "envy": {
+    "word": "حسد",
+    "aliases": [
+      "يحسد"
+    ],
+    "confident": true
+  },
+  "epidemic": {
+    "word": "وباء",
+    "aliases": [
+      "جائحة"
+    ],
+    "confident": true
+  },
+  "equator": {
+    "word": "خط الاستواء",
+    "aliases": [],
+    "confident": true
+  },
+  "eraser": {
+    "word": "ممحاة",
+    "aliases": [
+      "استيكة",
+      "ممحاة الطباشير"
+    ],
+    "confident": true
+  },
+  "esc": {
+    "word": "زر الخروج",
+    "aliases": [
+      "مفتاح الهروب"
+    ],
+    "confident": true
+  },
+  "ethiopia": {
+    "word": "إثيوبيا",
+    "aliases": [
+      "الحبشة"
+    ],
+    "confident": true
+  },
+  "euro": {
+    "word": "يورو",
+    "aliases": [],
+    "confident": true
+  },
+  "europe": {
+    "word": "أوروبا",
+    "aliases": [],
+    "confident": true
+  },
+  "eve": {
+    "word": "حواء",
+    "aliases": [],
+    "confident": true
+  },
+  "even-if": {
+    "word": "حتى لو",
+    "aliases": [
+      "ولو"
+    ],
+    "confident": true
+  },
+  "evening": {
+    "word": "مساء",
+    "aliases": [
+      "المساء"
+    ],
+    "confident": true
+  },
+  "everything": {
+    "word": "كل شيء",
+    "aliases": [
+      "جميع"
+    ],
+    "confident": true
+  },
+  "evil": {
+    "word": "شر",
+    "aliases": [
+      "شرير"
+    ],
+    "confident": true
+  },
+  "excellent": {
+    "word": "ممتاز",
+    "aliases": [
+      "رائع",
+      "جيد جدا"
+    ],
+    "confident": true
+  },
+  "exchange": {
+    "word": "يتبادل",
+    "aliases": [
+      "تبادل",
+      "صرافة"
+    ],
+    "confident": true
+  },
+  "exhibition": {
+    "word": "معرض",
+    "aliases": [
+      "معارض"
+    ],
+    "confident": true
+  },
+  "exiting-ihram": {
+    "word": "التحلل من الإحرام",
+    "aliases": [
+      "تحلل"
+    ],
+    "confident": true
+  },
+  "expensive": {
+    "word": "غالي",
+    "aliases": [
+      "باهظ الثمن"
+    ],
+    "confident": true
+  },
+  "exploitation": {
+    "word": "استغلال",
+    "aliases": [
+      "يستغل"
+    ],
+    "confident": true
+  },
+  "eyeglasses": {
+    "word": "نظارة",
+    "aliases": [
+      "نظارات"
+    ],
+    "confident": true
+  },
+  "face": {
+    "word": "وجه",
+    "aliases": [],
+    "confident": true
+  },
+  "faculty-of-arts": {
+    "word": "كلية الآداب",
+    "aliases": [
+      "آداب"
+    ],
+    "confident": true
+  },
+  "faculty-of-commerce-and-econom": {
+    "word": "كلية التجارة والاقتصاد",
+    "aliases": [
+      "تجارة واقتصاد"
+    ],
+    "confident": true
+  },
+  "faculty-of-dentistry": {
+    "word": "كلية طب الأسنان",
+    "aliases": [
+      "طب أسنان"
+    ],
+    "confident": true
+  },
+  "faculty-of-education": {
+    "word": "كلية التربية",
+    "aliases": [
+      "تربية"
+    ],
+    "confident": true
+  },
+  "faculty-of-engineering": {
+    "word": "كلية الهندسة",
+    "aliases": [
+      "هندسة"
+    ],
+    "confident": true
+  },
+  "faculty-of-fine-arts": {
+    "word": "كلية الفنون الجميلة",
+    "aliases": [
+      "فنون جميلة"
+    ],
+    "confident": true
+  },
+  "faculty-of-journalism-and-mass": {
+    "word": "كلية الاعلام",
+    "aliases": [
+      "صحافة واعلام"
+    ],
+    "confident": true
+  },
+  "faculty-of-law": {
+    "word": "كلية الحقوق",
+    "aliases": [
+      "حقوق",
+      "شريعة وقانون"
+    ],
+    "confident": true
+  },
+  "faculty-of-medicine": {
+    "word": "كلية الطب",
+    "aliases": [
+      "طب بشرى"
+    ],
+    "confident": true
+  },
+  "faculty-of-militarism": {
+    "word": "الكلية العسكرية",
+    "aliases": [
+      "كلية حربية"
+    ],
+    "confident": true
+  },
+  "faculty-of-pharmacy": {
+    "word": "كلية الصيدلة",
+    "aliases": [
+      "صيدلة"
+    ],
+    "confident": true
+  },
+  "faculty-of-science": {
+    "word": "كلية العلوم",
+    "aliases": [
+      "علوم"
+    ],
+    "confident": true
+  },
+  "faculty-of-sporting": {
+    "word": "كلية التربية الرياضية",
+    "aliases": [
+      "تربية رياضية"
+    ],
+    "confident": true
+  },
+  "faculty-of-technology": {
+    "word": "كلية التكنولوجيا",
+    "aliases": [
+      "حاسبات ومعلومات"
+    ],
+    "confident": true
+  },
+  "failing": {
+    "word": "يرسب",
+    "aliases": [
+      "رسوب",
+      "فاشل"
+    ],
+    "confident": true
+  },
+  "faith": {
+    "word": "إيمان",
+    "aliases": [
+      "عقيدة"
+    ],
+    "confident": true
+  },
+  "fajr-prayer": {
+    "word": "صلاة الفجر",
+    "aliases": [
+      "الفجر"
+    ],
+    "confident": true
+  },
+  "falcon": {
+    "word": "صقر",
+    "aliases": [
+      "طير الصقر"
+    ],
+    "confident": true
+  },
+  "family": {
+    "word": "عائلة",
+    "aliases": [
+      "أسرة"
+    ],
+    "confident": true
+  },
+  "fan": {
+    "word": "مروحة",
+    "aliases": [
+      "مشجع"
+    ],
+    "confident": true
+  },
+  "far": {
+    "word": "بعيد",
+    "aliases": [
+      "مسافة بعيدة"
+    ],
+    "confident": true
+  },
+  "farewell-tawaf": {
+    "word": "طواف الوداع",
+    "aliases": [],
+    "confident": true
+  },
+  "farmer": {
+    "word": "مزارع",
+    "aliases": [
+      "فلاح"
+    ],
+    "confident": true
+  },
+  "fast": {
+    "word": "سريع",
+    "aliases": [
+      "بسرعة"
+    ],
+    "confident": true
+  },
+  "fasting": {
+    "word": "صيام",
+    "aliases": [
+      "صوم"
+    ],
+    "confident": true
+  },
+  "fat": {
+    "word": "سمين",
+    "aliases": [
+      "بدين",
+      "شحم"
+    ],
+    "confident": true
+  },
+  "fault": {
+    "word": "خطأ",
+    "aliases": [
+      "ذنب",
+      "عذر"
+    ],
+    "confident": true
+  },
+  "february": {
+    "word": "فبراير",
+    "aliases": [
+      "شباط"
+    ],
+    "confident": true
+  },
+  "feeling": {
+    "word": "شعور",
+    "aliases": [
+      "إحساس"
+    ],
+    "confident": true
+  },
+  "female-this": {
+    "word": "هذه",
+    "aliases": [
+      "تلك"
+    ],
+    "confident": true
+  },
+  "female": {
+    "word": "أنثى",
+    "aliases": [
+      "امرأة",
+      "بنت"
+    ],
+    "confident": true
+  },
+  "fever": {
+    "word": "حمى",
+    "aliases": [
+      "سخونة",
+      "حرارة"
+    ],
+    "confident": true
+  },
+  "fiddle": {
+    "word": "كمان",
+    "aliases": [
+      "آلة الكمان"
+    ],
+    "confident": true
+  },
+  "fifteen": {
+    "word": "خمسة عشر",
+    "aliases": [],
+    "confident": true
+  },
+  "fifty": {
+    "word": "خمسون",
+    "aliases": [],
+    "confident": true
+  },
+  "fig": {
+    "word": "تين",
+    "aliases": [],
+    "confident": true
+  },
+  "file": {
+    "word": "ملف",
+    "aliases": [
+      "أرشيف"
+    ],
+    "confident": true
+  },
+  "fine": {
+    "word": "بخير",
+    "aliases": [
+      "جيد",
+      "ممتاز"
+    ],
+    "confident": true
+  },
+  "finland": {
+    "word": "فنلندا",
+    "aliases": [],
+    "confident": true
+  },
+  "fireman": {
+    "word": "رجل إطفاء",
+    "aliases": [
+      "إطفائي"
+    ],
+    "confident": true
+  },
+  "first-aid": {
+    "word": "إسعافات أولية",
+    "aliases": [],
+    "confident": true
+  },
+  "first": {
+    "word": "أول",
+    "aliases": [
+      "الأول"
+    ],
+    "confident": true
+  },
+  "fish": {
+    "word": "سمك",
+    "aliases": [
+      "سمكة"
+    ],
+    "confident": true
+  },
+  "five-hundred": {
+    "word": "خمسمائة",
+    "aliases": [],
+    "confident": true
+  },
+  "five": {
+    "word": "خمسة",
+    "aliases": [],
+    "confident": true
+  },
+  "flag": {
+    "word": "علم",
+    "aliases": [
+      "راية"
+    ],
+    "confident": true
+  },
+  "floppy-disc": {
+    "word": "قرص مرن",
+    "aliases": [],
+    "confident": true
+  },
+  "floppy": {
+    "word": "مرن",
+    "aliases": [],
+    "confident": true
+  },
+  "fly": {
+    "word": "يُحلق",
+    "aliases": [
+      "طيران",
+      "ذبابة"
+    ],
+    "confident": true
+  },
+  "food-room": {
+    "word": "غرفة طعام",
+    "aliases": [
+      "سفرة"
+    ],
+    "confident": true
+  },
+  "foot": {
+    "word": "قدم",
+    "aliases": [],
+    "confident": true
+  },
+  "football": {
+    "word": "كرة قدم",
+    "aliases": [],
+    "confident": true
+  },
+  "for both": {
+    "word": "لكلتيهما",
+    "aliases": [
+      "لكليهما",
+      "للأثنين"
+    ],
+    "confident": true
+  },
+  "for me": {
+    "word": "لي",
+    "aliases": [
+      "من أجلي"
+    ],
+    "confident": true
+  },
+  "for us": {
+    "word": "لنا",
+    "aliases": [
+      "من أجلنا"
+    ],
+    "confident": true
+  },
+  "for you": {
+    "word": "لك",
+    "aliases": [
+      "من أجلك"
+    ],
+    "confident": true
+  },
+  "forbidden-haram": {
+    "word": "محرم",
+    "aliases": [
+      "حرام",
+      "ممنوع"
+    ],
+    "confident": true
+  },
+  "forgiveness": {
+    "word": "مغفرة",
+    "aliases": [
+      "صفح",
+      "عفو"
+    ],
+    "confident": true
+  },
+  "fork": {
+    "word": "شوكة",
+    "aliases": [
+      "شوكة طعام"
+    ],
+    "confident": true
+  },
+  "forty": {
+    "word": "أربعون",
+    "aliases": [
+      "الاربعين"
+    ],
+    "confident": true
+  },
+  "four-hundred": {
+    "word": "أربعمائة",
+    "aliases": [
+      "اربع مية"
+    ],
+    "confident": true
+  },
+  "four-seasons": {
+    "word": "الفصول الأربعة",
+    "aliases": [
+      "فصول السنة"
+    ],
+    "confident": true
+  },
+  "four": {
+    "word": "أربعة",
+    "aliases": [],
+    "confident": true
+  },
+  "fourteen": {
+    "word": "أربعة عشر",
+    "aliases": [
+      "اربعتاشر"
+    ],
+    "confident": true
+  },
+  "fox": {
+    "word": "ثعلب",
+    "aliases": [],
+    "confident": true
+  },
+  "franc": {
+    "word": "فرنك",
+    "aliases": [],
+    "confident": true
+  },
+  "france": {
+    "word": "فرنسا",
+    "aliases": [],
+    "confident": true
+  },
+  "freezer": {
+    "word": "مجمد",
+    "aliases": [
+      "فريزر",
+      "ديب فريزر"
+    ],
+    "confident": true
+  },
+  "friday-sermon": {
+    "word": "خطبة الجمعة",
+    "aliases": [],
+    "confident": true
+  },
+  "friday": {
+    "word": "يوم الجمعة",
+    "aliases": [
+      "الجمعة"
+    ],
+    "confident": true
+  },
+  "from": {
+    "word": "من",
+    "aliases": [],
+    "confident": true
+  },
+  "fuel-station": {
+    "word": "محطة وقود",
+    "aliases": [
+      "محطة بنزين"
+    ],
+    "confident": true
+  },
+  "galabia": {
+    "word": "جلابية",
+    "aliases": [
+      "ثوب",
+      "جلابية مصرية"
+    ],
+    "confident": true
+  },
+  "garlic": {
+    "word": "ثوم",
+    "aliases": [],
+    "confident": true
+  },
+  "gas": {
+    "word": "غاز",
+    "aliases": [
+      "بنزين"
+    ],
+    "confident": true
+  },
+  "general-meeting": {
+    "word": "اجتماع عام",
+    "aliases": [
+      "جمعية عمومية"
+    ],
+    "confident": true
+  },
+  "general-secretary": {
+    "word": "أمين عام",
+    "aliases": [],
+    "confident": true
+  },
+  "generous": {
+    "word": "كريم",
+    "aliases": [
+      "سخي",
+      "جواد"
+    ],
+    "confident": true
+  },
+  "geography": {
+    "word": "جغرافيا",
+    "aliases": [],
+    "confident": true
+  },
+  "germany": {
+    "word": "ألمانيا",
+    "aliases": [],
+    "confident": true
+  },
+  "ghana": {
+    "word": "غانا",
+    "aliases": [],
+    "confident": true
+  },
+  "ghotra": {
+    "word": "غترة",
+    "aliases": [
+      "شماغ"
+    ],
+    "confident": true
+  },
+  "gift": {
+    "word": "هدية",
+    "aliases": [
+      "منحة"
+    ],
+    "confident": true
+  },
+  "giraffe": {
+    "word": "زرافة",
+    "aliases": [],
+    "confident": true
+  },
+  "girl": {
+    "word": "فتاة",
+    "aliases": [
+      "بنت"
+    ],
+    "confident": true
+  },
+  "global-union-of-deafs": {
+    "word": "الاتحاد العالمي للصم",
+    "aliases": [],
+    "confident": true
+  },
+  "glory-be-to-god": {
+    "word": "سبحان الله",
+    "aliases": [],
+    "confident": true
+  },
+  "glove": {
+    "word": "قفاز",
+    "aliases": [
+      "قفازات",
+      "جوانتي"
+    ],
+    "confident": true
+  },
+  "goal": {
+    "word": "هدف",
+    "aliases": [
+      "غاية"
+    ],
+    "confident": true
+  },
+  "god": {
+    "word": "الله",
+    "aliases": [
+      "الرب"
+    ],
+    "confident": true
+  },
+  "golden": {
+    "word": "ذهبي",
+    "aliases": [],
+    "confident": true
+  },
+  "good-deeds": {
+    "word": "أعمال حسنة",
+    "aliases": [
+      "حسنات",
+      "خير"
+    ],
+    "confident": true
+  },
+  "good": {
+    "word": "جيد",
+    "aliases": [
+      "حسن",
+      "كويس"
+    ],
+    "confident": true
+  },
+  "goodness": {
+    "word": "خير",
+    "aliases": [
+      "صلاح"
+    ],
+    "confident": true
+  },
+  "gorilla": {
+    "word": "غوريلا",
+    "aliases": [],
+    "confident": true
+  },
+  "governor": {
+    "word": "محافظ",
+    "aliases": [
+      "والي"
+    ],
+    "confident": true
+  },
+  "gram": {
+    "word": "جرام",
+    "aliases": [
+      "غرام"
+    ],
+    "confident": true
+  },
+  "grandchild": {
+    "word": "حفيد",
+    "aliases": [
+      "احفاد",
+      "حفيدة"
+    ],
+    "confident": true
+  },
+  "grandfather": {
+    "word": "جد",
+    "aliases": [
+      "الجد"
+    ],
+    "confident": true
+  },
+  "grandmother": {
+    "word": "جدة",
+    "aliases": [
+      "الجدة"
+    ],
+    "confident": true
+  },
+  "graveyard": {
+    "word": "مقبرة",
+    "aliases": [
+      "مقبور",
+      "تربة"
+    ],
+    "confident": true
+  },
+  "gravity": {
+    "word": "جاذبية",
+    "aliases": [
+      "الجاذبية الأرضية"
+    ],
+    "confident": true
+  },
+  "gray": {
+    "word": "رمادي",
+    "aliases": [
+      "رصاصي"
+    ],
+    "confident": true
+  },
+  "greece": {
+    "word": "اليونان",
+    "aliases": [],
+    "confident": true
+  },
+  "greedy": {
+    "word": "طماع",
+    "aliases": [
+      "جشع",
+      "طمع"
+    ],
+    "confident": true
+  },
+  "green-light": {
+    "word": "إشارة أخضر",
+    "aliases": [
+      "ضوء أخضر"
+    ],
+    "confident": true
+  },
+  "green": {
+    "word": "أخضر",
+    "aliases": [],
+    "confident": true
+  },
+  "greeting": {
+    "word": "تحية",
+    "aliases": [
+      "سلام",
+      "ترحيب"
+    ],
+    "confident": true
+  },
+  "grid": {
+    "word": "شبكة",
+    "aliases": [
+      "جدول"
+    ],
+    "confident": true
+  },
+  "grill": {
+    "word": "يشوي",
+    "aliases": [
+      "شواء",
+      "مشاوي"
+    ],
+    "confident": true
+  },
+  "grinitch": {
+    "word": "جرينتش",
+    "aliases": [
+      "توقيت جرينتش"
+    ],
+    "confident": true
+  },
+  "grow": {
+    "word": "ينمو",
+    "aliases": [
+      "تكبير",
+      "يزداد"
+    ],
+    "confident": true
+  },
+  "guest": {
+    "word": "ضيف",
+    "aliases": [
+      "زائر"
+    ],
+    "confident": true
+  },
+  "guests-room": {
+    "word": "غرفة ضيوف",
+    "aliases": [
+      "صصالون",
+      "استقبال"
+    ],
+    "confident": true
+  },
+  "guidance": {
+    "word": "إرشاد",
+    "aliases": [
+      "توجيه",
+      "هداية"
+    ],
+    "confident": true
+  },
+  "hajj": {
+    "word": "حج",
+    "aliases": [
+      "الحج"
+    ],
+    "confident": true
+  },
+  "hamburger": {
+    "word": "همبرجر",
+    "aliases": [
+      "برجر"
+    ],
+    "confident": true
+  },
+  "handball": {
+    "word": "كرة يد",
+    "aliases": [],
+    "confident": true
+  },
+  "happy": {
+    "word": "سعيد",
+    "aliases": [
+      "فرحان",
+      "مبسوط"
+    ],
+    "confident": true
+  },
+  "hard-disc": {
+    "word": "قرص صلب",
+    "aliases": [
+      "هارد ديسك"
+    ],
+    "confident": true
+  },
+  "harvest": {
+    "word": "يحصد",
+    "aliases": [
+      "حصاد"
+    ],
+    "confident": true
+  },
+  "hate": {
+    "word": "يكره",
+    "aliases": [
+      "بغض",
+      "عداء"
+    ],
+    "confident": true
+  },
+  "he": {
+    "word": "هو",
+    "aliases": [],
+    "confident": true
+  },
+  "headache": {
+    "word": "صداع",
+    "aliases": [
+      "ألم رأس"
+    ],
+    "confident": true
+  },
+  "headband": {
+    "word": "عصابة رأس",
+    "aliases": [
+      "طوق رأس"
+    ],
+    "confident": true
+  },
+  "healthy": {
+    "word": "صحي",
+    "aliases": [
+      "معافي",
+      "سليم"
+    ],
+    "confident": true
+  },
+  "hear": {
+    "word": "يسمع",
+    "aliases": [
+      "سمع"
+    ],
+    "confident": true
+  },
+  "hearing-hindrance": {
+    "word": "إعاقة سمعية",
+    "aliases": [
+      "ضعف سمع"
+    ],
+    "confident": true
+  },
+  "heart-attack": {
+    "word": "نوبة قلبية",
+    "aliases": [
+      "أزمة قلبية"
+    ],
+    "confident": true
+  },
+  "heart-failure": {
+    "word": "قصور قلبي",
+    "aliases": [
+      "فشل قلبي"
+    ],
+    "confident": true
+  },
+  "heart": {
+    "word": "قلب",
+    "aliases": [],
+    "confident": true
+  },
+  "heater": {
+    "word": "سخان",
+    "aliases": [
+      "دفاية"
+    ],
+    "confident": true
+  },
+  "heavy": {
+    "word": "ثقيل",
+    "aliases": [],
+    "confident": true
+  },
+  "height": {
+    "word": "ارتفاع",
+    "aliases": [
+      "طول",
+      "علو"
+    ],
+    "confident": true
+  },
+  "helicopter": {
+    "word": "طائرة هليكوبتر",
+    "aliases": [
+      "مروحية"
+    ],
+    "confident": true
+  },
+  "hell": {
+    "word": "جهنم",
+    "aliases": [
+      "نار",
+      "جحيم"
+    ],
+    "confident": true
+  },
+  "hemiplegia": {
+    "word": "فالج نصفي",
+    "aliases": [
+      "شلل نصفي"
+    ],
+    "confident": true
+  },
+  "here-you-are": {
+    "word": "تفضل",
+    "aliases": [
+      "هاك"
+    ],
+    "confident": true
+  },
+  "here": {
+    "word": "هنا",
+    "aliases": [
+      "بهذا المكان"
+    ],
+    "confident": true
+  },
+  "hindrance": {
+    "word": "عائق",
+    "aliases": [
+      "مانع",
+      "عرقلة"
+    ],
+    "confident": true
+  },
+  "history": {
+    "word": "تاريخ",
+    "aliases": [
+      "ماضي"
+    ],
+    "confident": true
+  },
+  "holland": {
+    "word": "هولندا",
+    "aliases": [],
+    "confident": true
+  },
+  "home-key": {
+    "word": "زر البداية",
+    "aliases": [
+      "مفتاح الرئيسية"
+    ],
+    "confident": true
+  },
+  "horse": {
+    "word": "حصان",
+    "aliases": [
+      "خيل"
+    ],
+    "confident": true
+  },
+  "hospital": {
+    "word": "مستشفى",
+    "aliases": [
+      "مشفي"
+    ],
+    "confident": true
+  },
+  "hotel": {
+    "word": "فندق",
+    "aliases": [
+      "لوكاندا"
+    ],
+    "confident": true
+  },
+  "hour": {
+    "word": "ساعة",
+    "aliases": [],
+    "confident": true
+  },
+  "house": {
+    "word": "بيت",
+    "aliases": [
+      "منزل"
+    ],
+    "confident": true
+  },
+  "how much": {
+    "word": "كم الثمن",
+    "aliases": [
+      "بكم",
+      "كم السعر"
+    ],
+    "confident": true
+  },
+  "how": {
+    "word": "كيف",
+    "aliases": [
+      "بأي طريقة"
+    ],
+    "confident": true
+  },
+  "humble": {
+    "word": "متواضع",
+    "aliases": [],
+    "confident": true
+  },
+  "hundred": {
+    "word": "مائة",
+    "aliases": [
+      "مية"
+    ],
+    "confident": true
+  },
+  "hundredweight": {
+    "word": "قنطار",
+    "aliases": [],
+    "confident": true
+  },
+  "hungary": {
+    "word": "المجر",
+    "aliases": [
+      "هولندا"
+    ],
+    "confident": true
+  },
+  "i-seek-refuge-in-god": {
+    "word": "أعوذ بالله",
+    "aliases": [
+      "استعاذة"
+    ],
+    "confident": true
+  },
+  "i": {
+    "word": "أنا",
+    "aliases": [],
+    "confident": true
+  },
+  "idol": {
+    "word": "صنم",
+    "aliases": [
+      "وثن"
+    ],
+    "confident": true
+  },
+  "ihram": {
+    "word": "إحرام",
+    "aliases": [],
+    "confident": true
+  },
+  "illiterate": {
+    "word": "أمي",
+    "aliases": [
+      "جاهل بالقراءة"
+    ],
+    "confident": true
+  },
+  "imam": {
+    "word": "إمام",
+    "aliases": [
+      "شيخ"
+    ],
+    "confident": true
+  },
+  "immunity": {
+    "word": "مناعة",
+    "aliases": [],
+    "confident": true
+  },
+  "in-front-of": {
+    "word": "أمام",
+    "aliases": [
+      "قدام"
+    ],
+    "confident": true
+  },
+  "in": {
+    "word": "في",
+    "aliases": [
+      "داخل"
+    ],
+    "confident": true
+  },
+  "inch": {
+    "word": "بوصة",
+    "aliases": [
+      "إنش"
+    ],
+    "confident": true
+  },
+  "independence": {
+    "word": "استقلال",
+    "aliases": [],
+    "confident": true
+  },
+  "india": {
+    "word": "الهند",
+    "aliases": [],
+    "confident": true
+  },
+  "indian-ocean": {
+    "word": "المحيط الهندي",
+    "aliases": [],
+    "confident": true
+  },
+  "infection": {
+    "word": "عدوى",
+    "aliases": [
+      "تلوث"
+    ],
+    "confident": true
+  },
+  "inflammation": {
+    "word": "التهاب",
+    "aliases": [],
+    "confident": true
+  },
+  "inhalation-exhalation": {
+    "word": "شهيق وزفير",
+    "aliases": [
+      "تنفس"
+    ],
+    "confident": true
+  },
+  "inhale": {
+    "word": "يستنشق",
+    "aliases": [
+      "يأخذ شهيق"
+    ],
+    "confident": true
+  },
+  "inoculation": {
+    "word": "تطعيم",
+    "aliases": [
+      "لقاح",
+      "حقن"
+    ],
+    "confident": true
+  },
+  "input": {
+    "word": "إدخال",
+    "aliases": [
+      "مدخلات"
+    ],
+    "confident": true
+  },
+  "insert-key": {
+    "word": "إدخال مفتاح",
+    "aliases": [],
+    "confident": true
+  },
+  "inside": {
+    "word": "داخل",
+    "aliases": [
+      "في الداخل"
+    ],
+    "confident": true
+  },
+  "insolvency": {
+    "word": "إفلاس",
+    "aliases": [
+      "عسر مالی"
+    ],
+    "confident": true
+  },
+  "institute-of-nursing": {
+    "word": "معهد تمريض",
+    "aliases": [
+      "معهد التمريض"
+    ],
+    "confident": true
+  },
+  "institute": {
+    "word": "معهد",
+    "aliases": [
+      "أكاديمية"
+    ],
+    "confident": true
+  },
+  "insurance": {
+    "word": "تأمين",
+    "aliases": [
+      "ضمان"
+    ],
+    "confident": true
+  },
+  "intelligent": {
+    "word": "ذكية",
+    "aliases": [
+      "ذكي",
+      "نبيه",
+      "فطن"
+    ],
+    "confident": true
+  },
+  "intention": {
+    "word": "نية",
+    "aliases": [
+      "قصد",
+      "عزم"
+    ],
+    "confident": true
+  },
+  "international-committee-of-the": {
+    "word": "لجنة دولية",
+    "aliases": [
+      "الهيئة الدولية"
+    ],
+    "confident": false
+  },
+  "intestine": {
+    "word": "أمعاء",
+    "aliases": [
+      "مصارين"
+    ],
+    "confident": true
+  },
+  "iran": {
+    "word": "إيران",
+    "aliases": [],
+    "confident": true
+  },
+  "iraq": {
+    "word": "العراق",
+    "aliases": [],
+    "confident": true
+  },
+  "iron": {
+    "word": "حديد",
+    "aliases": [
+      "مكواة"
+    ],
+    "confident": true
+  },
+  "irrigate": {
+    "word": "يسقي",
+    "aliases": [
+      "يروي",
+      "ري"
+    ],
+    "confident": true
+  },
+  "isha-prayer": {
+    "word": "صلاة العشاء",
+    "aliases": [
+      "العشاء"
+    ],
+    "confident": true
+  },
+  "island": {
+    "word": "جزيرة",
+    "aliases": [
+      "جزر"
+    ],
+    "confident": true
+  },
+  "italy": {
+    "word": "إيطاليا",
+    "aliases": [],
+    "confident": true
+  },
+  "itch": {
+    "word": "حكة",
+    "aliases": [
+      "رشح",
+      "أكلان"
+    ],
+    "confident": true
+  },
+  "jacket": {
+    "word": "جاكيت",
+    "aliases": [
+      "معطف",
+      "سترة"
+    ],
+    "confident": true
+  },
+  "january": {
+    "word": "يناير",
+    "aliases": [
+      "كانون الثاني"
+    ],
+    "confident": true
+  },
+  "japan": {
+    "word": "الابان",
+    "aliases": [],
+    "confident": true
+  },
+  "jerusalem": {
+    "word": "القدس",
+    "aliases": [
+      "بيت المقدس"
+    ],
+    "confident": true
+  },
+  "jesus-christ": {
+    "word": "عيسى",
+    "aliases": [
+      "المسيح"
+    ],
+    "confident": true
+  },
+  "jeweler": {
+    "word": "صائغ",
+    "aliases": [
+      "جواهرجي",
+      "بائع مجوهرات"
+    ],
+    "confident": true
+  },
+  "jewish": {
+    "word": "يهودي",
+    "aliases": [
+      "يهود"
+    ],
+    "confident": true
+  },
+  "jinn": {
+    "word": "جن",
+    "aliases": [
+      "عفريت"
+    ],
+    "confident": true
+  },
+  "jordan": {
+    "word": "الأردن",
+    "aliases": [],
+    "confident": true
+  },
+  "journalist": {
+    "word": "صحفي",
+    "aliases": [
+      "إعلامي",
+      "محرر"
+    ],
+    "confident": true
+  },
+  "journey": {
+    "word": "رحلة",
+    "aliases": [
+      "سفر",
+      "سياحة"
+    ],
+    "confident": true
+  },
+  "july": {
+    "word": "يوليو",
+    "aliases": [
+      "تموز"
+    ],
+    "confident": true
+  },
+  "june": {
+    "word": "يونيو",
+    "aliases": [
+      "حزيران"
+    ],
+    "confident": true
+  },
+  "jungle": {
+    "word": "غابة",
+    "aliases": [
+      "أدغال"
+    ],
+    "confident": true
+  },
+  "kaaba": {
+    "word": "الكعبة",
+    "aliases": [
+      "الكعبة المشرفة"
+    ],
+    "confident": true
+  },
+  "karate": {
+    "word": "كراتيه",
+    "aliases": [
+      "فنون قتالية"
+    ],
+    "confident": true
+  },
+  "key": {
+    "word": "مفتاح",
+    "aliases": [
+      "مفاتيح"
+    ],
+    "confident": true
+  },
+  "keyboard": {
+    "word": "لوحة مفاتيح",
+    "aliases": [
+      "كيبورد"
+    ],
+    "confident": true
+  },
+  "khartoum": {
+    "word": "الخرطوم",
+    "aliases": [],
+    "confident": true
+  },
+  "kilogram": {
+    "word": "كيلوغرام",
+    "aliases": [
+      "كيلو"
+    ],
+    "confident": true
+  },
+  "kilometer": {
+    "word": "كيلومتر",
+    "aliases": [
+      "كم"
+    ],
+    "confident": true
+  },
+  "kindergarten": {
+    "word": "روضة أطفال",
+    "aliases": [
+      "حضانة",
+      "تمهيدي"
+    ],
+    "confident": true
+  },
+  "king": {
+    "word": "ملك",
+    "aliases": [
+      "سلطان",
+      "عاهل"
+    ],
+    "confident": true
+  },
+  "kitchen": {
+    "word": "مطبخ",
+    "aliases": [],
+    "confident": true
+  },
+  "knife": {
+    "word": "سكين",
+    "aliases": [
+      "سكينة",
+      "مدية"
+    ],
+    "confident": true
+  },
+  "kuwait": {
+    "word": "الكويت",
+    "aliases": [
+      "دولة الكويت"
+    ],
+    "confident": true
+  },
+  "lake": {
+    "word": "بحيرة",
+    "aliases": [
+      "بركة ماء"
+    ],
+    "confident": true
+  },
+  "large-intestine": {
+    "word": "الأمعاء الغليظة",
+    "aliases": [
+      "المصران الغليظ"
+    ],
+    "confident": true
+  },
+  "laser-ray": {
+    "word": "ليزر",
+    "aliases": [
+      "شعاع الليزر"
+    ],
+    "confident": true
+  },
+  "late": {
+    "word": "متأخر",
+    "aliases": [
+      "متأخراً"
+    ],
+    "confident": true
+  },
+  "latitude": {
+    "word": "خط عرض",
+    "aliases": [
+      "دوائر العرض"
+    ],
+    "confident": true
+  },
+  "law": {
+    "word": "قانون",
+    "aliases": [
+      "تشريع",
+      "حقوق"
+    ],
+    "confident": true
+  },
+  "lawyer": {
+    "word": "محام",
+    "aliases": [
+      "محامي"
+    ],
+    "confident": true
+  },
+  "laylat-al-qadr": {
+    "word": "ليلة القدر",
+    "aliases": [
+      "ليلة القدر المباركة"
+    ],
+    "confident": true
+  },
+  "league-of-arab-states": {
+    "word": "جامعة الدول العربية",
+    "aliases": [
+      "الجامعة العربية"
+    ],
+    "confident": true
+  },
+  "lebanon": {
+    "word": "لبنان",
+    "aliases": [
+      "الجمهورية اللبنانية"
+    ],
+    "confident": true
+  },
+  "left": {
+    "word": "يسار",
+    "aliases": [
+      "شمال"
+    ],
+    "confident": true
+  },
+  "lettuce": {
+    "word": "خس",
+    "aliases": [],
+    "confident": true
+  },
+  "liar": {
+    "word": "كذاب",
+    "aliases": [
+      "مخادع",
+      "منافق"
+    ],
+    "confident": true
+  },
+  "library": {
+    "word": "مكتبة",
+    "aliases": [
+      "دار كتب"
+    ],
+    "confident": true
+  },
+  "libya": {
+    "word": "ليبيا",
+    "aliases": [
+      "دولة ليبيا"
+    ],
+    "confident": true
+  },
+  "light": {
+    "word": "ضوء",
+    "aliases": [
+      "نور",
+      "خفيف"
+    ],
+    "confident": true
+  },
+  "line": {
+    "word": "خط",
+    "aliases": [
+      "رسم خط"
+    ],
+    "confident": true
+  },
+  "lion": {
+    "word": "أسد",
+    "aliases": [
+      "سبع"
+    ],
+    "confident": true
+  },
+  "liquid-medicine": {
+    "word": "دواء شرب",
+    "aliases": [
+      "شراب طبي",
+      "دواء سائل"
+    ],
+    "confident": true
+  },
+  "liquid": {
+    "word": "سائل",
+    "aliases": [
+      "مائع"
+    ],
+    "confident": true
+  },
+  "lira": {
+    "word": "ليرة",
+    "aliases": [
+      "عملة الليرة"
+    ],
+    "confident": true
+  },
+  "liter": {
+    "word": "لتر",
+    "aliases": [
+      "وحدة لتر"
+    ],
+    "confident": true
+  },
+  "liver": {
+    "word": "كبد",
+    "aliases": [],
+    "confident": true
+  },
+  "loaner": {
+    "word": "مقرض",
+    "aliases": [
+      "مُعير"
+    ],
+    "confident": true
+  },
+  "long": {
+    "word": "طويل",
+    "aliases": [
+      "مديد"
+    ],
+    "confident": true
+  },
+  "longitude": {
+    "word": "خط طول",
+    "aliases": [
+      "خطوط الطول"
+    ],
+    "confident": true
+  },
+  "loss-of-hair": {
+    "word": "تساقط الشعر",
+    "aliases": [
+      "صلع",
+      "فقدان الشعر"
+    ],
+    "confident": true
+  },
+  "loud": {
+    "word": "مرتفع الصوت",
+    "aliases": [
+      "عالي الصوت",
+      "صاخب"
+    ],
+    "confident": true
+  },
+  "lunar-eclipse": {
+    "word": "خسوف القمر",
+    "aliases": [
+      "خسوف"
+    ],
+    "confident": true
+  },
+  "lung": {
+    "word": "رئة",
+    "aliases": [
+      "رئتان"
+    ],
+    "confident": true
+  },
+  "lute": {
+    "word": "عود",
+    "aliases": [
+      "آلة العود"
+    ],
+    "confident": true
+  },
+  "maghrib-prayer": {
+    "word": "صلاة المغرب",
+    "aliases": [
+      "المغرب"
+    ],
+    "confident": true
+  },
+  "mail-office": {
+    "word": "مكتب بريد",
+    "aliases": [
+      "بريد"
+    ],
+    "confident": true
+  },
+  "main-directions": {
+    "word": "الجهات الأصلية",
+    "aliases": [
+      "الاتجاهات الرئيسية"
+    ],
+    "confident": true
+  },
+  "main-directory": {
+    "word": "دليل رئيسي",
+    "aliases": [
+      "دليل عام"
+    ],
+    "confident": true
+  },
+  "male-this": {
+    "word": "هذا الذكر",
+    "aliases": [
+      "هذا الرجل"
+    ],
+    "confident": true
+  },
+  "male": {
+    "word": "ذكر",
+    "aliases": [
+      "رجل"
+    ],
+    "confident": true
+  },
+  "malta": {
+    "word": "مالطا",
+    "aliases": [
+      "جمهورية مالطا"
+    ],
+    "confident": true
+  },
+  "man": {
+    "word": "رجل",
+    "aliases": [
+      "ذكر"
+    ],
+    "confident": true
+  },
+  "manager": {
+    "word": "مدير",
+    "aliases": [
+      "مسؤول",
+      "رئيس"
+    ],
+    "confident": true
+  },
+  "march": {
+    "word": "مارس",
+    "aliases": [
+      "آذار"
+    ],
+    "confident": true
+  },
+  "mark": {
+    "word": "علامة",
+    "aliases": [
+      "درجة",
+      "أثر"
+    ],
+    "confident": true
+  },
+  "martyr": {
+    "word": "شهيد",
+    "aliases": [],
+    "confident": true
+  },
+  "material": {
+    "word": "مادة",
+    "aliases": [
+      "قماش",
+      "خامة"
+    ],
+    "confident": true
+  },
+  "maternal-aunt": {
+    "word": "خالة",
+    "aliases": [],
+    "confident": true
+  },
+  "maternal-uncle": {
+    "word": "خال",
+    "aliases": [],
+    "confident": true
+  },
+  "math": {
+    "word": "رياضيات",
+    "aliases": [
+      "حساب"
+    ],
+    "confident": true
+  },
+  "mattress": {
+    "word": "مرتبة",
+    "aliases": [
+      "فراش",
+      "دوشك"
+    ],
+    "confident": true
+  },
+  "may": {
+    "word": "مايو",
+    "aliases": [
+      "أيار"
+    ],
+    "confident": true
+  },
+  "meat-man": {
+    "word": "جزار",
+    "aliases": [
+      "لحام"
+    ],
+    "confident": true
+  },
+  "mecca": {
+    "word": "مكة المكرمة",
+    "aliases": [
+      "مكة"
+    ],
+    "confident": true
+  },
+  "medicine": {
+    "word": "دواء",
+    "aliases": [
+      "علاج",
+      "طب"
+    ],
+    "confident": true
+  },
+  "medina": {
+    "word": "المدينة المنورة",
+    "aliases": [
+      "المدينة"
+    ],
+    "confident": true
+  },
+  "memory": {
+    "word": "ذاكرة",
+    "aliases": [
+      "حفظ"
+    ],
+    "confident": true
+  },
+  "mentality-hindrance": {
+    "word": "إعاقة ذهنية",
+    "aliases": [
+      "تخلف عقلي"
+    ],
+    "confident": true
+  },
+  "mercy": {
+    "word": "رحمة",
+    "aliases": [
+      "شفقة"
+    ],
+    "confident": true
+  },
+  "messenger": {
+    "word": "رسول",
+    "aliases": [
+      "نبي",
+      "ساعي"
+    ],
+    "confident": true
+  },
+  "meter-square": {
+    "word": "متر مربع",
+    "aliases": [],
+    "confident": true
+  },
+  "meter": {
+    "word": "متر",
+    "aliases": [],
+    "confident": true
+  },
+  "microbe": {
+    "word": "مكروب",
+    "aliases": [
+      "جرثومة",
+      "بكتيريا"
+    ],
+    "confident": true
+  },
+  "microphone": {
+    "word": "ميكروفون",
+    "aliases": [
+      "مكبر صوت"
+    ],
+    "confident": true
+  },
+  "microsoft-word": {
+    "word": "مايكروسوفت وورد",
+    "aliases": [
+      "برنامج وورد"
+    ],
+    "confident": true
+  },
+  "midday": {
+    "word": "منتصف النهار",
+    "aliases": [
+      "ظهيرة"
+    ],
+    "confident": true
+  },
+  "mile": {
+    "word": "ميل",
+    "aliases": [],
+    "confident": true
+  },
+  "milk": {
+    "word": "حليب",
+    "aliases": [
+      "لبن"
+    ],
+    "confident": true
+  },
+  "milliliter": {
+    "word": "مليلتر",
+    "aliases": [],
+    "confident": true
+  },
+  "millimeter": {
+    "word": "مليمتر",
+    "aliases": [],
+    "confident": true
+  },
+  "million": {
+    "word": "مليون",
+    "aliases": [],
+    "confident": true
+  },
+  "mina": {
+    "word": "منى",
+    "aliases": [],
+    "confident": true
+  },
+  "minister": {
+    "word": "وزير",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-agriculture": {
+    "word": "وزارة الزراعة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-commerce": {
+    "word": "وزارة التجارة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-culture": {
+    "word": "وزارة الثقافة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-defense": {
+    "word": "وزارة الدفاع",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-education": {
+    "word": "وزارة التعليم",
+    "aliases": [
+      "وزارة التربية والتعليم"
+    ],
+    "confident": true
+  },
+  "ministry-of-foreign-affairs": {
+    "word": "وزارة الخارجية",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-health": {
+    "word": "وزارة الصحة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-high-education": {
+    "word": "وزارة التعليم العالي",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-housing": {
+    "word": "وزارة الإسكان",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-industry": {
+    "word": "وزارة الصناعة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-information": {
+    "word": "وزارة الاعلام",
+    "aliases": [
+      "وزارة الأنباء"
+    ],
+    "confident": true
+  },
+  "ministry-of-justice": {
+    "word": "وزارة العدل",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-municipalities": {
+    "word": "وزارة البلديات",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-public-works": {
+    "word": "وزارة الاشغال العامة",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-religious-endowmen": {
+    "word": "وزارة الاوقاف",
+    "aliases": [
+      "وزارة الشؤون الإسلامية"
+    ],
+    "confident": true
+  },
+  "ministry-of-service-board": {
+    "word": "ديوان الخدمة المدنية",
+    "aliases": [
+      "مجلس الخدمة العامة"
+    ],
+    "confident": true
+  },
+  "ministry-of-social-affairs": {
+    "word": "وزارة الشؤون الاجتماعية",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry-of-the-interior": {
+    "word": "وزارة الداخلية",
+    "aliases": [],
+    "confident": true
+  },
+  "ministry": {
+    "word": "وزارة",
+    "aliases": [
+      "هيئة حكومية"
+    ],
+    "confident": true
+  },
+  "mint": {
+    "word": "نعناع",
+    "aliases": [],
+    "confident": true
+  },
+  "minute": {
+    "word": "دقيقة",
+    "aliases": [
+      "لحظة"
+    ],
+    "confident": true
+  },
+  "miserly": {
+    "word": "بخيل",
+    "aliases": [
+      "شحيح"
+    ],
+    "confident": true
+  },
+  "mlokhia": {
+    "word": "ملوخية",
+    "aliases": [],
+    "confident": true
+  },
+  "monday": {
+    "word": "الاثنين",
+    "aliases": [],
+    "confident": true
+  },
+  "money": {
+    "word": "نقود",
+    "aliases": [
+      "فلوس",
+      "اموال",
+      "مال"
+    ],
+    "confident": true
+  },
+  "mongoloid": {
+    "word": "متلازمة داون",
+    "aliases": [
+      "منجولي"
+    ],
+    "confident": true
+  },
+  "monitor": {
+    "word": "شاشة",
+    "aliases": [
+      "مراقب"
+    ],
+    "confident": true
+  },
+  "monkey": {
+    "word": "قرد",
+    "aliases": [
+      "سعدان"
+    ],
+    "confident": true
+  },
+  "month": {
+    "word": "شهر",
+    "aliases": [],
+    "confident": true
+  },
+  "monthly-circulation": {
+    "word": "تداول شهري",
+    "aliases": [],
+    "confident": true
+  },
+  "moon": {
+    "word": "قمر",
+    "aliases": [
+      "بدر"
+    ],
+    "confident": true
+  },
+  "moquette": {
+    "word": "موكيت",
+    "aliases": [
+      "سجاد"
+    ],
+    "confident": true
+  },
+  "morocco": {
+    "word": "المغرب",
+    "aliases": [
+      "مراكش"
+    ],
+    "confident": true
+  },
+  "mosque": {
+    "word": "مسجد",
+    "aliases": [
+      "جامع"
+    ],
+    "confident": true
+  },
+  "mosquito": {
+    "word": "بعوضة",
+    "aliases": [
+      "ناموسة"
+    ],
+    "confident": true
+  },
+  "motorcycle": {
+    "word": "دراجة نارية",
+    "aliases": [
+      "موتوسيكل",
+      "بيتش باجي"
+    ],
+    "confident": true
+  },
+  "mount-arafat": {
+    "word": "جبل عرفات",
+    "aliases": [
+      "عرفات"
+    ],
+    "confident": true
+  },
+  "mountain": {
+    "word": "جبل",
+    "aliases": [],
+    "confident": true
+  },
+  "mouse": {
+    "word": "فأر",
+    "aliases": [
+      "فأرة الحاسوب"
+    ],
+    "confident": true
+  },
+  "movie": {
+    "word": "فيلم",
+    "aliases": [
+      "سينما",
+      "شريط سينمائي"
+    ],
+    "confident": true
+  },
+  "muharram": {
+    "word": "محرم",
+    "aliases": [
+      "شهر محرم"
+    ],
+    "confident": true
+  },
+  "multiplying": {
+    "word": "يضرب",
+    "aliases": [
+      "عملية الضرب",
+      "تكثير"
+    ],
+    "confident": true
+  },
+  "municipality": {
+    "word": "بلدية",
+    "aliases": [
+      "أمانة المدينة"
+    ],
+    "confident": true
+  },
+  "muscat": {
+    "word": "مسقط",
+    "aliases": [],
+    "confident": true
+  },
+  "muscle": {
+    "word": "عضلة",
+    "aliases": [],
+    "confident": true
+  },
+  "museum": {
+    "word": "متحف",
+    "aliases": [],
+    "confident": true
+  },
+  "musical-note": {
+    "word": "نوتة موسيقية",
+    "aliases": [
+      "علامة موسيقية"
+    ],
+    "confident": true
+  },
+  "musical-scale": {
+    "word": "سلم موسيقي",
+    "aliases": [],
+    "confident": true
+  },
+  "muskmelon": {
+    "word": "شمام",
+    "aliases": [
+      "بطيخ أصفر",
+      "كنتالوب"
+    ],
+    "confident": true
+  },
+  "muslim": {
+    "word": "مسلم",
+    "aliases": [
+      "مؤمن"
+    ],
+    "confident": true
+  },
+  "muzdalifah": {
+    "word": "مزدلفة",
+    "aliases": [],
+    "confident": true
+  },
+  "near": {
+    "word": "قريب",
+    "aliases": [
+      "بجانب"
+    ],
+    "confident": true
+  },
+  "necktie": {
+    "word": "ربطة عنق",
+    "aliases": [
+      "كرافات"
+    ],
+    "confident": true
+  },
+  "neighbor": {
+    "word": "جار",
+    "aliases": [
+      "جيران"
+    ],
+    "confident": true
+  },
+  "nephew": {
+    "word": "ابن الأخ",
+    "aliases": [
+      "ابن الأخت"
+    ],
+    "confident": true
+  },
+  "nerve": {
+    "word": "عصب",
+    "aliases": [
+      "أعصاب"
+    ],
+    "confident": true
+  },
+  "nervous-system": {
+    "word": "الجهاز العصبي",
+    "aliases": [],
+    "confident": true
+  },
+  "network-card": {
+    "word": "بطاقة شبكة",
+    "aliases": [
+      "كرت شبكة"
+    ],
+    "confident": true
+  },
+  "never": {
+    "word": "أبدا",
+    "aliases": [
+      "لم يحدث"
+    ],
+    "confident": true
+  },
+  "new-moon": {
+    "word": "هلال",
+    "aliases": [],
+    "confident": true
+  },
+  "new-years-day": {
+    "word": "رأس السنة",
+    "aliases": [
+      "عيد رأس السنة"
+    ],
+    "confident": true
+  },
+  "new-zealand": {
+    "word": "نيوزيلندا",
+    "aliases": [],
+    "confident": true
+  },
+  "night-journey-and-ascension": {
+    "word": "الإسراء والمعراج",
+    "aliases": [],
+    "confident": true
+  },
+  "night": {
+    "word": "ليل",
+    "aliases": [
+      "مساء"
+    ],
+    "confident": true
+  },
+  "nine-hundred": {
+    "word": "تسعمائة",
+    "aliases": [],
+    "confident": true
+  },
+  "nine": {
+    "word": "تسعة",
+    "aliases": [],
+    "confident": true
+  },
+  "nineteen": {
+    "word": "تسعة عشر",
+    "aliases": [],
+    "confident": true
+  },
+  "ninety": {
+    "word": "تسعون",
+    "aliases": [],
+    "confident": true
+  },
+  "no-waiting": {
+    "word": "ممنوع الانتظار",
+    "aliases": [
+      "بدون انتظار"
+    ],
+    "confident": true
+  },
+  "no": {
+    "word": "لا",
+    "aliases": [
+      "كلا"
+    ],
+    "confident": true
+  },
+  "nominal sentence": {
+    "word": "جملة اسمية",
+    "aliases": [],
+    "confident": true
+  },
+  "non-paved-road": {
+    "word": "طريق غير معبد",
+    "aliases": [
+      "طريق ترابي"
+    ],
+    "confident": true
+  },
+  "north-america": {
+    "word": "أمريكا الشمالية",
+    "aliases": [],
+    "confident": true
+  },
+  "north-pole": {
+    "word": "القطب الشمالي",
+    "aliases": [],
+    "confident": true
+  },
+  "north": {
+    "word": "شمال",
+    "aliases": [],
+    "confident": true
+  },
+  "norway": {
+    "word": "النرويج",
+    "aliases": [],
+    "confident": true
+  },
+  "note-book": {
+    "word": "دفتر",
+    "aliases": [
+      "كراسة"
+    ],
+    "confident": true
+  },
+  "november": {
+    "word": "نوفمبر",
+    "aliases": [
+      "تشرين الثاني"
+    ],
+    "confident": true
+  },
+  "num-lock-key": {
+    "word": "مفتاح قفل الأرقام",
+    "aliases": [],
+    "confident": true
+  },
+  "nurse": {
+    "word": "ممرض",
+    "aliases": [
+      "ممرضة"
+    ],
+    "confident": true
+  },
+  "nursery-school": {
+    "word": "حضانة",
+    "aliases": [
+      "روضة أطفال"
+    ],
+    "confident": true
+  },
+  "object": {
+    "word": "شيء",
+    "aliases": [
+      "هدف",
+      "غرض"
+    ],
+    "confident": true
+  },
+  "observer": {
+    "word": "مراقب",
+    "aliases": [],
+    "confident": true
+  },
+  "occupation": {
+    "word": "مهنة",
+    "aliases": [
+      "احتلال",
+      "وظيفة"
+    ],
+    "confident": false
+  },
+  "ocean": {
+    "word": "محيط",
+    "aliases": [],
+    "confident": true
+  },
+  "october": {
+    "word": "أكتوبر",
+    "aliases": [
+      "تشرين الأول"
+    ],
+    "confident": true
+  },
+  "offended": {
+    "word": "منزعج",
+    "aliases": [
+      "متضايق",
+      "زعلان"
+    ],
+    "confident": true
+  },
+  "offside": {
+    "word": "تسلل",
+    "aliases": [],
+    "confident": true
+  },
+  "oil": {
+    "word": "زيت",
+    "aliases": [
+      "نفط"
+    ],
+    "confident": true
+  },
+  "ointment": {
+    "word": "مرهم",
+    "aliases": [
+      "دهان",
+      "كريم"
+    ],
+    "confident": true
+  },
+  "okra": {
+    "word": "بامية",
+    "aliases": [],
+    "confident": true
+  },
+  "old-man": {
+    "word": "رجل عجوز",
+    "aliases": [
+      "شيخ",
+      "مسن"
+    ],
+    "confident": true
+  },
+  "old-woman": {
+    "word": "امرأة عجوز",
+    "aliases": [
+      "عجوز",
+      "مسنة"
+    ],
+    "confident": true
+  },
+  "old": {
+    "word": "قديم",
+    "aliases": [
+      "عتيق",
+      "عجوز"
+    ],
+    "confident": true
+  },
+  "olympic": {
+    "word": "أولمبي",
+    "aliases": [
+      "الأولمبياد"
+    ],
+    "confident": true
+  },
+  "oman": {
+    "word": "سلطنة عمان",
+    "aliases": [
+      "عمان"
+    ],
+    "confident": true
+  },
+  "on": {
+    "word": "على",
+    "aliases": [
+      "فوق"
+    ],
+    "confident": true
+  },
+  "one-hundred-thousand": {
+    "word": "مائة ألف",
+    "aliases": [],
+    "confident": true
+  },
+  "one-thousand": {
+    "word": "ألف",
+    "aliases": [],
+    "confident": true
+  },
+  "one": {
+    "word": "واحد",
+    "aliases": [],
+    "confident": true
+  },
+  "oneness": {
+    "word": "وحدانية",
+    "aliases": [
+      "توحيد"
+    ],
+    "confident": true
+  },
+  "open": {
+    "word": "يفتح",
+    "aliases": [
+      "فتح"
+    ],
+    "confident": true
+  },
+  "orange": {
+    "word": "برتقال",
+    "aliases": [
+      "برتقالي"
+    ],
+    "confident": true
+  },
+  "order verb": {
+    "word": "يأمر",
+    "aliases": [
+      "يطلب",
+      "أمر"
+    ],
+    "confident": true
+  },
+  "orderly": {
+    "word": "منتظم",
+    "aliases": [
+      "مرتب"
+    ],
+    "confident": true
+  },
+  "orders": {
+    "word": "أوامر",
+    "aliases": [
+      "تعليمات",
+      "طلبات"
+    ],
+    "confident": true
+  },
+  "output": {
+    "word": "إخراج",
+    "aliases": [
+      "ناتج",
+      "مخرج"
+    ],
+    "confident": true
+  },
+  "outside": {
+    "word": "خارج",
+    "aliases": [
+      "بالخارج"
+    ],
+    "confident": true
+  },
+  "over-key": {
+    "word": "مفتاح تجاوز",
+    "aliases": [],
+    "confident": false
+  },
+  "pacific-ocean": {
+    "word": "المحيط الهادئ",
+    "aliases": [
+      "المحيط الهادي"
+    ],
+    "confident": true
+  },
+  "package": {
+    "word": "طرد",
+    "aliases": [
+      "حزمة"
+    ],
+    "confident": true
+  },
+  "page-down-key": {
+    "word": "مفتاح نزول الصفحة",
+    "aliases": [],
+    "confident": true
+  },
+  "page-up-key": {
+    "word": "مفتاح صعود الصفحة",
+    "aliases": [],
+    "confident": true
+  },
+  "pain": {
+    "word": "ألم",
+    "aliases": [
+      "وجع"
+    ],
+    "confident": true
+  },
+  "palestine": {
+    "word": "فلسطين",
+    "aliases": [],
+    "confident": true
+  },
+  "pancreas": {
+    "word": "بنكرياس",
+    "aliases": [],
+    "confident": true
+  },
+  "paradise": {
+    "word": "جنة",
+    "aliases": [
+      "فردوس"
+    ],
+    "confident": true
+  },
+  "parents-rights": {
+    "word": "حقوق الوالدين",
+    "aliases": [
+      "بر الوالدين"
+    ],
+    "confident": true
+  },
+  "parrot": {
+    "word": "ببغاء",
+    "aliases": [],
+    "confident": true
+  },
+  "parsley": {
+    "word": "بقدونس",
+    "aliases": [],
+    "confident": true
+  },
+  "party": {
+    "word": "حفلة",
+    "aliases": [
+      "حفل",
+      "سهرة"
+    ],
+    "confident": true
+  },
+  "past verb": {
+    "word": "يمضي",
+    "aliases": [
+      "مضى",
+      "فات"
+    ],
+    "confident": true
+  },
+  "pasta": {
+    "word": "معكرونة",
+    "aliases": [
+      "مكرونة"
+    ],
+    "confident": true
+  },
+  "patient": {
+    "word": "مريض",
+    "aliases": [
+      "صابر"
+    ],
+    "confident": true
+  },
+  "pause-key": {
+    "word": "مفتاح الإيقاف المؤقت",
+    "aliases": [],
+    "confident": true
+  },
+  "paved-road": {
+    "word": "طريق معبد",
+    "aliases": [
+      "شارع مرصوف"
+    ],
+    "confident": true
+  },
+  "pencil-sharpener": {
+    "word": "براية",
+    "aliases": [
+      "مبراة"
+    ],
+    "confident": true
+  },
+  "peninsula": {
+    "word": "شبه جزيرة",
+    "aliases": [],
+    "confident": true
+  },
+  "people": {
+    "word": "ناس",
+    "aliases": [
+      "بشر",
+      "أشخاص",
+      "قوم"
+    ],
+    "confident": true
+  },
+  "pepper": {
+    "word": "فلفل",
+    "aliases": [
+      "بزار"
+    ],
+    "confident": true
+  },
+  "performs-ablution-ablution": {
+    "word": "يتوضأ",
+    "aliases": [
+      "وضوء"
+    ],
+    "confident": true
+  },
+  "perhaps": {
+    "word": "ربما",
+    "aliases": [
+      "لعل",
+      "جائز"
+    ],
+    "confident": true
+  },
+  "permissible-halal": {
+    "word": "حلال",
+    "aliases": [
+      "مباح",
+      "جائز"
+    ],
+    "confident": true
+  },
+  "peru": {
+    "word": "بيرو",
+    "aliases": [],
+    "confident": true
+  },
+  "pharmacist": {
+    "word": "صيدلي",
+    "aliases": [],
+    "confident": true
+  },
+  "pharmacy": {
+    "word": "صيدلية",
+    "aliases": [],
+    "confident": true
+  },
+  "pharynx": {
+    "word": "بلعوم",
+    "aliases": [],
+    "confident": true
+  },
+  "philippines": {
+    "word": "الفلبين",
+    "aliases": [],
+    "confident": true
+  },
+  "photo-camera": {
+    "word": "كاميرا",
+    "aliases": [
+      "آلة تصوير"
+    ],
+    "confident": true
+  },
+  "photographer": {
+    "word": "مصور",
+    "aliases": [],
+    "confident": true
+  },
+  "physical-examination": {
+    "word": "فحص طبي",
+    "aliases": [
+      "كشف طبي"
+    ],
+    "confident": true
+  },
+  "piano": {
+    "word": "بيانو",
+    "aliases": [],
+    "confident": true
+  },
+  "pig": {
+    "word": "خنزير",
+    "aliases": [],
+    "confident": true
+  },
+  "pigeon": {
+    "word": "حمامة",
+    "aliases": [
+      "حمام"
+    ],
+    "confident": true
+  },
+  "pillars-of-prayer": {
+    "word": "أركان الصلاة",
+    "aliases": [],
+    "confident": true
+  },
+  "pillow": {
+    "word": "وسادة",
+    "aliases": [
+      "مخدة"
+    ],
+    "confident": true
+  },
+  "pilot": {
+    "word": "طيار",
+    "aliases": [],
+    "confident": true
+  },
+  "pink": {
+    "word": "وردي",
+    "aliases": [
+      "زهري"
+    ],
+    "confident": true
+  },
+  "pipe": {
+    "word": "أنبوب",
+    "aliases": [
+      "ماسورة",
+      "صنبور"
+    ],
+    "confident": true
+  },
+  "pitcher": {
+    "word": "إبريق",
+    "aliases": [
+      "دورق"
+    ],
+    "confident": true
+  },
+  "pity": {
+    "word": "شفقة",
+    "aliases": [
+      "رحمة",
+      "رأفة"
+    ],
+    "confident": true
+  },
+  "planet": {
+    "word": "كوكب",
+    "aliases": [],
+    "confident": true
+  },
+  "plant": {
+    "word": "نبات",
+    "aliases": [
+      "زرع"
+    ],
+    "confident": true
+  },
+  "play": {
+    "word": "يلعب",
+    "aliases": [
+      "يلهو",
+      "لعب"
+    ],
+    "confident": true
+  },
+  "plow": {
+    "word": "محراث",
+    "aliases": [],
+    "confident": true
+  },
+  "plug": {
+    "word": "قابس",
+    "aliases": [
+      "فيشة"
+    ],
+    "confident": true
+  },
+  "pointer": {
+    "word": "مؤشر",
+    "aliases": [
+      "عصا الإشارة"
+    ],
+    "confident": true
+  },
+  "poland": {
+    "word": "بولندا",
+    "aliases": [],
+    "confident": true
+  },
+  "police-car": {
+    "word": "سيارة شرطة",
+    "aliases": [
+      "بوكس"
+    ],
+    "confident": true
+  },
+  "policeman": {
+    "word": "شرطي",
+    "aliases": [
+      "عسكري",
+      "بوليس"
+    ],
+    "confident": true
+  },
+  "pollination": {
+    "word": "تلقيح",
+    "aliases": [
+      "تأبير"
+    ],
+    "confident": true
+  },
+  "poor": {
+    "word": "فقير",
+    "aliases": [
+      "معدم"
+    ],
+    "confident": true
+  },
+  "port": {
+    "word": "ميناء",
+    "aliases": [
+      "مرسى"
+    ],
+    "confident": true
+  },
+  "portugal": {
+    "word": "البرتغال",
+    "aliases": [],
+    "confident": true
+  },
+  "position": {
+    "word": "منصب",
+    "aliases": [
+      "موقع",
+      "موقف"
+    ],
+    "confident": true
+  },
+  "potato": {
+    "word": "بطاطس",
+    "aliases": [
+      "بطاطا"
+    ],
+    "confident": true
+  },
+  "pound": {
+    "word": "جنيه",
+    "aliases": [
+      "رطل"
+    ],
+    "confident": true
+  },
+  "power-of-attorney": {
+    "word": "توكيل",
+    "aliases": [
+      "تفويض"
+    ],
+    "confident": true
+  },
+  "praise-be-to-god": {
+    "word": "الحمد لله",
+    "aliases": [],
+    "confident": true
+  },
+  "prays-prayer": {
+    "word": "يصلي",
+    "aliases": [
+      "صلاة",
+      "دعاء"
+    ],
+    "confident": true
+  },
+  "preacher": {
+    "word": "داعية",
+    "aliases": [
+      "خطيب",
+      "واعظ"
+    ],
+    "confident": true
+  },
+  "preference": {
+    "word": "تفضيل",
+    "aliases": [
+      "اختيار"
+    ],
+    "confident": true
+  },
+  "pregnant": {
+    "word": "حامل",
+    "aliases": [],
+    "confident": true
+  },
+  "premier-minister": {
+    "word": "رئيس الوزراء",
+    "aliases": [
+      "رئيس الحكومة"
+    ],
+    "confident": true
+  },
+  "preparatory-school": {
+    "word": "مدرسة إعدادية",
+    "aliases": [
+      "إعدادي"
+    ],
+    "confident": true
+  },
+  "present verb": {
+    "word": "فعل مضارع",
+    "aliases": [
+      "مضارع"
+    ],
+    "confident": true
+  },
+  "prickly-pear": {
+    "word": "تين شوكي",
+    "aliases": [],
+    "confident": true
+  },
+  "primary-directory": {
+    "word": "دليل أساسي",
+    "aliases": [
+      "دليل رئيسي"
+    ],
+    "confident": false
+  },
+  "printer": {
+    "word": "طابعة",
+    "aliases": [],
+    "confident": true
+  },
+  "prison": {
+    "word": "سجن",
+    "aliases": [
+      "حبس"
+    ],
+    "confident": true
+  },
+  "private-attorney-ship": {
+    "word": "محاماة",
+    "aliases": [
+      "محامي"
+    ],
+    "confident": true
+  },
+  "program": {
+    "word": "برنامج",
+    "aliases": [],
+    "confident": true
+  },
+  "project": {
+    "word": "مشروع",
+    "aliases": [],
+    "confident": true
+  },
+  "prophet-mohamed": {
+    "word": "محمد",
+    "aliases": [
+      "الرسول محمد",
+      "النبي محمد"
+    ],
+    "confident": true
+  },
+  "prophet": {
+    "word": "نبي",
+    "aliases": [
+      "رسول"
+    ],
+    "confident": true
+  },
+  "proud": {
+    "word": "فخور",
+    "aliases": [
+      "اعتزاز"
+    ],
+    "confident": true
+  },
+  "pulse": {
+    "word": "نبض",
+    "aliases": [
+      "نبضات القلب"
+    ],
+    "confident": true
+  },
+  "purchase": {
+    "word": "يشتري",
+    "aliases": [
+      "شراء"
+    ],
+    "confident": true
+  },
+  "qatar": {
+    "word": "قطر",
+    "aliases": [],
+    "confident": true
+  },
+  "quarter-hour": {
+    "word": "ربع ساعة",
+    "aliases": [],
+    "confident": true
+  },
+  "question": {
+    "word": "سؤال",
+    "aliases": [
+      "استفسار"
+    ],
+    "confident": true
+  },
+  "quranic-verse": {
+    "word": "آية قرآنية",
+    "aliases": [
+      "آية"
+    ],
+    "confident": true
+  },
+  "rabat": {
+    "word": "الرباط",
+    "aliases": [],
+    "confident": true
+  },
+  "radishes": {
+    "word": "فجل",
+    "aliases": [],
+    "confident": true
+  },
+  "radius": {
+    "word": "نصف قطر",
+    "aliases": [],
+    "confident": true
+  },
+  "rain": {
+    "word": "مطر",
+    "aliases": [
+      "أمطار"
+    ],
+    "confident": true
+  },
+  "rainbow": {
+    "word": "قوس قزح",
+    "aliases": [
+      "قوس المطر"
+    ],
+    "confident": true
+  },
+  "rajab": {
+    "word": "رجب",
+    "aliases": [],
+    "confident": true
+  },
+  "ram": {
+    "word": "كبش",
+    "aliases": [
+      "خروف"
+    ],
+    "confident": true
+  },
+  "ramadan": {
+    "word": "رمضان",
+    "aliases": [],
+    "confident": true
+  },
+  "ray-photo": {
+    "word": "أشعة إكس",
+    "aliases": [
+      "تصوير بالأشعة",
+      "أشعة سينية"
+    ],
+    "confident": true
+  },
+  "ray": {
+    "word": "شعاع",
+    "aliases": [],
+    "confident": true
+  },
+  "recites-tasbih": {
+    "word": "يسبح",
+    "aliases": [
+      "تسبيح"
+    ],
+    "confident": true
+  },
+  "rectangle": {
+    "word": "مستطيل",
+    "aliases": [],
+    "confident": true
+  },
+  "rectum": {
+    "word": "مستقيم",
+    "aliases": [],
+    "confident": false
+  },
+  "recycle-bin": {
+    "word": "سلة المهملات",
+    "aliases": [
+      "سلة المحذوفات"
+    ],
+    "confident": true
+  },
+  "red-light": {
+    "word": "ضوء أحمر",
+    "aliases": [
+      "إشارة حمراء"
+    ],
+    "confident": true
+  },
+  "red-sea": {
+    "word": "البحر الأحمر",
+    "aliases": [],
+    "confident": true
+  },
+  "red": {
+    "word": "أحمر",
+    "aliases": [],
+    "confident": true
+  },
+  "religion": {
+    "word": "دين",
+    "aliases": [
+      "ديانة"
+    ],
+    "confident": true
+  },
+  "religious-obligations": {
+    "word": "فرائض",
+    "aliases": [
+      "واجبات دينية",
+      "فروض"
+    ],
+    "confident": true
+  },
+  "repeat": {
+    "word": "يكرر",
+    "aliases": [
+      "يعيد"
+    ],
+    "confident": true
+  },
+  "resistance": {
+    "word": "مقاومة",
+    "aliases": [],
+    "confident": true
+  },
+  "respiratory-system": {
+    "word": "الجهاز التنفسي",
+    "aliases": [],
+    "confident": true
+  },
+  "result": {
+    "word": "نتيجة",
+    "aliases": [
+      "حصيلة"
+    ],
+    "confident": true
+  },
+  "revolution": {
+    "word": "ثورة",
+    "aliases": [],
+    "confident": true
+  },
+  "rhombus": {
+    "word": "معين",
+    "aliases": [
+      "شكل معين"
+    ],
+    "confident": true
+  },
+  "rice": {
+    "word": "أرز",
+    "aliases": [
+      "رُز"
+    ],
+    "confident": true
+  },
+  "rich": {
+    "word": "غني",
+    "aliases": [
+      "ثري"
+    ],
+    "confident": true
+  },
+  "right": {
+    "word": "يمين",
+    "aliases": [
+      "صحيح"
+    ],
+    "confident": true
+  },
+  "rights": {
+    "word": "حقوق",
+    "aliases": [],
+    "confident": true
+  },
+  "rise": {
+    "word": "يرتفع",
+    "aliases": [
+      "يعلو",
+      "يصعد"
+    ],
+    "confident": true
+  },
+  "ritual-purity": {
+    "word": "طهارة",
+    "aliases": [
+      "وضوء"
+    ],
+    "confident": true
+  },
+  "river": {
+    "word": "نهر",
+    "aliases": [],
+    "confident": true
+  },
+  "riyadh": {
+    "word": "الرياض",
+    "aliases": [],
+    "confident": true
+  },
+  "riyal": {
+    "word": "ريال",
+    "aliases": [],
+    "confident": true
+  },
+  "road": {
+    "word": "طريق",
+    "aliases": [
+      "شارع"
+    ],
+    "confident": true
+  },
+  "rom": {
+    "word": "قرص مضغوط",
+    "aliases": [
+      "سي دي"
+    ],
+    "confident": false
+  },
+  "romania": {
+    "word": "رومانيا",
+    "aliases": [],
+    "confident": true
+  },
+  "roof": {
+    "word": "سقف",
+    "aliases": [],
+    "confident": true
+  },
+  "room": {
+    "word": "غرفة",
+    "aliases": [
+      "أوضة"
+    ],
+    "confident": true
+  },
+  "rooster": {
+    "word": "ديك",
+    "aliases": [],
+    "confident": true
+  },
+  "row": {
+    "word": "صف",
+    "aliases": [
+      "طابور"
+    ],
+    "confident": true
+  },
+  "ruler": {
+    "word": "مسطرة",
+    "aliases": [
+      "حاكم"
+    ],
+    "confident": true
+  },
+  "run": {
+    "word": "يجري",
+    "aliases": [
+      "يركض"
+    ],
+    "confident": true
+  },
+  "russia": {
+    "word": "روسيا",
+    "aliases": [],
+    "confident": true
+  },
+  "sacrificial-offering": {
+    "word": "أضحية",
+    "aliases": [
+      "قربان"
+    ],
+    "confident": true
+  },
+  "sad": {
+    "word": "حزين",
+    "aliases": [
+      "مهموم"
+    ],
+    "confident": true
+  },
+  "safar": {
+    "word": "صفر",
+    "aliases": [
+      "شهر صفر"
+    ],
+    "confident": true
+  },
+  "salt": {
+    "word": "ملح",
+    "aliases": [],
+    "confident": true
+  },
+  "sana": {
+    "word": "صنعاء",
+    "aliases": [],
+    "confident": true
+  },
+  "sand-soil": {
+    "word": "تراب",
+    "aliases": [
+      "رمل"
+    ],
+    "confident": true
+  },
+  "sand": {
+    "word": "رمل",
+    "aliases": [],
+    "confident": true
+  },
+  "sandwich": {
+    "word": "شطيرة",
+    "aliases": [
+      "ساندويتش"
+    ],
+    "confident": true
+  },
+  "satellite": {
+    "word": "قمر صناعي",
+    "aliases": [
+      "ستلايت"
+    ],
+    "confident": true
+  },
+  "saturday": {
+    "word": "السبت",
+    "aliases": [
+      "يوم السبت"
+    ],
+    "confident": true
+  },
+  "saudi-arabia": {
+    "word": "السعودية",
+    "aliases": [
+      "المملكة العربية السعودية"
+    ],
+    "confident": true
+  },
+  "save-in-hard-disc": {
+    "word": "يحفظ في القرص الصلب",
+    "aliases": [
+      "تخزين البيانات"
+    ],
+    "confident": true
+  },
+  "scanner": {
+    "word": "ماسح ضوئي",
+    "aliases": [
+      "سكانر"
+    ],
+    "confident": true
+  },
+  "school": {
+    "word": "مدرسة",
+    "aliases": [
+      "مدارس"
+    ],
+    "confident": true
+  },
+  "sciences": {
+    "word": "علوم",
+    "aliases": [
+      "علم"
+    ],
+    "confident": true
+  },
+  "scorpion": {
+    "word": "عقرب",
+    "aliases": [
+      "عقارب"
+    ],
+    "confident": true
+  },
+  "sea": {
+    "word": "البحر",
+    "aliases": [
+      "بحار"
+    ],
+    "confident": true
+  },
+  "second": {
+    "word": "ثانية",
+    "aliases": [
+      "ثواني"
+    ],
+    "confident": true
+  },
+  "secondary-school": {
+    "word": "مدرسة ثانوية",
+    "aliases": [
+      "ثانوي"
+    ],
+    "confident": true
+  },
+  "secretary": {
+    "word": "سسكرتير",
+    "aliases": [
+      "كاتب"
+    ],
+    "confident": true
+  },
+  "self-reliance": {
+    "word": "اعتماد على النفس",
+    "aliases": [
+      "استقلال ذاتي"
+    ],
+    "confident": true
+  },
+  "self-sacrifice": {
+    "word": "تضحية بالنفس",
+    "aliases": [
+      "تضحية"
+    ],
+    "confident": true
+  },
+  "selfish": {
+    "word": "أناني",
+    "aliases": [
+      "أنانية"
+    ],
+    "confident": true
+  },
+  "sell": {
+    "word": "يبيع",
+    "aliases": [
+      "بيع"
+    ],
+    "confident": true
+  },
+  "sentence": {
+    "word": "جملة",
+    "aliases": [
+      "عبارة",
+      "جمل"
+    ],
+    "confident": true
+  },
+  "september": {
+    "word": "سبتمبر",
+    "aliases": [
+      "أيلول"
+    ],
+    "confident": true
+  },
+  "series": {
+    "word": "مسلسل",
+    "aliases": [
+      "سلسلة"
+    ],
+    "confident": true
+  },
+  "sermon": {
+    "word": "خطبة",
+    "aliases": [
+      "موعظة"
+    ],
+    "confident": true
+  },
+  "servant": {
+    "word": "خادم",
+    "aliases": [
+      "خدامة"
+    ],
+    "confident": true
+  },
+  "seven-hundred": {
+    "word": "سبعمائة",
+    "aliases": [
+      "سبع مئة"
+    ],
+    "confident": true
+  },
+  "seven": {
+    "word": "سبعة",
+    "aliases": [
+      "سبع"
+    ],
+    "confident": true
+  },
+  "seventeen": {
+    "word": "سبعة عشر",
+    "aliases": [],
+    "confident": true
+  },
+  "seventy": {
+    "word": "سبعون",
+    "aliases": [
+      "سبعين"
+    ],
+    "confident": true
+  },
+  "several-hours": {
+    "word": "عدة ساعات",
+    "aliases": [
+      "ساعات عديدة"
+    ],
+    "confident": true
+  },
+  "shaaban": {
+    "word": "شعبان",
+    "aliases": [],
+    "confident": true
+  },
+  "shark": {
+    "word": "قرش",
+    "aliases": [
+      "سمكة قرش"
+    ],
+    "confident": true
+  },
+  "shawwal": {
+    "word": "شوال",
+    "aliases": [],
+    "confident": true
+  },
+  "she": {
+    "word": "هي",
+    "aliases": [],
+    "confident": true
+  },
+  "sheikh": {
+    "word": "شيخ",
+    "aliases": [
+      "شيوخ"
+    ],
+    "confident": true
+  },
+  "shift-key": {
+    "word": "مفتاح شيفت",
+    "aliases": [
+      "زر العالي"
+    ],
+    "confident": true
+  },
+  "ship": {
+    "word": "سفينة",
+    "aliases": [
+      "باخرة",
+      "مركب"
+    ],
+    "confident": true
+  },
+  "shirt": {
+    "word": "قميص",
+    "aliases": [
+      "قمصان"
+    ],
+    "confident": true
+  },
+  "shop": {
+    "word": "دكان",
+    "aliases": [
+      "متجر",
+      "محل"
+    ],
+    "confident": true
+  },
+  "short": {
+    "word": "قصير",
+    "aliases": [
+      "قصيرة"
+    ],
+    "confident": true
+  },
+  "shot-put": {
+    "word": "دفع الجلة",
+    "aliases": [
+      "رمي الجلة"
+    ],
+    "confident": true
+  },
+  "show": {
+    "word": "يعرض",
+    "aliases": [
+      "عرض"
+    ],
+    "confident": true
+  },
+  "shrimp": {
+    "word": "جمبري",
+    "aliases": [
+      "روبيان"
+    ],
+    "confident": true
+  },
+  "sick": {
+    "word": "مريض",
+    "aliases": [
+      "تعبان",
+      "مرض"
+    ],
+    "confident": true
+  },
+  "side": {
+    "word": "جانب",
+    "aliases": [
+      "جوانب"
+    ],
+    "confident": true
+  },
+  "sidewalk": {
+    "word": "رصيف",
+    "aliases": [
+      "أرصفة"
+    ],
+    "confident": true
+  },
+  "sight-examination": {
+    "word": "فحص النظر",
+    "aliases": [
+      "فحص العين"
+    ],
+    "confident": true
+  },
+  "silence": {
+    "word": "صمت",
+    "aliases": [
+      "هدوء",
+      "سكون"
+    ],
+    "confident": true
+  },
+  "silver": {
+    "word": "فِضَّة",
+    "aliases": [
+      "فضي"
+    ],
+    "confident": true
+  },
+  "singing": {
+    "word": "غناء",
+    "aliases": [
+      "يغني",
+      "أنشودة"
+    ],
+    "confident": true
+  },
+  "sings-language-translator": {
+    "word": "مترجم لغة إشارة",
+    "aliases": [
+      "مترجم إشارة"
+    ],
+    "confident": true
+  },
+  "sister": {
+    "word": "أخت",
+    "aliases": [
+      "شقيقة"
+    ],
+    "confident": true
+  },
+  "six-hundred": {
+    "word": "ستمائة",
+    "aliases": [],
+    "confident": true
+  },
+  "six": {
+    "word": "ستة",
+    "aliases": [
+      "ست"
+    ],
+    "confident": true
+  },
+  "sixteen": {
+    "word": "ستة عشر",
+    "aliases": [
+      "ست عشرة"
+    ],
+    "confident": true
+  },
+  "sixty": {
+    "word": "ستون",
+    "aliases": [
+      "ستين"
+    ],
+    "confident": true
+  },
+  "skeleton": {
+    "word": "هيكل عظمي",
+    "aliases": [
+      "عظام الجسم"
+    ],
+    "confident": true
+  },
+  "skirt": {
+    "word": "تنورة",
+    "aliases": [
+      "جيبة"
+    ],
+    "confident": true
+  },
+  "skull": {
+    "word": "جمجمة",
+    "aliases": [
+      "رأس عظمي"
+    ],
+    "confident": true
+  },
+  "sky": {
+    "word": "سماء",
+    "aliases": [],
+    "confident": true
+  },
+  "sleep": {
+    "word": "يناء",
+    "aliases": [
+      "ينام",
+      "نوم"
+    ],
+    "confident": true
+  },
+  "sleeping-wear": {
+    "word": "ملابس نوم",
+    "aliases": [
+      "بيجاما",
+      "ثياب نوم"
+    ],
+    "confident": true
+  },
+  "slipper": {
+    "word": "شبشب",
+    "aliases": [
+      "خف",
+      "نعال"
+    ],
+    "confident": true
+  },
+  "slovakia": {
+    "word": "سلوفاكيا",
+    "aliases": [],
+    "confident": true
+  },
+  "slow": {
+    "word": "بطيء",
+    "aliases": [
+      "على مهل"
+    ],
+    "confident": true
+  },
+  "smaller-then": {
+    "word": "أصغر من",
+    "aliases": [],
+    "confident": true
+  },
+  "smoke": {
+    "word": "دخان",
+    "aliases": [
+      "يدخن"
+    ],
+    "confident": true
+  },
+  "snake": {
+    "word": "ثعبان",
+    "aliases": [
+      "أفعى",
+      "حنش"
+    ],
+    "confident": true
+  },
+  "soap": {
+    "word": "صأبون",
+    "aliases": [
+      "صابونه"
+    ],
+    "confident": true
+  },
+  "sock": {
+    "word": "جوارب",
+    "aliases": [
+      "شراب"
+    ],
+    "confident": true
+  },
+  "solar-eclipse": {
+    "word": "كسوف الشمس",
+    "aliases": [
+      "كسوف"
+    ],
+    "confident": true
+  },
+  "soldier": {
+    "word": "جندي",
+    "aliases": [
+      "عسكري"
+    ],
+    "confident": true
+  },
+  "solid": {
+    "word": "صلب",
+    "aliases": [
+      "جامد"
+    ],
+    "confident": true
+  },
+  "somalia": {
+    "word": "الصومال",
+    "aliases": [],
+    "confident": true
+  },
+  "son": {
+    "word": "ابن",
+    "aliases": [
+      "ولد"
+    ],
+    "confident": true
+  },
+  "song": {
+    "word": "أغنية",
+    "aliases": [
+      "نشيد"
+    ],
+    "confident": true
+  },
+  "soul": {
+    "word": "روح",
+    "aliases": [
+      "نفس"
+    ],
+    "confident": true
+  },
+  "south-africa": {
+    "word": "جنوب إفريقيا",
+    "aliases": [],
+    "confident": true
+  },
+  "south-america": {
+    "word": "أمريكا الجنوبية",
+    "aliases": [],
+    "confident": true
+  },
+  "south-pole": {
+    "word": "القطب الجنوبي",
+    "aliases": [],
+    "confident": true
+  },
+  "south": {
+    "word": "جنوب",
+    "aliases": [],
+    "confident": true
+  },
+  "space-bar": {
+    "word": "مفتاح المسافة",
+    "aliases": [
+      "مسافة لوحة المفاتيح"
+    ],
+    "confident": true
+  },
+  "spacecraft": {
+    "word": "مركبة فضائية",
+    "aliases": [
+      "سفينة فضاء"
+    ],
+    "confident": true
+  },
+  "spain": {
+    "word": "إسبانيا",
+    "aliases": [],
+    "confident": true
+  },
+  "speaker": {
+    "word": "مكبر صوت",
+    "aliases": [
+      "متحدث",
+      "سماعة"
+    ],
+    "confident": true
+  },
+  "sphygmometroscope": {
+    "word": "جهاز قياس الضغط",
+    "aliases": [
+      "قياس ضغط الدم"
+    ],
+    "confident": true
+  },
+  "spinach": {
+    "word": "سبانخ",
+    "aliases": [],
+    "confident": true
+  },
+  "spine": {
+    "word": "عمود فقري",
+    "aliases": [
+      "فقرات الظهر"
+    ],
+    "confident": true
+  },
+  "spoon": {
+    "word": "ملعقة",
+    "aliases": [
+      "معلقة"
+    ],
+    "confident": true
+  },
+  "sport-shoe": {
+    "word": "حذاء رياضي",
+    "aliases": [
+      "كوتشي",
+      "جززمة رياضية"
+    ],
+    "confident": true
+  },
+  "sports": {
+    "word": "رياضة",
+    "aliases": [
+      "ألعاب رياضية"
+    ],
+    "confident": true
+  },
+  "spread": {
+    "word": "ينشر",
+    "aliases": [
+      "يبسط",
+      "يوزع"
+    ],
+    "confident": true
+  },
+  "spring": {
+    "word": "ربيع",
+    "aliases": [
+      "فصل الربيع"
+    ],
+    "confident": true
+  },
+  "stadium": {
+    "word": "ملعب",
+    "aliases": [
+      "استاد",
+      "ساحة رياضية"
+    ],
+    "confident": true
+  },
+  "stage": {
+    "word": "مسرح",
+    "aliases": [
+      "منصة"
+    ],
+    "confident": true
+  },
+  "standard": {
+    "word": "معيار",
+    "aliases": [
+      "قياسي"
+    ],
+    "confident": true
+  },
+  "star": {
+    "word": "نجمة",
+    "aliases": [
+      "نجم"
+    ],
+    "confident": true
+  },
+  "stethoscope": {
+    "word": "سماعة طبية",
+    "aliases": [
+      "سماعة الطبيب"
+    ],
+    "confident": true
+  },
+  "stoning-the-jamarat": {
+    "word": "رمي الجمرات",
+    "aliases": [
+      "الجمرات"
+    ],
+    "confident": true
+  },
+  "stop": {
+    "word": "يتوقف",
+    "aliases": [
+      "قف",
+      "توقف"
+    ],
+    "confident": true
+  },
+  "subdirectory": {
+    "word": "مجلد فرعي",
+    "aliases": [
+      "دليل فرعي"
+    ],
+    "confident": true
+  },
+  "subject": {
+    "word": "موضوع",
+    "aliases": [
+      "مادة دراسية"
+    ],
+    "confident": true
+  },
+  "subtract": {
+    "word": "يطرح",
+    "aliases": [
+      "ينقص",
+      "عملية الطرح"
+    ],
+    "confident": true
+  },
+  "successful": {
+    "word": "ناجح",
+    "aliases": [
+      "موفق"
+    ],
+    "confident": true
+  },
+  "sudan": {
+    "word": "السودان",
+    "aliases": [],
+    "confident": true
+  },
+  "sugar": {
+    "word": "سكر",
+    "aliases": [],
+    "confident": true
+  },
+  "suitcase": {
+    "word": "حقيبة سفر",
+    "aliases": [
+      "شنطة سفر"
+    ],
+    "confident": true
+  },
+  "summer": {
+    "word": "صيف",
+    "aliases": [
+      "فصل الصيف"
+    ],
+    "confident": true
+  },
+  "sun": {
+    "word": "شمس",
+    "aliases": [],
+    "confident": true
+  },
+  "sunday": {
+    "word": "الأحد",
+    "aliases": [
+      "يوم الأحد"
+    ],
+    "confident": true
+  },
+  "sunglasses": {
+    "word": "نظارة شمسية",
+    "aliases": [
+      "نظارة شمس"
+    ],
+    "confident": true
+  },
+  "sunna-of-the-prophet": {
+    "word": "سنة نبوية",
+    "aliases": [
+      "السنة النبوية"
+    ],
+    "confident": true
+  },
+  "sunset": {
+    "word": "غروب",
+    "aliases": [
+      "غروب الشمس"
+    ],
+    "confident": true
+  },
+  "supervisor": {
+    "word": "مشرف",
+    "aliases": [
+      "مراقب"
+    ],
+    "confident": true
+  },
+  "support": {
+    "word": "يدعم",
+    "aliases": [
+      "مساندة",
+      "دعم"
+    ],
+    "confident": true
+  },
+  "surah-al-fatiha": {
+    "word": "سورة الفاتحة",
+    "aliases": [
+      "الفاتحة"
+    ],
+    "confident": true
+  },
+  "surah": {
+    "word": "سورة",
+    "aliases": [
+      "سورة قرآنية"
+    ],
+    "confident": true
+  },
+  "surgery": {
+    "word": "جراحة",
+    "aliases": [
+      "عملية جراحية"
+    ],
+    "confident": true
+  },
+  "sweden": {
+    "word": "السويد",
+    "aliases": [],
+    "confident": true
+  },
+  "swelling": {
+    "word": "ورم",
+    "aliases": [
+      "انتفاخ"
+    ],
+    "confident": true
+  },
+  "swimming-pool": {
+    "word": "حمام سباحة",
+    "aliases": [
+      "مسبح"
+    ],
+    "confident": true
+  },
+  "swimming": {
+    "word": "يسبح",
+    "aliases": [
+      "سباحة"
+    ],
+    "confident": true
+  },
+  "switzerland": {
+    "word": "سويسرا",
+    "aliases": [],
+    "confident": true
+  },
+  "syria": {
+    "word": "سوريا",
+    "aliases": [],
+    "confident": true
+  },
+  "t-shirt": {
+    "word": "قميص قصير الأكمام",
+    "aliases": [
+      "تي شيرت",
+      "بلوزة"
+    ],
+    "confident": true
+  },
+  "tab-key": {
+    "word": "مفتاح المسافة البادئة",
+    "aliases": [
+      "زر تاب"
+    ],
+    "confident": true
+  },
+  "table-tennis": {
+    "word": "تنس طاولة",
+    "aliases": [
+      "بينج بونج"
+    ],
+    "confident": true
+  },
+  "table": {
+    "word": "طاولة",
+    "aliases": [
+      "منضدة",
+      "ترابيزة"
+    ],
+    "confident": true
+  },
+  "tables": {
+    "word": "طاولات",
+    "aliases": [
+      "مناضد",
+      "جداول"
+    ],
+    "confident": true
+  },
+  "tailor": {
+    "word": "خياط",
+    "aliases": [
+      "ترزي"
+    ],
+    "confident": true
+  },
+  "tambourine": {
+    "word": "دف",
+    "aliases": [
+      "طاره",
+      "مزهر"
+    ],
+    "confident": true
+  },
+  "tapes": {
+    "word": "أشرطة",
+    "aliases": [
+      "شريط"
+    ],
+    "confident": true
+  },
+  "tarables": {
+    "word": "طرابلس",
+    "aliases": [],
+    "confident": true
+  },
+  "tawaf": {
+    "word": "طواف",
+    "aliases": [],
+    "confident": true
+  },
+  "taxi": {
+    "word": "سيارة أجرة",
+    "aliases": [
+      "تاكسي"
+    ],
+    "confident": true
+  },
+  "tayammum-dry-ablution": {
+    "word": "تيمم",
+    "aliases": [],
+    "confident": true
+  },
+  "tea": {
+    "word": "شاي",
+    "aliases": [],
+    "confident": true
+  },
+  "teacher": {
+    "word": "معلم",
+    "aliases": [
+      "أستاذ",
+      "مدرس"
+    ],
+    "confident": true
+  },
+  "telephone": {
+    "word": "هاتف",
+    "aliases": [
+      "تليفون",
+      "تلفون"
+    ],
+    "confident": true
+  },
+  "television": {
+    "word": "تلفاز",
+    "aliases": [
+      "تلفزيون"
+    ],
+    "confident": true
+  },
+  "ten-thousand": {
+    "word": "عشرة آلاف",
+    "aliases": [],
+    "confident": true
+  },
+  "ten": {
+    "word": "عشرة",
+    "aliases": [
+      "10"
+    ],
+    "confident": true
+  },
+  "tennis": {
+    "word": "تنس",
+    "aliases": [
+      "كرة المضرب"
+    ],
+    "confident": true
+  },
+  "tens": {
+    "word": "عشرات",
+    "aliases": [],
+    "confident": true
+  },
+  "tent": {
+    "word": "خيمة",
+    "aliases": [],
+    "confident": true
+  },
+  "test": {
+    "word": "اختبار",
+    "aliases": [
+      "امتحان"
+    ],
+    "confident": true
+  },
+  "thanks": {
+    "word": "شكر",
+    "aliases": [
+      "شكرا"
+    ],
+    "confident": true
+  },
+  "the-five-senses": {
+    "word": "الحواس الخمس",
+    "aliases": [],
+    "confident": true
+  },
+  "the-holy-quran": {
+    "word": "القرآن الكريم",
+    "aliases": [
+      "القرآن"
+    ],
+    "confident": true
+  },
+  "the-last": {
+    "word": "الأخير",
+    "aliases": [],
+    "confident": true
+  },
+  "the-maghrebi-union": {
+    "word": "اتحاد المغرب العربي",
+    "aliases": [
+      "المغرب العربي"
+    ],
+    "confident": true
+  },
+  "the-mediterranean-sea": {
+    "word": "البحر الأبيض المتوسط",
+    "aliases": [
+      "البحر المتوسط"
+    ],
+    "confident": true
+  },
+  "the-orthodox-caliphs": {
+    "word": "الخلفاء الراشدون",
+    "aliases": [],
+    "confident": true
+  },
+  "them": {
+    "word": "هم",
+    "aliases": [
+      "هن"
+    ],
+    "confident": true
+  },
+  "there": {
+    "word": "هناك",
+    "aliases": [
+      "هنالك"
+    ],
+    "confident": true
+  },
+  "thermometer": {
+    "word": "ميزان حرارة",
+    "aliases": [
+      "ترمومتر"
+    ],
+    "confident": true
+  },
+  "thermos": {
+    "word": "ترمس",
+    "aliases": [
+      "زمزمية"
+    ],
+    "confident": true
+  },
+  "they": {
+    "word": "هم",
+    "aliases": [
+      "هما",
+      "هن"
+    ],
+    "confident": true
+  },
+  "thin": {
+    "word": "نحيف",
+    "aliases": [
+      "رفيع",
+      "رقيق"
+    ],
+    "confident": true
+  },
+  "think": {
+    "word": "يفكر",
+    "aliases": [
+      "يعتقد",
+      "يظن"
+    ],
+    "confident": true
+  },
+  "thirteen": {
+    "word": "ثلاثة عشر",
+    "aliases": [],
+    "confident": true
+  },
+  "thirty": {
+    "word": "ثلاثون",
+    "aliases": [],
+    "confident": true
+  },
+  "thorax": {
+    "word": "صدر",
+    "aliases": [],
+    "confident": true
+  },
+  "those-who-incurred-wrath": {
+    "word": "المغضوب عليهم",
+    "aliases": [],
+    "confident": true
+  },
+  "those-who-went-astray": {
+    "word": "الضالين",
+    "aliases": [],
+    "confident": true
+  },
+  "three-hundred": {
+    "word": "ثلاثمائة",
+    "aliases": [],
+    "confident": true
+  },
+  "three": {
+    "word": "ثلاثة",
+    "aliases": [
+      "3"
+    ],
+    "confident": true
+  },
+  "through": {
+    "word": "خلال",
+    "aliases": [
+      "عبر"
+    ],
+    "confident": true
+  },
+  "thursday": {
+    "word": "الخميس",
+    "aliases": [],
+    "confident": true
+  },
+  "time": {
+    "word": "وقت",
+    "aliases": [
+      "زمن",
+      "ساعة"
+    ],
+    "confident": true
+  },
+  "timetable": {
+    "word": "جدول زمني",
+    "aliases": [
+      "مواعيد",
+      "برنامج"
+    ],
+    "confident": true
+  },
+  "tired": {
+    "word": "متعب",
+    "aliases": [
+      "مرهق",
+      "إرهاق",
+      "تعبان"
+    ],
+    "confident": true
+  },
+  "tissue": {
+    "word": "منديل",
+    "aliases": [
+      "محارم",
+      "ورق تنفيف"
+    ],
+    "confident": true
+  },
+  "to-be-jealous-of": {
+    "word": "يحسد",
+    "aliases": [
+      "يغار"
+    ],
+    "confident": true
+  },
+  "to-draw": {
+    "word": "يرسم",
+    "aliases": [
+      "رسم"
+    ],
+    "confident": true
+  },
+  "to-freeze": {
+    "word": "يتجمد",
+    "aliases": [
+      "يبرد"
+    ],
+    "confident": true
+  },
+  "to-protect-jealously": {
+    "word": "يحمي",
+    "aliases": [
+      "يحرس",
+      "يصون"
+    ],
+    "confident": true
+  },
+  "to-weld": {
+    "word": "يلحم",
+    "aliases": [
+      "لحام"
+    ],
+    "confident": true
+  },
+  "to": {
+    "word": "إلى",
+    "aliases": [
+      "نحو"
+    ],
+    "confident": true
+  },
+  "tomatoes": {
+    "word": "طماطم",
+    "aliases": [
+      "بندورة"
+    ],
+    "confident": true
+  },
+  "tomb": {
+    "word": "قبر",
+    "aliases": [
+      "ضريح",
+      "متربة"
+    ],
+    "confident": true
+  },
+  "tomorrow": {
+    "word": "غداً",
+    "aliases": [
+      "بكرا",
+      "الغد"
+    ],
+    "confident": true
+  },
+  "ton": {
+    "word": "طن",
+    "aliases": [],
+    "confident": true
+  },
+  "tools": {
+    "word": "أدوات",
+    "aliases": [
+      "عدّة",
+      "معدات"
+    ],
+    "confident": true
+  },
+  "tornado": {
+    "word": "إعصار",
+    "aliases": [
+      "عاصفة"
+    ],
+    "confident": true
+  },
+  "towel": {
+    "word": "منشفة",
+    "aliases": [
+      "فوطة"
+    ],
+    "confident": true
+  },
+  "track-and-field": {
+    "word": "ألعاب القوى",
+    "aliases": [
+      "سباق وميدان"
+    ],
+    "confident": true
+  },
+  "traffic-light": {
+    "word": "إشارة مرور",
+    "aliases": [
+      "إشارة السير"
+    ],
+    "confident": true
+  },
+  "train": {
+    "word": "قطار",
+    "aliases": [
+      "سكة حديد"
+    ],
+    "confident": true
+  },
+  "translator": {
+    "word": "مترجم",
+    "aliases": [
+      "مفسر"
+    ],
+    "confident": true
+  },
+  "transport": {
+    "word": "نقل",
+    "aliases": [
+      "مواصلات"
+    ],
+    "confident": true
+  },
+  "traveling": {
+    "word": "سفر",
+    "aliases": [
+      "ترحال",
+      "سياحة"
+    ],
+    "confident": true
+  },
+  "treason": {
+    "word": "خيانة",
+    "aliases": [
+      "غدر"
+    ],
+    "confident": true
+  },
+  "treasurer": {
+    "word": "أمين خزينة",
+    "aliases": [
+      "صراف",
+      "محاسب"
+    ],
+    "confident": true
+  },
+  "triangle": {
+    "word": "مثلث",
+    "aliases": [],
+    "confident": true
+  },
+  "trousers": {
+    "word": "بنطلون",
+    "aliases": [
+      "سروال"
+    ],
+    "confident": true
+  },
+  "truck": {
+    "word": "شاحنة",
+    "aliases": [
+      "لوري"
+    ],
+    "confident": true
+  },
+  "trustworthiness": {
+    "word": "أمانة",
+    "aliases": [
+      "إخلاص",
+      "وثوق"
+    ],
+    "confident": true
+  },
+  "truth": {
+    "word": "حقيقة",
+    "aliases": [
+      "صدق"
+    ],
+    "confident": true
+  },
+  "tuesday": {
+    "word": "الثلاثاء",
+    "aliases": [],
+    "confident": true
+  },
+  "tunnel": {
+    "word": "نفق",
+    "aliases": [
+      "سرداب"
+    ],
+    "confident": true
+  },
+  "turkey": {
+    "word": "تركيا",
+    "aliases": [],
+    "confident": true
+  },
+  "turtle": {
+    "word": "سلحفاة",
+    "aliases": [],
+    "confident": true
+  },
+  "twelve": {
+    "word": "اثنا عشر",
+    "aliases": [
+      "12"
+    ],
+    "confident": true
+  },
+  "twenty-one": {
+    "word": "واحد وعشرون",
+    "aliases": [
+      "21"
+    ],
+    "confident": true
+  },
+  "twenty-three": {
+    "word": "ثلاثة وعشرون",
+    "aliases": [
+      "23"
+    ],
+    "confident": true
+  },
+  "twenty-two": {
+    "word": "اثنا وعشرون",
+    "aliases": [
+      "22"
+    ],
+    "confident": true
+  },
+  "twenty": {
+    "word": "عشرون",
+    "aliases": [
+      "20"
+    ],
+    "confident": true
+  },
+  "twin": {
+    "word": "توأم",
+    "aliases": [],
+    "confident": true
+  },
+  "two-hundred": {
+    "word": "مئتان",
+    "aliases": [
+      "200"
+    ],
+    "confident": true
+  },
+  "two-testimonies-of-faith": {
+    "word": "الشهادتان",
+    "aliases": [
+      "الشهادتين"
+    ],
+    "confident": true
+  },
+  "two": {
+    "word": "اثنان",
+    "aliases": [
+      "اثنين"
+    ],
+    "confident": true
+  },
+  "ugly": {
+    "word": "قبيح",
+    "aliases": [
+      "شنيع",
+      "بشع"
+    ],
+    "confident": true
+  },
+  "ukraine": {
+    "word": "أوكرانيا",
+    "aliases": [],
+    "confident": true
+  },
+  "umrah": {
+    "word": "عمرة",
+    "aliases": [],
+    "confident": true
+  },
+  "uncle": {
+    "word": "عم",
+    "aliases": [
+      "خال"
+    ],
+    "confident": true
+  },
+  "under-secretary-of-state": {
+    "word": "وكيل وزارة",
+    "aliases": [
+      "وكيل الوزارة"
+    ],
+    "confident": true
+  },
+  "under-secretary": {
+    "word": "وكيل",
+    "aliases": [],
+    "confident": true
+  },
+  "under": {
+    "word": "تحت",
+    "aliases": [
+      "أسفل"
+    ],
+    "confident": true
+  },
+  "underpants": {
+    "word": "سروال داخلي",
+    "aliases": [
+      "ملابس داخلية"
+    ],
+    "confident": true
+  },
+  "underwear": {
+    "word": "ملابس داخلية",
+    "aliases": [],
+    "confident": true
+  },
+  "union-the-signs-language": {
+    "word": "اتحاد لغة الإشارة",
+    "aliases": [
+      "جمعية لغة الإشارة"
+    ],
+    "confident": true
+  },
+  "union": {
+    "word": "اتحاد",
+    "aliases": [
+      "نقابة",
+      "رابطة"
+    ],
+    "confident": true
+  },
+  "united-nation": {
+    "word": "الأمم المتحدة",
+    "aliases": [],
+    "confident": true
+  },
+  "universal-attorney-ship": {
+    "word": "توكيل عام",
+    "aliases": [],
+    "confident": true
+  },
+  "university": {
+    "word": "جامعة",
+    "aliases": [],
+    "confident": true
+  },
+  "up": {
+    "word": "أعلى",
+    "aliases": [
+      "فوق"
+    ],
+    "confident": true
+  },
+  "uruguay": {
+    "word": "أوروغواي",
+    "aliases": [],
+    "confident": true
+  },
+  "usa": {
+    "word": "الولايات المتحدة",
+    "aliases": [
+      "أمريكا"
+    ],
+    "confident": true
+  },
+  "vally": {
+    "word": "وادي",
+    "aliases": [],
+    "confident": true
+  },
+  "veil": {
+    "word": "حجاب",
+    "aliases": [
+      "نقاب",
+      "خمار"
+    ],
+    "confident": true
+  },
+  "venezuela": {
+    "word": "فنزويلا",
+    "aliases": [],
+    "confident": true
+  },
+  "verb": {
+    "word": "فعل",
+    "aliases": [],
+    "confident": true
+  },
+  "verbal sentence": {
+    "word": "جملة فعلية",
+    "aliases": [],
+    "confident": true
+  },
+  "vertical": {
+    "word": "عمودي",
+    "aliases": [
+      "رأسي"
+    ],
+    "confident": true
+  },
+  "very-good": {
+    "word": "ممتاز",
+    "aliases": [
+      "جيد جداً"
+    ],
+    "confident": true
+  },
+  "video-camera": {
+    "word": "كاميرا فيديو",
+    "aliases": [
+      "كاميرا تصوير"
+    ],
+    "confident": true
+  },
+  "video-tape": {
+    "word": "شريط فيديو",
+    "aliases": [],
+    "confident": true
+  },
+  "video": {
+    "word": "فيديو",
+    "aliases": [],
+    "confident": true
+  },
+  "village": {
+    "word": "قرية",
+    "aliases": [],
+    "confident": true
+  },
+  "villages": {
+    "word": "قرى",
+    "aliases": [],
+    "confident": true
+  },
+  "violet": {
+    "word": "بنفسجي",
+    "aliases": [
+      "أرجواني"
+    ],
+    "confident": true
+  },
+  "virus": {
+    "word": "فيروس",
+    "aliases": [
+      "جرثومة"
+    ],
+    "confident": true
+  },
+  "volleyball": {
+    "word": "كرة طائرة",
+    "aliases": [],
+    "confident": true
+  },
+  "wait-station": {
+    "word": "محطة انتظار",
+    "aliases": [
+      "موقف"
+    ],
+    "confident": true
+  },
+  "wake-up": {
+    "word": "يستيقظ",
+    "aliases": [
+      "يصحو"
+    ],
+    "confident": true
+  },
+  "walk": {
+    "word": "يمشي",
+    "aliases": [
+      "يسير"
+    ],
+    "confident": true
+  },
+  "wall": {
+    "word": "جدار",
+    "aliases": [
+      "حائط"
+    ],
+    "confident": true
+  },
+  "wardrobe": {
+    "word": "خزانة ملابس",
+    "aliases": [
+      "دولاب"
+    ],
+    "confident": true
+  },
+  "washing-machine": {
+    "word": "غسالة",
+    "aliases": [
+      "غسالة ملابس"
+    ],
+    "confident": true
+  },
+  "watch": {
+    "word": "ساعة يد",
+    "aliases": [
+      "ساعة"
+    ],
+    "confident": true
+  },
+  "water-ball": {
+    "word": "كرة ماء",
+    "aliases": [
+      "كرة السباحة"
+    ],
+    "confident": true
+  },
+  "waterfall": {
+    "word": "شلال",
+    "aliases": [],
+    "confident": true
+  },
+  "we": {
+    "word": "نحن",
+    "aliases": [],
+    "confident": true
+  },
+  "wedding": {
+    "word": "زفاف",
+    "aliases": [
+      "عرس",
+      "حفل زواج"
+    ],
+    "confident": true
+  },
+  "wednesday": {
+    "word": "الأربعاء",
+    "aliases": [
+      "يوم الأربعاء"
+    ],
+    "confident": true
+  },
+  "week": {
+    "word": "أسبوع",
+    "aliases": [],
+    "confident": true
+  },
+  "weight-lifting": {
+    "word": "رفع أثقال",
+    "aliases": [
+      "رياضة رفع الأثقال"
+    ],
+    "confident": true
+  },
+  "west": {
+    "word": "غرب",
+    "aliases": [],
+    "confident": true
+  },
+  "whale": {
+    "word": "حوت",
+    "aliases": [],
+    "confident": true
+  },
+  "what": {
+    "word": "ماذا",
+    "aliases": [
+      "ما"
+    ],
+    "confident": true
+  },
+  "when": {
+    "word": "متى",
+    "aliases": [],
+    "confident": true
+  },
+  "where": {
+    "word": "أين",
+    "aliases": [],
+    "confident": true
+  },
+  "whistle": {
+    "word": "صفارة",
+    "aliases": [
+      "صافرة"
+    ],
+    "confident": true
+  },
+  "white": {
+    "word": "أبيض",
+    "aliases": [],
+    "confident": true
+  },
+  "why": {
+    "word": "لماذا",
+    "aliases": [],
+    "confident": true
+  },
+  "window": {
+    "word": "نافذة",
+    "aliases": [
+      "شباك"
+    ],
+    "confident": true
+  },
+  "windows-explorer": {
+    "word": "مستكشف ويندوز",
+    "aliases": [],
+    "confident": true
+  },
+  "windows": {
+    "word": "نوافذ",
+    "aliases": [
+      "شبابيك"
+    ],
+    "confident": true
+  },
+  "windpipe": {
+    "word": "قصبة هوائية",
+    "aliases": [],
+    "confident": true
+  },
+  "winds": {
+    "word": "رياح",
+    "aliases": [
+      "هواء"
+    ],
+    "confident": true
+  },
+  "winter": {
+    "word": "شتاء",
+    "aliases": [
+      "فصل الشتاء"
+    ],
+    "confident": true
+  },
+  "wiping-over-leather-socks": {
+    "word": "مسح على الخفين",
+    "aliases": [
+      "المسح على الجوربين"
+    ],
+    "confident": true
+  },
+  "wire": {
+    "word": "سلك",
+    "aliases": [
+      "كابل"
+    ],
+    "confident": true
+  },
+  "wolf": {
+    "word": "ذئب",
+    "aliases": [],
+    "confident": true
+  },
+  "worm": {
+    "word": "دودة",
+    "aliases": [],
+    "confident": true
+  },
+  "worried": {
+    "word": "قلق",
+    "aliases": [
+      "خائف",
+      "متردد"
+    ],
+    "confident": true
+  },
+  "wound": {
+    "word": "جرح",
+    "aliases": [
+      "إصابة"
+    ],
+    "confident": true
+  },
+  "wrestling": {
+    "word": "مصارعة",
+    "aliases": [
+      "رياضة المصارعة"
+    ],
+    "confident": true
+  },
+  "yard": {
+    "word": "فناء",
+    "aliases": [
+      "ساحة",
+      "حوش"
+    ],
+    "confident": true
+  },
+  "year": {
+    "word": "سنة",
+    "aliases": [
+      "عام"
+    ],
+    "confident": true
+  },
+  "yellow": {
+    "word": "أصفر",
+    "aliases": [],
+    "confident": true
+  },
+  "yemen": {
+    "word": "اليمن",
+    "aliases": [
+      "جمهورية اليمن"
+    ],
+    "confident": true
+  },
+  "yen": {
+    "word": "ين",
+    "aliases": [
+      "الين الياباني"
+    ],
+    "confident": true
+  },
+  "yesterday": {
+    "word": "أمس",
+    "aliases": [
+      "البارحة"
+    ],
+    "confident": true
+  },
+  "yogurt": {
+    "word": "زبادي",
+    "aliases": [
+      "لبن زبادي",
+      "روب"
+    ],
+    "confident": true
+  },
+  "you": {
+    "word": "أنت",
+    "aliases": [],
+    "confident": true
+  },
+  "young-man": {
+    "word": "شاب",
+    "aliases": [
+      "فتى"
+    ],
+    "confident": true
+  },
+  "young-woman": {
+    "word": "شابة",
+    "aliases": [
+      "فتاة"
+    ],
+    "confident": true
+  },
+  "yugoslavia": {
+    "word": "يوغوسلافيا",
+    "aliases": [],
+    "confident": true
+  },
+  "zakat": {
+    "word": "زكاة",
+    "aliases": [
+      "الزكاة"
+    ],
+    "confident": true
+  },
+  "zambia": {
+    "word": "زامبيا",
+    "aliases": [],
+    "confident": true
+  },
+  "zamzam-water": {
+    "word": "ماء زمزم",
+    "aliases": [
+      "زمزم"
+    ],
+    "confident": true
+  },
+  "zero": {
+    "word": "صفر",
+    "aliases": [],
+    "confident": true
+  },
+  "zipper": {
+    "word": "سحاب",
+    "aliases": [
+      "سوستة",
+      "سبرتوة"
+    ],
+    "confident": true
+  },
+  "zither": {
+    "word": "قانون",
+    "aliases": [
+      "آلة القانون"
+    ],
+    "confident": true
+  }
+}
