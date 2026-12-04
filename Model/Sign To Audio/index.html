@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="auto" data-accent="blue" data-layout="wide" data-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STA — مترجم لغة الإشارة</title>
+  <link rel="icon" type="image/jpeg" href="Rafeeq.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="Rafeeq.jpg" alt="STA Logo" class="brand-logo" />
+      <div class="brand-text">
+        <h1>STA</h1>
+        <span class="tagline">من لغة الإشارة إلى الكلام</span>
+      </div>
+    </div>
+    <p id="status" class="status">جاهز. اضغط "تشغيل الكاميرا" للبدء.</p>
+  </header>
+
+  <main class="app">
+    <!-- ================= اليسار: الكاميرا والنتيجة المباشرة ================= -->
+    <div class="stage">
+      <section class="card camera-card">
+        <div class="video-wrap" id="videoWrap">
+          <video id="video" autoplay playsinline muted></video>
+          <canvas id="overlay"></canvas>
+          <div id="camBadge" class="cam-badge hidden"></div>
+          <div id="camCaption" class="cam-caption hidden"><span id="capLine"></span></div>
+          <div id="countdown" class="countdown hidden"></div>
+          <button id="fsBtn" class="cam-fs" type="button" title="ملء الشاشة" aria-label="ملء الشاشة">⛶</button>
+        </div>
+        <div class="row cam-actions">
+          <button id="startBtn" class="primary">تشغيل الكاميرا</button>
+          <button id="stopBtn" disabled>إيقاف الكاميرا</button>
+        </div>
+      </section>
+
+      <section class="card live-card">
+        <div class="live-head">
+          <div>
+            <span class="label">الإشارة الحالية</span>
+            <strong id="currentWord" class="current">—</strong>
+          </div>
+        </div>
+
+        <div class="meter" id="meter" role="meter" aria-label="نسبة التشابه">
+          <div class="meter-fill" id="meterFill"></div>
+          <div class="meter-mark" id="meterMark" title="حدّ المطابقة"></div>
+        </div>
+        <p id="meterText" class="meter-text">—</p>
+        <div id="rankList" class="rank"></div>
+
+        <details class="group adv" id="fixCard">
+          <summary>تصحيح الأخطاء واليدان (متقدم)</summary>
+          <p class="hint" id="handLive">الكاميرا ترى الآن: —</p>
+          <p class="hint" id="fixLast">لم تُقرأ إشارة بعد. إن أخطأ التطبيق، اختر الكلمة الصحيحة واضغط الزر ليتعلّم من الإشارة الأخيرة.</p>
+          <div class="field-row">
+            <label for="fixSelect">الصحيح</label>
+            <select id="fixSelect"></select>
+            <button type="button" id="fixBtn" class="primary">كانت هذه إشارتي</button>
+          </div>
+          <div id="confSuggest" class="suggest hidden"></div>
+          <details class="help">
+            <summary>الكلمات المختلطة (أم / لا ...)</summary>
+            <p class="hint">كلمتان مُعلَّمتان كمختلطتين يُطبَّق عليهما فارق أمان أشدّ، فيرفض التطبيق بدل أن يخطئ. أعد تسجيل إحداهما إن بقيتا تختلطان.</p>
+            <ul id="pairList" class="pair-list"></ul>
+            <div class="row">
+              <select id="pairA"></select>
+              <select id="pairB"></select>
+              <button type="button" id="pairAdd">إضافة زوج</button>
+            </div>
+          </details>
+        </details>
+
+        <div class="block">
+          <span class="label">الكلمات المتعرَّف عليها</span>
+          <div id="wordsList" class="words"></div>
+          <div class="row">
+            <button id="speakBtn" class="primary">حوّل الآن إلى جملة وانطق</button>
+            <button id="clearBtn">مسح الكلمات</button>
+          </div>
+        </div>
+
+        <div class="block result">
+          <span class="label">الجملة الناتجة</span>
+          <p id="sentenceOut" class="sentence">—</p>
+          <p id="sentenceErr" class="err"></p>
+          <div id="altOut" class="alts"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= اليمين: الأدوات ================= -->
+    <aside class="panel card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="quick">Main</button>
+        <button class="tab" role="tab" data-tab="train">Train</button>
+        <button class="tab" role="tab" data-tab="import">Files</button>
+        <button class="tab" role="tab" data-tab="settings">Settings</button>
+      </div>
+
+      <!-- ===== التدريب ===== -->
+      <div class="pane" data-pane="train">
+        <div class="group wizard" id="wizard">
+          <h3>سجّل إيماءتك الخاصة</h3>
+          <p class="hint">لأي إشارة أو حركة تريدها: أضف اسماً، ثم سجّلها بيدك عدة مرات. تُحفظ عيناتك في متصفحك فقط، ولا توجد كلمات جاهزة.</p>
+          <div class="field-row">
+            <label for="newWordInput">كلمة جديدة</label>
+            <input type="text" id="newWordInput" placeholder="اكتب الاسم (مثل: شكراً)" autocomplete="off" />
+            <button id="addWordBtn" class="primary">إضافة</button>
+          </div>
+          <div class="field-row">
+            <label for="wordSelect">الكلمة</label>
+            <select id="wordSelect"></select>
+          </div>
+          <div class="wiz-word" id="wizWord">—</div>
+          <p class="wiz-meta"><span id="wizStep"></span> · <span id="wizCount"></span></p>
+          <div class="progress"><div class="progress-bar" id="wizBar"></div></div>
+          <div class="row">
+            <button id="wizRec" class="primary">سجّل (Space)</button>
+            <button id="wizPrev">السابقة</button>
+            <button id="wizSkip">تخطي</button>
+          </div>
+          <div class="field-row">
+            <label for="wizTarget">تسجيلات لكل كلمة</label>
+            <select id="wizTarget">
+              <option value="3">3 (سريع)</option>
+              <option value="5" selected>5 (موصى به)</option>
+              <option value="8">8 (أدق)</option>
+            </select>
+          </div>
+          <p class="hint" id="wizHint">شغّل الكاميرا أولاً، ثم اضغط «سجّل» أو المسافة وأدِّ الإشارة.</p>
+          <button id="recordBtn" class="hidden" disabled>تسجيل عينة</button>
+        </div>
+
+        <ul id="sampleCounts" class="counts"></ul>
+
+        <details class="adv">
+          <summary>اليد المتوقعة للكلمة (متقدم)</summary>
+          <div class="group" id="handCard">
+            <h3>الكلمة: <span id="handWord">—</span></h3>
+            <p class="hint" id="handExpect">—</p>
+            <div class="field-row">
+              <label for="handSel">اليد</label>
+              <select id="handSel">
+                <option value="auto">تلقائي</option>
+                <option value="right">اليد اليمنى</option>
+                <option value="left">اليد اليسرى</option>
+                <option value="both">اليدان معاً</option>
+                <option value="any">أي يد (بلا قيد)</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <label for="roleSel">الدور</label>
+              <select id="roleSel">
+                <option value="auto">حسب الجدول</option>
+                <option value="ref">ضمير / رابط / عائلة (اليد غير المهيمنة)</option>
+                <option value="act">فعل / شعور / طلب (اليد المهيمنة)</option>
+                <option value="any">عام</option>
+              </select>
+            </div>
+            <ul id="roleTable" class="role-table"></ul>
+          </div>
+        </details>
+
+        <details class="adv">
+          <summary>تنويعات العينات (متقدم)</summary>
+          <div class="group" id="augCard">
+            <p class="hint">عند كل تسجيل يولّد التطبيق نسخاً إضافية صغيرة التغيير (زاوية، اهتزاز، يد معكوسة) فتكفي عينات قليلة.</p>
+            <div class="field-row">
+              <label for="augLevel">القوة</label>
+              <select id="augLevel">
+                <option value="off">بدون</option>
+                <option value="light">خفيفة</option>
+                <option value="medium" selected>متوسطة (موصى بها)</option>
+                <option value="strong">قوية</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" id="mirrorAug" checked /> نسخة معكوسة (لليد الأخرى)</label>
+          </div>
+        </details>
+
+        <details class="adv">
+          <summary>نسخ احتياطي وحذف</summary>
+          <div class="group" id="myDataCard">
+            <div class="row">
+              <button id="myExport">تنزيل تسجيلاتي (JSON)</button>
+              <label class="file-btn" for="mergeInput">استيراد/دمج JSON</label>
+              <button id="exportBtn">حفظ signs.json</button>
+              <label class="file-btn" for="importInput">استيراد signs.json</label>
+              <input type="file" id="importInput" accept=".json,application/json" hidden />
+            </div>
+            <div class="row">
+              <button id="resetWordBtn" class="danger">مسح عينات الكلمة المختارة</button>
+              <button id="cleanBtn">مسح كل شيء عدا تسجيلاتي</button>
+              <button id="resetVocabBtn" class="danger">صفحة بيضاء: مسح كل شيء</button>
+            </div>
+            <p class="hint">كل شيء محفوظ تلقائياً في المتصفح. الملفات للنسخ الاحتياطي أو النقل لجهاز آخر.</p>
+          </div>
+        </details>
+        <button type="button" id="reRecBtn" class="hidden">.</button>
+      </div>
+
+      <!-- ===== الاستيراد ===== -->
+      <div class="pane" data-pane="import" id="importCard">
+        <h2>استيراد من فيديوهات وصور</h2>
+        <details class="help">
+          <summary>كيف يعمل؟</summary>
+          <p class="hint">أفلت عدة فيديوهات أو صور دفعة واحدة (الصورة تُعامل كإشارة ثابتة، ولا تصلح للإشارات المتحركة). يُستخرج اسم الكلمة من اسم الملف (مثل <bdi>سلام.mp4</bdi> أو <bdi>maa_2.webm</bdi> أو <bdi>ماء (3).mp4</bdi>)، فإن لم تكن الكلمة موجودة تُنشأ كلمة جديدة. يمكنك تعديل الكلمة قبل المعالجة.</p>
+        </details>
+
+        <label class="dropzone" id="dropzone" for="videoInput" tabindex="0">
+          <strong>اسحب الفيديوهات أو الصور وأفلتها هنا</strong>
+          <span>أو اضغط لاختيار ملفات (فيديو: mp4 ، webm ، mov — صور: jpg ، png ، webp)</span>
+        </label>
+        <input type="file" id="videoInput" accept="video/*,image/*" multiple hidden />
+
+        <div class="row tools">
+          <label class="file-btn" for="mergeInput">دمج signs.json مع الموجود</label>
+          <input type="file" id="mergeInput" accept=".json,application/json" hidden />
+        </div>
+
+        <div id="importList" class="import-list"></div>
+
+        <div class="row">
+          <button id="processBtn" class="primary" disabled>معالجة وإضافة العينات</button>
+          <button id="clearImportBtn" disabled>إفراغ القائمة</button>
+          <button id="exportBtn2">تنزيل signs.json المحدَّث</button>
+        </div>
+        <p id="importSummary" class="hint"></p>
+
+        
+
+        <video id="importVideo" class="offscreen" muted playsinline preload="auto"></video>
+      </div>
+
+      <!-- ===== Main: أرقام وإيموجي اليد → نص ===== -->
+      <div class="pane active" data-pane="quick">
+        <div class="group">
+          <h3>Main — إيماءات بلا تدريب</h3>
+          <p class="hint">جاهزة للاستعمال: كل إيماءة لها معنى لليد <strong>اليسرى</strong> (تحيات وضمائر: ☝️ = مرحباً) ومعنى لليد <strong>اليمنى</strong> (طلبات وأفعال: ☝️ = نعم). اثبت قليلاً فيُضاف النص للجملة. عدّل أي نص أو احذف الكل وابدأ من الصفر (اكتب - لتعطيلها في يد).</p>
+          <div class="row"><button type="button" id="gHideBar">إخفاء الجدول</button><button type="button" id="gClear" class="danger">مسح الكل وابدأ من الصفر</button></div>
+          <div id="gBody">
+            <div class="g-head"><span></span><span>إيموجي</span><span>الأصابع</span><span>النص</span><span>يسرى</span><span>يمنى</span><span></span></div>
+            <div id="gTable" class="g-table"></div>
+            <div class="row"><button type="button" id="gAdd">+ إيماءة بالأصابع</button><button type="button" id="gReset">استرجاع الجاهزة</button></div>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>اصنع إيماءتك</h3>
+          <p class="hint">أدِّ أي وضع لليد أمام الكاميرا واحفظه: بعد عدّ تنازلي 3 ثوانٍ تُلتقط يدك لثانية. «الأصابع» يطابق الأصابع المرفوعة فقط. «الشكل الكامل» يطابق وضع اليد بدقة (أنسب لأشكال خاصة بك).</p>
+          <div class="g-cap">
+            <input type="text" id="gCapEmoji" maxlength="8" placeholder="✋" class="g-emoji" />
+            <input type="text" id="gCapText" placeholder="النص الذي تمثله" />
+            <select id="gCapHand"><option value="any">أي يد</option><option value="left">اليسرى فقط</option><option value="right">اليمنى فقط</option></select>
+            <select id="gCapMode"><option value="shape">الشكل الكامل</option><option value="bits">الأصابع</option></select>
+            <button type="button" id="gCapture" class="primary">📷 التقط</button>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>الخيارات</h3>
+          <div class="field-row"><label for="gHold">سرعة الاكتشاف</label>
+            <span class="g-range"><small>سريع</small><input type="range" id="gHold" min="150" max="1500" step="50" /><small>بطيء</small><b id="gHoldV"></b></span></div>
+          <div class="field-row"><label for="gTol">تساهل مطابقة الشكل</label>
+            <span class="g-range"><small>دقيق</small><input type="range" id="gTol" min="0.1" max="0.8" step="0.05" /><small>متساهل</small><b id="gTolV"></b></span></div>
+          <div class="field-row"><label for="gSize">حجم اللوحات</label>
+            <select id="gSize"><option value="0.9">صغير</option><option value="1.2">متوسط</option><option value="1.6">كبير</option><option value="2">كبير جداً</option></select></div>
+          <label class="check"><input type="checkbox" id="gPanels" checked /> إظهار لوحات الإيماءات فوق الكاميرا</label>
+          <div class="row"><button type="button" id="gExport">حفظ الإيماءات (JSON)</button><label class="file-btn" for="gImport">استيراد إيماءات</label><input type="file" id="gImport" accept=".json,application/json" hidden /></div>
+        </div>
+      </div>
+
+      <!-- ===== التدريب ===== -->
+      <div class="pane" data-pane="train">
+        <div class="group wizard" id="wizard">
+          <h3>درّب على يدك — تكيّف مع بيئتك</h3>
+          <p class="hint">سجّل كل كلمة بيدك وفي مكانك المعتاد (إضاءتك وزاويتك وخلفيتك). عند كل كلمة يظهر الفيديو المرجعي تلقائياً. تُحفظ تسجيلاتك في IndexedDB وتحلّ محل العينات الجاهزة بعد تسجيلتين.</p>
+          <div class="wiz-word" id="wizWord">—</div>
+          <p class="wiz-meta"><span id="wizStep"></span> · <span id="wizCount"></span></p>
+          <div class="progress"><div class="progress-bar" id="wizBar"></div></div>
+          <div class="row">
+            <button id="wizRec" class="primary">سجّل (مسافة Space)</button>
+            <button id="wizPrev">السابقة</button>
+            <button id="wizSkip">تخطي</button>
+          </div>
+          <div class="field-row">
+            <label for="wizTarget">تسجيلات لكل كلمة</label>
+            <select id="wizTarget">
+              <option value="3">3 (سريع)</option>
+              <option value="5" selected>5 (موصى به)</option>
+              <option value="8">8 (أدق)</option>
+            </select>
+          </div>
+          <p class="hint" id="wizHint">شغّل الكاميرا أولاً، ثم اضغط «سجّل» أو مفتاح المسافة وأدِّ الإشارة. تنتقل تلقائياً للكلمة التالية.</p>
+        </div>
+
+        <h2>تسجيل الإشارات</h2>
+        <details class="help">
+          <summary>كيف أسجّل؟</summary>
+          <p class="hint">اختر كلمة، ثم اضغط "تسجيل عينة" وأدِّ الإشارة أمام الكاميرا (بيد واحدة أو باليدين). سجّل من 6 إلى 8 عينات لكل كلمة بزوايا وأوضاع مختلفة قليلاً. الإطارات الساكنة قبل الحركة وبعدها تُحذف تلقائياً.</p>
+        </details>
+
+        <div class="field-row">
+          <label for="wordSelect">الكلمة</label>
+          <select id="wordSelect"></select>
+        </div>
+        <div class="row">
+          <button id="recordBtn" class="primary" disabled>تسجيل عينة</button>
+          <button id="resetWordBtn" class="danger">مسح عينات الكلمة</button>
+          <button id="resetVocabBtn" class="danger" title="يمسح كل الكلمات والعينات والتسجيلات والأزواج لتبدأ من الصفر">صفحة بيضاء: مسح كل شيء</button>
+          <button id="cleanBtn" title="يمسح الجاهز/المستورد ويُبقي تسجيلاتك الشخصية فقط">مسح الجاهز، أبقِ تسجيلاتي</button>
+        </div>
+
+        <div class="group" id="handCard">
+          <h3>اليد المتوقعة للكلمة: <span id="handWord">—</span></h3>
+          <p class="hint" id="handExpect">—</p>
+          <div class="field-row">
+            <label for="handSel">اليد</label>
+            <select id="handSel">
+              <option value="auto">تلقائي (حسب الدور والعينات)</option>
+              <option value="right">اليد اليمنى</option>
+              <option value="left">اليد اليسرى</option>
+              <option value="both">اليدان معاً</option>
+              <option value="any">أي يد (بلا قيد)</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for="roleSel">الدور</label>
+            <select id="roleSel">
+              <option value="auto">حسب الجدول</option>
+              <option value="ref">مرجع: ضمير / رابط / عائلة (اليد غير المهيمنة)</option>
+              <option value="act">فعل / شعور / طلب (اليد المهيمنة)</option>
+              <option value="any">عام</option>
+            </select>
+          </div>
+          <div class="row"><button type="button" id="reRecBtn" class="danger">أعد تسجيل هذه الكلمة</button></div>
+          <details class="help">
+            <summary>جدول اليد المتوقعة لكل الكلمات</summary>
+            <ul id="roleTable" class="role-table"></ul>
+          </details>
+        </div>
+
+        <div class="field-row">
+          <label for="newWordInput">كلمة جديدة</label>
+          <input type="text" id="newWordInput" placeholder="اكتب اسم الكلمة (مثل: شكراً)" autocomplete="off" />
+          <button id="addWordBtn" class="primary">إضافة</button>
+        </div>
+
+        <ul id="sampleCounts" class="counts"></ul>
+
+        <div class="group" id="myDataCard">
+          <h3>بياناتك الشخصية (نسخ احتياطي)</h3>
+          <div class="row">
+            <button id="myExport">تنزيل بياناتي (JSON)</button>
+            <label class="file-btn" for="mergeInput">استيراد/دمج JSON</label>
+          </div>
+          <p class="hint">كل شيء محفوظ تلقائياً في IndexedDB. الملف للنسخ الاحتياطي أو للنقل إلى جهاز/متصفح آخر (الاستيراد يدمج دون حذف).</p>
+        </div>
+
+        <div class="row">
+          <button id="exportBtn">حفظ الإشارات (signs.json)</button>
+          <label class="file-btn" for="importInput">استيراد signs.json</label>
+          <input type="file" id="importInput" accept=".json,application/json" hidden />
+        </div>
+        <p class="hint">العينات تُحفظ تلقائياً في المتصفح. نزّل نسخة احتياطية ثم استبدل بها signs.json في مجلد المشروع.</p>
+
+        <div class="group" id="augCard">
+          <h3>تنويعات تلقائية للعينات</h3>
+          <details class="help">
+            <summary>ما هذا؟</summary>
+            <p class="hint">عند كل تسجيل أو استيراد، يولّد التطبيق نسخاً إضافية من العينة (يد مُدارة أو مائلة، زاوية أخرى، اهتزاز بسيط) فتكفي عينة واحدة لزوايا وأشخاص مختلفين. العدد المعروض لكل كلمة يشمل هذه النسخ.</p>
+          </details>
+          <div class="field-row">
+            <label for="augLevel">القوة</label>
+            <select id="augLevel">
+              <option value="off">بدون</option>
+              <option value="light">خفيفة</option>
+              <option value="medium" selected>متوسطة (موصى بها)</option>
+              <option value="strong">قوية</option>
+            </select>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="mirrorAug" checked />
+            نسخة معكوسة (لليد الأخرى)
+          </label>
+        </div>
+      </div>
+
+      <!-- ===== الاستيراد ===== -->
+      <div class="pane" data-pane="import" id="importCard">
+        <h2>استيراد من فيديوهات وصور</h2>
+        <details class="help">
+          <summary>كيف يعمل؟</summary>
+          <p class="hint">أفلت عدة فيديوهات أو صور دفعة واحدة (الصورة تُعامل كإشارة ثابتة، ولا تصلح للإشارات المتحركة). يُستخرج اسم الكلمة من اسم الملف (مثل <bdi>سلام.mp4</bdi> أو <bdi>maa_2.webm</bdi> أو <bdi>ماء (3).mp4</bdi>)، فإن لم تكن الكلمة موجودة تُنشأ كلمة جديدة. يمكنك تعديل الكلمة قبل المعالجة.</p>
+        </details>
+
+        <label class="dropzone" id="dropzone" for="videoInput" tabindex="0">
+          <strong>اسحب الفيديوهات أو الصور وأفلتها هنا</strong>
+          <span>أو اضغط لاختيار ملفات (فيديو: mp4 ، webm ، mov — صور: jpg ، png ، webp)</span>
+        </label>
+        <input type="file" id="videoInput" accept="video/*,image/*" multiple hidden />
+
+        <div class="row tools">
+          <label class="file-btn" for="mergeInput">دمج signs.json مع الموجود</label>
+          <input type="file" id="mergeInput" accept=".json,application/json" hidden />
+        </div>
+
+        <div id="importList" class="import-list"></div>
+
+        <div class="row">
+          <button id="processBtn" class="primary" disabled>معالجة وإضافة العينات</button>
+          <button id="clearImportBtn" disabled>إفراغ القائمة</button>
+          <button id="exportBtn2">تنزيل signs.json المحدَّث</button>
+        </div>
+        <p id="importSummary" class="hint"></p>
+
+        
+
+        <video id="importVideo" class="offscreen" muted playsinline preload="auto"></video>
+      </div>
+
+      <!-- ===== الأساسي: أرقام وإيموجي اليد → نص ===== -->
+      <div class="pane active" data-pane="quick">
+        <div class="group">
+          <h3>إيماءات أساسية (جاهزة، بلا تدريب)</h3>
+          <p class="hint">شغّل الكاميرا وأدِّ إحدى الإيماءات (أرقام 0-5 أو 👍 🤙 🤟 🤘 👌) واثبت نحو نصف ثانية: يُضاف النص المقابل إلى الجملة. عدّل أي نص، أو اجعل لليد اليسرى/اليمنى نصاً مختلفاً (اكتب - لتعطيلها في يد). كل إيماءة تُعرَّف بالأصابع المرفوعة، وتستطيع تغييرها أو إضافة إيماءات جديدة. إيماءاتك المعقدة (حركات، أشكال خاصة) سجّلها من «تدريب مخصص».</p>
+          <div class="g-head"><span></span><span>إيموجي</span><span>الأصابع المرفوعة</span><span>النص</span><span>يسرى</span><span>يمنى</span><span></span></div>
+          <div id="gTable" class="g-table"></div>
+          <div class="row"><button type="button" id="gAdd" class="primary">+ إيماءة جديدة</button><button type="button" id="gReset">الإيماءات الافتراضية</button></div>
+        </div>
+      </div>
+
+      <!-- ===== الإعدادات ===== -->
+      <div class="pane" data-pane="settings">
+        <div class="group">
+          <h3>معايرة الحساسية</h3>
+          <div class="slider-row">
+            <label for="thresholdRange">حدّ المطابقة</label>
+            <input type="range" id="thresholdRange" min="0.05" max="1" step="0.01" />
+            <output id="thresholdValue">0.35</output>
+          </div>
+          <div class="slider-row">
+            <label for="marginRange">فارق الأمان</label>
+            <input type="range" id="marginRange" min="0" max="60" step="1" />
+            <output id="marginValue">15%</output>
+          </div>
+          <details class="help">
+            <summary>ما معنى هذا؟</summary>
+            <p class="hint">الخط العمودي على الشريط هو حدّ المطابقة: تُقبل الإشارة عندما يتجاوزه الشريط. رفع الحد يجعل التعرّف أسهل لكن أخطاءه أكثر. فارق الأمان يرفض الإشارة إذا كانت كلمة أخرى قريبة منها بنفس القدر تقريباً.</p>
+          </details>
+          <label class="check">
+            <input type="checkbox" id="testMode" />
+            وضع الاختبار (عرض النتيجة دون إضافة كلمات)
+          </label>
+          <div class="row"><button id="resetCalibBtn">القيم الافتراضية</button></div>
+        </div>
+
+        <div class="group">
+          <h3>اليدان والأدوار</h3>
+          <label class="check"><input type="checkbox" id="handMode" checked /> تمييز الكلمات حسب اليد المتوقعة</label>
+          <div class="field-row">
+            <label for="dominantSel">يدك المهيمنة</label>
+            <select id="dominantSel">
+              <option value="right">اليمنى</option>
+              <option value="left">اليسرى</option>
+            </select>
+          </div>
+          <label class="check"><input type="checkbox" id="swapHands" /> اعكس تعريف اليدين (إن ظهرت يدك اليمنى على يمين الصورة الخام)</label>
+          <div class="row"><button type="button" id="calibHands">معايرة اليدين تلقائياً (ارفع يدك اليمنى)</button></div>
+          <p class="hint" id="calibMsg">وضع المرآة في «المظهر» يقلب العرض فقط ولا يغيّر ما يراه التعرّف.</p>
+          <div class="slider-row">
+            <label for="handPenaltyRange">قوة عقوبة اليد</label>
+            <input type="range" id="handPenaltyRange" min="0" max="0.6" step="0.05" />
+            <output id="handPenaltyValue">0.20</output>
+          </div>
+          <div class="slider-row">
+            <label for="pairMarginRange">فارق أمان الأزواج</label>
+            <input type="range" id="pairMarginRange" min="0" max="80" step="5" />
+            <output id="pairMarginValue">20%</output>
+          </div>
+          <details class="help">
+            <summary>ما معنى هذا؟</summary>
+            <p class="hint">كل كلمة لها يد متوقعة: ضمائر/روابط/عائلة (أنا، أنت، أم، أب...) على اليد غير المهيمنة، والأفعال/المشاعر/الطلبات (يساعد، يحب...) على اليد المهيمنة، والإشارات التي تحتاج اليدين (يحب، يساعد) باليدين. عند مخالفة اليد المتوقعة تُضاف عقوبة إلى المسافة فتتراجع الكلمة أمام الكلمة المشابهة. يمكنك تغيير اليد لأي كلمة من لوحة «اليد المتوقعة» في التدريب. اليد اليمنى = اليد التي تظهر يسار الصورة الخام (الكاميرا الأمامية العادية).</p>
+          </details>
+          <div class="row"><button type="button" id="handResetBtn">القيم الافتراضية لليدين</button></div>
+        </div>
+
+        <div class="group">
+          <h3>الصوت والجملة</h3>
+          <label class="check">
+            <input type="checkbox" id="autoSpeak" checked />
+            نطق الجملة تلقائياً بعد التوقف
+          </label>
+          <div class="field-row">
+            <label for="voiceSelect">الصوت</label>
+            <select id="voiceSelect">
+              <option value="Kore">طبيعي — Kore (أنثى، واضح)</option>
+              <option value="Aoede">طبيعي — Aoede (أنثى، ناعم)</option>
+              <option value="Charon">طبيعي — Charon (ذكر، هادئ)</option>
+              <option value="Puck">طبيعي — Puck (ذكر، حيوي)</option>
+              <option value="Fenrir">طبيعي — Fenrir (ذكر، قوي)</option>
+              <option value="browser">صوت المتصفح (القديم)</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for="apiKeyInput">مفتاح Gemini</label>
+            <input type="text" id="apiKeyInput" placeholder="ألصق المفتاح هنا" autocomplete="off" dir="ltr" />
+          </div>
+          <div class="row">
+            <button id="apiKeySave">حفظ</button>
+            <button id="apiKeyTest">اختبار المفتاح</button>
+            <span id="apiKeyState" class="hint"></span>
+          </div>
+          <p class="hint">يُحفظ المفتاح في متصفحك فقط (ولا يُكتب في الملفات). احصل عليه مجاناً من Google AI Studio. اتركه فارغاً واضغط حفظ لحذفه.</p>
+        </div>
+
+        <div class="group">
+          <h3>المظهر</h3>
+          <div class="opt">
+            <span class="opt-label">السمة</span>
+            <div class="seg" data-key="theme">
+              <button type="button" data-v="auto">تلقائي</button>
+              <button type="button" data-v="light">فاتح</button>
+              <button type="button" data-v="dark">داكن</button>
+            </div>
+          </div>
+          <div class="opt">
+            <span class="opt-label">اللون</span>
+            <div class="swatches" data-key="accent">
+              <button type="button" data-v="blue" style="--c:#2563eb" aria-label="أزرق"></button>
+              <button type="button" data-v="green" style="--c:#059669" aria-label="أخضر"></button>
+              <button type="button" data-v="violet" style="--c:#7c3aed" aria-label="بنفسجي"></button>
+              <button type="button" data-v="orange" style="--c:#c2410c" aria-label="برتقالي"></button>
+              <button type="button" data-v="rose" style="--c:#e11d48" aria-label="وردي"></button>
+            </div>
+          </div>
+          <div class="opt">
+            <span class="opt-label">حجم الخط</span>
+            <div class="seg" data-key="size">
+              <button type="button" data-v="sm">صغير</button>
+              <button type="button" data-v="md">وسط</button>
+              <button type="button" data-v="lg">كبير</button>
+            </div>
+          </div>
+          <div class="opt">
+            <span class="opt-label">التخطيط</span>
+            <div class="seg" data-key="layout">
+              <button type="button" data-v="wide">كاميرا كبيرة</button>
+              <button type="button" data-v="balanced">متوازن</button>
+              <button type="button" data-v="stacked">عمودي</button>
+            </div>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="uiMirror" checked />
+            عكس الكاميرا (مثل المرآة)
+          </label>
+          <label class="check">
+            <input type="checkbox" id="uiCaptions" checked />
+            عرض الكلمات والجملة كترجمة فوق الكاميرا
+          </label>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+  
+  <script type="module" src="handui.js"></script>
+  <script type="module" src="gestures.js"></script>
+  <script src="ui.js" defer></script>
+</body>
+</html>
