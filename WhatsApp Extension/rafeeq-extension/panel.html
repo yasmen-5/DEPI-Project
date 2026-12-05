@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رفيق</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header class="top">
+  <strong class="brand">رفيق</strong>
+  <span id="waStatus" class="pill off">واتساب: غير متصل</span>
+</header>
+
+<main>
+  <section class="card">
+    <h2>الرسالة</h2>
+    <textarea id="compose" rows="3" placeholder="اكتب، أو اضغط 🎤 للتحدث، أو ✋ للإشارة"></textarea>
+    <div id="interim" class="interim"></div>
+    <div class="row">
+      <button id="micBtn">🎤 تكلّم</button>
+      <button id="signBtn">✋ إشارة</button>
+      <button id="clearBtn">مسح</button>
+    </div>
+    <div class="row">
+      <button id="sendBtn" class="primary">إرسال ✓</button>
+      <button id="insertBtn">أدخل بدون إرسال</button>
+    </div>
+    <div id="msg" class="note" role="status"></div>
+  </section>
+
+  <section class="card hidden" id="signCard">
+    <div class="row between">
+      <h2>الإشارة ← نص</h2>
+      <span>
+        <button id="signTab" class="small">فتح في تبويب كامل (للتدريب)</button>
+        <button id="signClose" class="small">إخفاء</button>
+      </span>
+    </div>
+    <div id="vendorWarn" class="warn hidden">
+      ملفات MediaPipe غير موجودة داخل الإضافة. شغّل <b>setup.bat</b> (ويندوز) أو <b>setup.sh</b> (ماك/لينكس) مرة واحدة، ثم أعد تحميل الإضافة من chrome://extensions.
+    </div>
+    <iframe id="staFrame" title="الإشارة" allow="camera; microphone; fullscreen"></iframe>
+    <label class="check"><input type="checkbox" id="staSpeak"> انطق الجملة بصوت عالٍ عند تكوينها</label>
+  </section>
+
+  <section class="card">
+    <div class="row between">
+      <h2>الاستقبال (رسائل الطرف الآخر)</h2>
+      <label class="check"><input type="checkbox" id="paused"> إيقاف مؤقت</label>
+    </div>
+    <div class="row checks">
+      <label class="check"><input type="checkbox" id="recvText"> نص</label>
+      <label class="check"><input type="checkbox" id="recvVoice"> صوت</label>
+      <label class="check"><input type="checkbox" id="recvSign"> إشارة</label>
+      <button id="stopSign" class="small">⏹ إيقاف الإشارة</button>
+    </div>
+    <div id="log" class="log"><p class="note empty">لا توجد رسائل بعد. الرسائل الجديدة من الطرف الآخر فقط تظهر هنا.</p></div>
+  </section>
+
+  <details class="card" id="settings">
+    <summary>الإعدادات</summary>
+    <div class="field"><label for="geminiKey">مفتاح Gemini</label><input id="geminiKey" type="text" dir="ltr" autocomplete="off"></div>
+    <div class="field"><label for="sttLang">لهجة التعرف على الصوت</label><select id="sttLang"></select></div>
+    <div class="field"><label for="signSpeed">سرعة فيديو الإشارة</label>
+      <select id="signSpeed"><option value="1">عادي</option><option value="2">2×</option><option value="3">3×</option><option value="4">4×</option></select></div>
+    <div class="field"><label for="ttsRate">سرعة النطق</label><input id="ttsRate" type="range" min="0.5" max="2" step="0.1"></div>
+    <label class="check"><input type="checkbox" id="useLlm"> استخدم Gemini لترتيب الجملة قبل الإشارة</label>
+    <div class="row">
+      <button id="saveSettings" class="primary">حفظ</button>
+      <button id="grantBtn">صلاحيات الميكروفون والكاميرا</button>
+    </div>
+    <div class="row"><button id="diagBtn">تشخيص الاستقبال</button></div>
+    <pre id="diag" class="diag"></pre>
+    <p id="dictInfo" class="note"></p>
+  </details>
+</main>
+<script type="module" src="panel.js"></script>
+</body>
+</html>

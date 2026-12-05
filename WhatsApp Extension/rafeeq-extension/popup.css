@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#111827; --line:#e2e5ea; --acc:#16a34a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#171a20; --fg:#e5e7eb; --line:#2a2f38; } }
+body { width:250px; margin:0; padding:12px; background:var(--bg); color:var(--fg); font:14px/1.7 "Segoe UI",Tahoma,Arial,sans-serif; display:flex; flex-direction:column; gap:8px; }
+h1 { margin:0; font-size:17px; color:var(--acc); }
+.status { margin:0; font-size:13px; }
+.status.on::before { content:"● "; color:var(--acc); }
+.status.off::before { content:"● "; color:#9ca3af; }
+button { border:1px solid var(--line); background:var(--bg); color:var(--fg); border-radius:8px; padding:8px; font:inherit; cursor:pointer; }
+button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+a { font-size:12px; color:var(--acc); }
