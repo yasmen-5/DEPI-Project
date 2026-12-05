@@ -1,1 +1,0 @@
-# SignVLM training package
