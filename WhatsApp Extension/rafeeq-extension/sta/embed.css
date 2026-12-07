@@ -1,4 +1,0 @@
-/* تنسيقات إضافية لعرض STA داخل اللوحة الجانبية الضيقة */
-.topbar .brand { display: none; }
-.topbar { padding-block: 6px; }
-body { min-width: 0; }
