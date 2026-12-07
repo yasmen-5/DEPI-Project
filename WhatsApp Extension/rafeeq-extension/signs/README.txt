@@ -1,0 +1,3 @@
+ضع هنا فيديوهات الإشارات (مجلد signs من مشروعك الأصلي) بنفس الأسماء الموجودة في data/dictionary.json،
+مثل: signs/welcome.mp4  و  signs/mother.mp4 ...
+بعد النسخ أعد تحميل الإضافة من chrome://extensions.

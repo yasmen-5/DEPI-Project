@@ -1,0 +1,12 @@
+/* تنسيقات إضافية لعرض STA داخل اللوحة الجانبية الضيقة */
+.topbar .brand { display: none; }
+.topbar { padding-block: 6px; }
+body { min-width: 0; }
+
+/* ألوان شعار رفيق */
+:root[data-accent="blue"] { --accent: #0c6ca8; --accent-soft: rgba(12, 108, 168, 0.12); }
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"][data-accent="blue"], :root[data-theme="dark"][data-accent="blue"] { --accent: #2a93d1; --accent-soft: rgba(84, 180, 216, 0.16); }
+}
+:root[data-theme="dark"][data-accent="blue"] { --accent: #2a93d1; --accent-soft: rgba(84, 180, 216, 0.16); }
+:root { --ok: #0c78b4; }

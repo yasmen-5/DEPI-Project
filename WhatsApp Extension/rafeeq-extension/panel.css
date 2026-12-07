@@ -1,0 +1,84 @@
+/* ================= رفيق — لوحة جانبية (ألوان الشعار) =================
+   أزرق الشعار:  #0c6ca8 / #004890 / #54b4d8      برتقالي الشعار: #fc903c  */
+:root {
+  color-scheme: light dark;
+  --brand:#0c6ca8; --brand-deep:#004890; --brand-mid:#0c78b4; --brand-light:#54b4d8; --orange:#fc903c;
+  --bg:#eef4fa; --card:#ffffff; --fg:#0f1e33; --muted:#5d6f87; --line:#dbe5f0;
+  --acc:var(--brand); --acc-fg:#fff; --acc-soft:rgba(12,108,168,.10);
+  --field:#f5f9fd; --warn:#fff4e0; --warn-fg:#9a4d00; --err:#dc2626;
+  --shadow:0 1px 2px rgba(0,72,144,.06), 0 6px 18px rgba(0,72,144,.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#0a1220; --card:#111c2f; --fg:#e6eef9; --muted:#97a9c2; --line:#1f3050;
+    --acc:#2a93d1; --acc-soft:rgba(84,180,216,.14); --field:#0c1727;
+    --warn:#3a2810; --warn-fg:#ffc58a;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35);
+  }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.7 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif; }
+body::-webkit-scrollbar, .log::-webkit-scrollbar { width:8px; }
+body::-webkit-scrollbar-thumb, .log::-webkit-scrollbar-thumb { background:var(--line); border-radius:8px; }
+
+/* ---------- الشريط العلوي ---------- */
+.top { position:sticky; top:0; z-index:5; display:flex; align-items:center; justify-content:space-between; padding:9px 14px;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 55%,var(--brand-mid) 100%); color:#fff;
+  box-shadow:0 2px 12px rgba(0,72,144,.35); border-bottom:3px solid var(--orange); }
+.brand-wrap { display:flex; align-items:center; gap:10px; }
+.logo { width:34px; height:34px; border-radius:10px; background:#fff; padding:2px; box-shadow:0 2px 6px rgba(0,0,0,.25); }
+.brand { font-size:19px; letter-spacing:.3px; }
+.pill { font-size:12px; padding:3px 12px; border-radius:99px; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); display:inline-flex; align-items:center; gap:6px; }
+.pill::before { content:""; width:8px; height:8px; border-radius:50%; background:#b8c7d9; }
+.pill.on { background:#fff; color:var(--brand-deep); border-color:#fff; font-weight:600; }
+.pill.on::before { background:#22c55e; box-shadow:0 0 0 3px rgba(34,197,94,.25); }
+
+main { padding:12px; display:flex; flex-direction:column; gap:12px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px; box-shadow:var(--shadow); }
+h2 { margin:0 0 10px; font-size:15px; color:var(--brand-deep); display:flex; align-items:center; gap:8px; }
+h2::before { content:""; width:4px; height:16px; border-radius:4px; background:linear-gradient(var(--brand-light),var(--brand)); }
+@media (prefers-color-scheme: dark) { h2 { color:var(--brand-light); } }
+summary { cursor:pointer; font-weight:600; color:var(--brand-deep); padding:2px 0; }
+@media (prefers-color-scheme: dark) { summary { color:var(--brand-light); } }
+details[open] > summary { margin-bottom:6px; }
+
+textarea, input[type=text], select { width:100%; border:1.5px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--field); color:var(--fg); font:inherit; transition:border-color .15s, box-shadow .15s; }
+textarea:focus, input[type=text]:focus, select:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px var(--acc-soft); }
+textarea { resize:vertical; min-height:78px; }
+.interim { min-height:20px; color:var(--muted); font-style:italic; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px; }
+.row.between { justify-content:space-between; margin-top:0; }
+
+button { border:1.5px solid var(--line); background:var(--card); color:var(--fg); border-radius:12px; padding:8px 14px; font:inherit; cursor:pointer; transition:transform .1s, border-color .15s, background .15s, box-shadow .15s; }
+button:hover { border-color:var(--acc); background:var(--acc-soft); }
+button:active { transform:translateY(1px); }
+button:focus-visible, summary:focus-visible { outline:2px solid var(--brand-light); outline-offset:2px; }
+button.primary { background:linear-gradient(135deg,var(--brand-mid),var(--brand-deep)); color:var(--acc-fg); border-color:transparent; font-weight:600; box-shadow:0 3px 10px rgba(0,72,144,.3); }
+button.primary:hover { filter:brightness(1.1); background:linear-gradient(135deg,var(--brand-mid),var(--brand-deep)); }
+button.small { padding:3px 10px; font-size:12px; border-radius:9px; }
+button.rec { background:var(--err); color:#fff; border-color:var(--err); }
+button:disabled { opacity:.5; cursor:default; }
+#signBtn:hover { border-color:var(--orange); background:rgba(252,144,60,.12); }
+
+.check { display:inline-flex; gap:6px; align-items:center; cursor:pointer; }
+input[type=checkbox], input[type=range] { accent-color:var(--brand); width:auto; }
+input[type=checkbox] { width:16px; height:16px; }
+.field { margin:10px 0; }
+.field label { display:block; font-size:12px; color:var(--muted); margin-bottom:3px; }
+.note { color:var(--muted); font-size:13px; margin:8px 0 0; }
+.note.err { color:var(--err); }
+.note.ok { color:var(--brand); }
+.warn { background:var(--warn); color:var(--warn-fg); padding:10px; border-radius:10px; margin:8px 0; border-inline-start:4px solid var(--orange); }
+.hidden { display:none !important; }
+#staFrame { width:100%; height:560px; border:1.5px solid var(--line); border-radius:12px; background:var(--bg); margin-top:6px; }
+.log { max-height:300px; overflow:auto; display:flex; flex-direction:column; gap:8px; margin-top:10px; }
+.entry { border:1px solid var(--line); border-radius:12px; padding:10px; background:var(--field); border-inline-start:4px solid var(--brand-light); }
+.entry .txt { font-size:15px; white-space:pre-wrap; }
+.entry .meta { color:var(--muted); font-size:12px; display:flex; justify-content:space-between; gap:6px; }
+.chips { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
+.chip { font-size:12px; padding:1px 10px; border-radius:99px; background:var(--acc-soft); color:var(--brand-deep); border:1px solid var(--line); }
+@media (prefers-color-scheme: dark) { .chip { color:var(--brand-light); } }
+.chip.miss { opacity:.55; text-decoration:line-through; }
+.pulse { animation:pulse .8s; }
+@keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(12,108,168,.55)} 100%{box-shadow:0 0 0 12px rgba(12,108,168,0)} }
+.diag { white-space:pre-wrap; direction:ltr; text-align:left; font-size:12px; color:var(--muted); margin:6px 0 0; }

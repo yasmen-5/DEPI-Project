@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --bg:#eef4fa; --card:#fff; --fg:#0f1e33; --muted:#5d6f87; --line:#dbe5f0; --acc:#0c6ca8; --deep:#004890; --acc-fg:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0a1220; --card:#111c2f; --fg:#e6eef9; --muted:#97a9c2; --line:#1f3050; --acc:#2a93d1; } }
+body.page { margin:0; background:var(--bg); color:var(--fg); font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif; }
+.box { max-width:520px; margin:48px auto; background:var(--card); border:1px solid var(--line); border-top:4px solid #fc903c; border-radius:16px; padding:24px; line-height:1.8; box-shadow:0 8px 24px rgba(0,72,144,.12); }
+button.primary { background:linear-gradient(135deg,#0c78b4,var(--deep)); color:var(--acc-fg); border:0; border-radius:12px; padding:10px 20px; font-size:15px; cursor:pointer; box-shadow:0 3px 10px rgba(0,72,144,.3); }
+button.primary:hover { filter:brightness(1.1); }
+.note { color:var(--muted); }
