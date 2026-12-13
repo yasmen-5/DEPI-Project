@@ -11,7 +11,7 @@
  */
 
 const BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/";
-const MODELS = ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"];
+const MODELS = ["gemini-3.5-flash-lite-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"];
 const DEFAULT_VOICE = "Kore";
 const REQUEST_TIMEOUT_MS = 20000;
 const MAX_CHARS = 800;

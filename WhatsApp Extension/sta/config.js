@@ -4,9 +4,9 @@ const CONFIG = {
   GEMINI_MODEL: "gemini-3.5-flash",
   // يجرّب التطبيق النماذج بالترتيب حتى ينجح أحدها (Google تغيّر النماذج كثيراً، عدّل القائمة إذا ظهر خطأ 404)
   // الصوت الطبيعي (Gemini TTS): يجرّب النماذج بالترتيب، وإن فشلت كلها يرجع لصوت المتصفح
-  TTS_MODELS: ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"],
+  TTS_MODELS: ["gemini-3.5-flash-lite-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"],
   TTS_VOICE: "Kore",
-  GEMINI_MODELS: ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
+  GEMINI_MODELS: ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite"],
   GEMINI_URL: "https://generativelanguage.googleapis.com/v1beta/models/",
   HAND_MODEL_PATH: chrome.runtime.getURL("vendor/mediapipe/hand_landmarker.task"),
   // احتياطي فقط: نسخة محلية إن تعذّر الوصول إلى خادم Google (اختياري)
