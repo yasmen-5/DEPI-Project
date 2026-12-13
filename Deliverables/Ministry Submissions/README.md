@@ -2,9 +2,7 @@
 
 This folder contains all the required items for the ministry submission.
 
-## Live Application
+## Live Application & Source Code
 https://github.com/yasmen-5/DEPI-Project/releases/tag/v1.6.0
 
-## GitHub Repository / Behance (UI/UX Design)
-- GitHub Repository: https://github.com/yasmen-5/DEPI-Project
-- Behance: <add your Behance link here>
+Both the live application package and the source code can be accessed from the release link above.
